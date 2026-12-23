@@ -131,26 +131,26 @@ We must define the action of \(H\) on opposite morphisms and prove that the resu
     Let \(X\) be a set. We prove
 
     \[
-    H(id_X^{op})=id_{HX}.
+    H(\mathrm{id}_X^{op})=\mathrm{id}_{HX}.
     \]
 
     Let \(h\in A^X\). Then \(h:X\to A\). By the definition of the morphism mapping,
 
     \[
     \begin{aligned}
-    H(id_X^{op})(h)
-    &=h\circ id_X\\
+    H(\mathrm{id}_X^{op})(h)
+    &=h\circ \mathrm{id}_X\\
     &=h\\
-    &=id_{A^X}(h).
+    &=\mathrm{id}_{A^X}(h).
     \end{aligned}
     \]
 
-    The first equality is the definition of \(H\) on the opposite identity morphism. The second equality is the identity law for ordinary function composition: composing \(h\) with \(id_X:X\to X\) leaves \(h\) unchanged. The last equality is the definition of the identity function on the set \(A^X=HX\).
+    The first equality is the definition of \(H\) on the opposite identity morphism. The second equality is the identity law for ordinary function composition: composing \(h\) with \(\mathrm{id}_X:X\to X\) leaves \(h\) unchanged. The last equality is the definition of the identity function on the set \(A^X=HX\).
 
-    Thus \(H(id_X^{op})(h)=id_{HX}(h)\) for every \(h\in A^X=HX\). By pointwise equality of functions,
+    Thus \(H(\mathrm{id}_X^{op})(h)=\mathrm{id}_{HX}(h)\) for every \(h\in A^X=HX\). By pointwise equality of functions,
 
     \[
-    H(id_X^{op})=id_{HX}.
+    H(\mathrm{id}_X^{op})=\mathrm{id}_{HX}.
     \]
 
 ???+ proof "Step 5 — Preservation of composition"

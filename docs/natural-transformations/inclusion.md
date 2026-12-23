@@ -36,7 +36,7 @@ The inclusion map is
 i:X\to Y,\qquad i(x)=x.
 \]
 
-An identity function and an inclusion map can have the same elementwise rule \(x\mapsto x\), but their codomains can differ. The identity function \(id_X:X\to X\) has codomain \(X\), while the inclusion above has codomain \(Y\). The codomain is part of the function's type.
+An identity function and an inclusion map can have the same elementwise rule \(x\mapsto x\), but their codomains can differ. The identity function \(\mathrm{id}_X:X\to X\) has codomain \(X\), while the inclusion above has codomain \(Y\). The codomain is part of the function's type.
 
 ### Extension functor \(E\)
 

@@ -212,27 +212,27 @@ We must show that the object assignment \(X\mapsto\mathcal DX\) and the morphism
     Let \(X\) be a set. We prove
 
     \[
-    \mathcal D(id_X)=id_{\mathcal DX}.
+    \mathcal D(\mathrm{id}_X)=\mathrm{id}_{\mathcal DX}.
     \]
 
     Let \(\delta\in\mathcal DX\) and \(y\in X\). By the definition of the morphism mapping,
 
     \[
     \begin{aligned}
-    (\mathcal D(id_X))(\delta)(y)
-    &=\sum_{\substack{x\in\operatorname{supp}\delta\\id_X(x)=y}}\delta(x)\\
+    (\mathcal D(\mathrm{id}_X))(\delta)(y)
+    &=\sum_{\substack{x\in\operatorname{supp}\delta\\\mathrm{id}_X(x)=y}}\delta(x)\\
     &=\sum_{\substack{x\in\operatorname{supp}\delta\\x=y}}\delta(x)\\
     &=\delta(y)\\
-    &=id_{\mathcal DX}(\delta)(y).
+    &=\mathrm{id}_{\mathcal DX}(\delta)(y).
     \end{aligned}
     \]
 
-    The second equality uses \(id_X(x)=x\). For the third equality, if \(y\in\operatorname{supp}\delta\), the condition \(x=y\) selects the single term \(\delta(y)\). If \(y\notin\operatorname{supp}\delta\), the indexed set is empty and the sum is \(0\); by the definition of support, \(\delta(y)=0\) in that case. Thus the equality holds in both cases. The last equality is the definition of the identity function on the set \(\mathcal DX\): it sends \(\delta\) to \(\delta\), so its value at \(y\) is \(\delta(y)\).
+    The second equality uses \(\mathrm{id}_X(x)=x\). For the third equality, if \(y\in\operatorname{supp}\delta\), the condition \(x=y\) selects the single term \(\delta(y)\). If \(y\notin\operatorname{supp}\delta\), the indexed set is empty and the sum is \(0\); by the definition of support, \(\delta(y)=0\) in that case. Thus the equality holds in both cases. The last equality is the definition of the identity function on the set \(\mathcal DX\): it sends \(\delta\) to \(\delta\), so its value at \(y\) is \(\delta(y)\).
 
-    The two functions \((\mathcal D(id_X))(\delta)\) and \(id_{\mathcal DX}(\delta)\) have the same value for every \(y\in X\). They are therefore equal by pointwise equality. Since this holds for every \(\delta\in\mathcal DX\),
+    The two functions \((\mathcal D(\mathrm{id}_X))(\delta)\) and \(\mathrm{id}_{\mathcal DX}(\delta)\) have the same value for every \(y\in X\). They are therefore equal by pointwise equality. Since this holds for every \(\delta\in\mathcal DX\),
 
     \[
-    \mathcal D(id_X)=id_{\mathcal DX}.
+    \mathcal D(\mathrm{id}_X)=\mathrm{id}_{\mathcal DX}.
     \]
 
 ???+ proof "Step 5 — Preservation of composition"

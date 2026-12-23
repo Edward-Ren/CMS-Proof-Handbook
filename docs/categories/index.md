@@ -9,40 +9,39 @@ structure required by each model.
 The definitions and conventions below were checked against the local copy of
 Henning Basold, *Two-Voice Semantics*, version 0.13.16:
 
-- Section 2.2, printed pp. 13-16: categories, Set, Set_bullet, Rel,
-  preorders, and directed graphs (DiGr, Exercise E2.4).
-- Problem 2.1, printed pp. 20-22: monoids, monoid homomorphisms, and Mon.
-- Section 5.2, printed pp. 47-50: partial orders, monotone maps, and Pos.
-- Section 5.3, printed pp. 52-53: based posets and strict maps.
-- Section 6.1 and Definition 6.9, printed pp. 58-62: omega-chains, omegaCPOs,
-  continuous maps, and the categories omegaCPO, omegaCPO_bottom, and
-  omegaCPO_strict.
-
-The textbook uses the notation omegaCPO for the category of omega-complete
-partial orders and continuous maps. This page writes the same interface with
-ASCII-safe names where a symbol would otherwise be ambiguous in source text.
+- Section 2.2, printed pp. 13--16: categories, \(\mathbf{Set}\),
+  \(\mathbf{Set}_{\bullet}\), \(\mathbf{Rel}\), preorders, and directed graphs
+  (\(\mathbf{DiGr}\), Exercise E2.4).
+- Problem 2.1, printed pp. 20--22: monoids, monoid homomorphisms, and
+  \(\mathbf{Mon}\).
+- Section 5.2, printed pp. 47--50: partial orders, monotone maps, and
+  \(\mathbf{Pos}\).
+- Section 5.3, printed pp. 52--53: based posets and strict maps.
+- Section 6.1 and Definition 6.9, printed pp. 58--62: \(\omega\)-chains,
+  \(\omega\mathbf{CPO}\), continuous maps, and the based variants.
 
 ## 1. Categories and proof methods
 
 ### Definition
 
-A category C consists of:
+A category \(\mathcal C\) consists of:
 
-- a collection |C| of objects;
-- for objects A and B, a collection C(A,B) of morphisms f : A -> B;
-- an identity morphism id_A : A -> A for every object A;
-- composition sending f : A -> B and g : B -> C to g o f : A -> C.
+- a collection \(\lvert\mathcal C\rvert\) of objects;
+- for objects \(A,B\), a collection \(\mathcal C(A,B)\) of morphisms
+  \(f:A\to B\);
+- an identity morphism \(\mathrm{id}_A:A\to A\) for every object \(A\);
+- composition sending \(f:A\to B\) and \(g:B\to C\) to \(g\circ f:A\to C\).
 
 The laws are
 
 \[
-  id_B \circ f = f, \qquad f \circ id_A = f,
+  \mathrm{id}_B\circ f=f,\qquad f\circ\mathrm{id}_A=f,
 \]
 
-and, for f : A -> B, g : B -> C, and h : C -> D,
+and, for \(f:A\to B\), \(g:B\to C\), and \(h:C\to D\),
 
 \[
-  h \circ (g \circ f) = (h \circ g) \circ f.
+  h\circ(g\circ f)=(h\circ g)\circ f.
 \]
 
 The domain and codomain are part of the typing data.
@@ -59,150 +58,159 @@ To show that a proposed collection of objects and arrows forms a category:
 
 Three proof methods recur:
 
-- **Pointwise equality:** for functions, show f(x)=g(x) for every x in the
-  domain. For relations, use equivalent membership statements.
+- **Pointwise equality:** for functions, show \(f(x)=g(x)\) for every element
+  \(x\) in the domain.
 - **Componentwise equality:** for structured maps, prove equality of every
   component.
 - **Uniqueness:** in a thin category, each hom-set has at most one morphism.
   Once the relevant morphisms exist, parallel composites are automatically
   equal.
 
-## 2. Set: sets and functions
+## 2. \(\mathbf{Set}\): sets and functions
 
 ### Objects and morphisms
 
-Objects are sets. A morphism f : X -> Y is a function. The identity is
-id_X(x)=x, and composition is (g o f)(x)=g(f(x)).
+Objects are sets. A morphism \(f:X\to Y\) is a function. The identity is
+\(\mathrm{id}_X:X\to X\), with \(\mathrm{id}_X(x)=x\), and composition is
+\((g\circ f)(x)=g(f(x))\).
 
 ### Category-law proofs
 
 ???+ proof "Unit laws"
 
-    Let f : X -> Y and x in X. Then
+    Let \(f:X\to Y\) and \(x\in X\). Then
 
     \[
-      (id_Y \circ f)(x)=id_Y(f(x))=f(x),
+      (\mathrm{id}_Y\circ f)(x)=\mathrm{id}_Y(f(x))=f(x),
       \qquad
-      (f \circ id_X)(x)=f(id_X(x))=f(x).
+      (f\circ\mathrm{id}_X)(x)=f(\mathrm{id}_X(x))=f(x).
     \]
 
-    Pointwise equality gives id_Y o f=f=f o id_X.
+    Pointwise equality gives
+    \(\mathrm{id}_Y\circ f=f=f\circ\mathrm{id}_X\).
 
 ???+ proof "Associativity"
 
-    Let f : X -> Y, g : Y -> Z, and h : Z -> W. For x in X,
+    Let \(f:X\to Y\), \(g:Y\to Z\), and \(h:Z\to W\). For \(x\in X\),
 
     \[
     \begin{aligned}
-    (h \circ (g \circ f))(x)
+    (h\circ(g\circ f))(x)
       &=h(g(f(x))),\\
-    ((h \circ g) \circ f)(x)
+    ((h\circ g)\circ f)(x)
       &=h(g(f(x))).
     \end{aligned}
     \]
 
     The composites are equal pointwise.
 
-## 3. Set_bullet: based sets
+## 3. \(\mathbf{Set}_{\bullet}\): based sets
 
 ### Objects and morphisms
 
-An object is a pair (X,x0), where X is a set and x0 in X is its basepoint.
-A morphism f:(X,x0)->(Y,y0) is a function f:X->Y satisfying
-f(x0)=y0. The identity and composition are the underlying function identity
-and composition.
+An object is a pair \((X,x_0)\), where \(X\) is a set and \(x_0\in X\) is its
+basepoint. A morphism
+\(f:(X,x_0)\to(Y,y_0)\) is a function \(f:X\to Y\) satisfying
+\(f(x_0)=y_0\). The identity and composition are the underlying function
+identity and composition.
 
 ???+ proof "Closure and category laws"
 
-    The identity preserves the basepoint because id_X(x0)=x0.
+    The identity preserves the basepoint because
+    \(\mathrm{id}_X(x_0)=x_0\).
 
-    If f:(X,x0)->(Y,y0) and g:(Y,y0)->(Z,z0), then
+    If \(f:(X,x_0)\to(Y,y_0)\) and
+    \(g:(Y,y_0)\to(Z,z_0)\), then
 
     \[
-      (g \circ f)(x0)=g(f(x0))=g(y0)=z0.
+      (g\circ f)(x_0)=g(f(x_0))=g(y_0)=z_0.
     \]
 
     Thus composition is closed. The unit and associativity laws are the
-    pointwise function laws from Set, now applied to basepoint-preserving
-    functions.
+    pointwise function laws from \(\mathbf{Set}\), now applied to
+    basepoint-preserving functions.
 
-## 4. Rel: sets and relations
+## 4. \(\mathbf{Rel}\): sets and relations
 
 ### Objects and morphisms
 
-Objects are sets. A morphism R:X->Y is a relation R subseteq X times Y.
-The identity is the diagonal relation
+Objects are sets. A morphism \(R:X\to Y\) is a relation
+\(R\subseteq X\times Y\). The identity is the diagonal relation
 
 \[
-  Delta_X = \{(x,x) \mid x\in X\}.
+  \Delta_X=\{(x,x)\mid x\in X\}.
 \]
 
-For R:X->Y and S:Y->Z,
+For \(R:X\to Y\) and \(S:Y\to Z\),
 
 \[
-  S \circ R =
-  \{(x,z) \mid \exists y\in Y.\ (x,y)\in R \mathrel{\land} (y,z)\in S\}.
+  S\circ R=
+  \{(x,z)\in X\times Z\mid
+    \exists y\in Y.\ (x,y)\in R\land(y,z)\in S\}.
 \]
 
 ### Category-law proofs
 
 ???+ proof "Unit laws"
 
-    Let R:X->Y. For x in X and y in Y,
+    Let \(R:X\to Y\). For \(x\in X\) and \(y\in Y\),
 
     \[
     \begin{aligned}
-    (x,y)\in Delta_Y\circ R
-      &\Longleftrightarrow \exists y'.\ (x,y')\in R
-        \mathrel{\land} (y',y)\in Delta_Y\\
+    (x,y)\in\Delta_Y\circ R
+      &\Longleftrightarrow
+        \exists y'.\ (x,y')\in R\land(y',y)\in\Delta_Y\\
       &\Longleftrightarrow (x,y)\in R.
     \end{aligned}
     \]
 
-    The second unit law is analogous:
+    Similarly,
 
     \[
-    (x,y)\in R\circ Delta_X
-      \Longleftrightarrow \exists x'.\ (x,x')\in Delta_X
-        \mathrel{\land} (x',y)\in R
-      \Longleftrightarrow (x,y)\in R.
+    \begin{aligned}
+    (x,y)\in R\circ\Delta_X
+      &\Longleftrightarrow
+        \exists x'.\ (x,x')\in\Delta_X\land(x',y)\in R\\
+      &\Longleftrightarrow (x,y)\in R.
+    \end{aligned}
     \]
 
-    Therefore Delta_Y o R=R=R o Delta_X by equality of relations.
+    Therefore \(\Delta_Y\circ R=R=R\circ\Delta_X\) by equality of relations.
 
 ???+ proof "Associativity"
 
-    Let R:X->Y, S:Y->Z, and T:Z->W. For x in X and w in W,
+    Let \(R:X\to Y\), \(S:Y\to Z\), and \(T:Z\to W\). For \(x\in X\)
+    and \(w\in W\),
 
     \[
     \begin{aligned}
     (x,w)\in T\circ(S\circ R)
-    &\Longleftrightarrow \exists z\in Z.\exists y\in Y.\
-      (x,y)\in R \land (y,z)\in S \land (z,w)\in T\\
-    &\Longleftrightarrow (x,w)\in (T\circ S)\circ R.
+    &\Longleftrightarrow
+      \exists z\in Z.\exists y\in Y.
+      (x,y)\in R\land(y,z)\in S\land(z,w)\in T\\
+    &\Longleftrightarrow (x,w)\in(T\circ S)\circ R.
     \end{aligned}
     \]
 
     This is equality by equivalent membership conditions.
 
-## 5. Mon: monoids and homomorphisms
+## 5. \(\mathbf{Mon}\): monoids and homomorphisms
 
 ### Objects and morphisms
 
-A monoid is a set M with a binary operation dot_M:M times M -> M and a
-unit e_M in M such that
+A monoid is a set \(M\) with a binary operation
+\(\cdot_M:M\times M\to M\) and a unit \(e_M\in M\) such that
 
 \[
-  (a\mathbin{\cdot_M}b)\mathbin{\cdot_M}c
-    =a\mathbin{\cdot_M}(b\mathbin{\cdot_M}c),
-  \qquad e_M\mathbin{\cdot_M}a=a=a\mathbin{\cdot_M}e_M.
+  (a\cdot_M b)\cdot_M c=a\cdot_M(b\cdot_M c),
+  \qquad e_M\cdot_M a=a=a\cdot_M e_M.
 \]
 
-A monoid homomorphism f:M->N satisfies
+A monoid homomorphism \(f:M\to N\) satisfies
 
 \[
   f(e_M)=e_N,
-  \qquad f(a\mathbin{\cdot_M}b)=f(a)\mathbin{\cdot_N}f(b).
+  \qquad f(a\cdot_M b)=f(a)\cdot_N f(b).
 \]
 
 The identity and composition are the underlying function identity and
@@ -210,13 +218,13 @@ composition.
 
 ???+ proof "Closure under composition"
 
-    Let f:M->N and g:N->P be homomorphisms. Then
+    Let \(f:M\to N\) and \(g:N\to P\) be homomorphisms. Then
 
     \[
       (g\circ f)(e_M)=g(f(e_M))=g(e_N)=e_P.
     \]
 
-    For a,b in M,
+    For \(a,b\in M\),
 
     \[
     \begin{aligned}
@@ -227,22 +235,23 @@ composition.
     \end{aligned}
     \]
 
-    Hence g o f is a homomorphism.
+    Hence \(g\circ f\) is a homomorphism.
 
 ???+ proof "Identity, units, and associativity"
 
     The identity function preserves the unit and multiplication immediately.
     The unit and associativity equations are pointwise equations of
-    underlying functions, inherited from Set.
+    underlying functions, inherited from \(\mathbf{Set}\).
 
-## 6. DiGr: directed graphs
+## 6. \(\mathbf{DiGr}\): directed graphs
 
 ### Objects and morphisms
 
-A directed graph is G=(V_G,E_G,s_G,t_G), with source and target maps
-s_G,t_G:E_G->V_G.
+A directed graph is
+\(G=(V_G,E_G,s_G,t_G)\), with source and target maps
+\(s_G,t_G:E_G\to V_G\).
 
-A graph homomorphism f:G->H is a pair
+A graph homomorphism \(f:G\to H\) is a pair
 
 \[
   f_V:V_G\to V_H,\qquad f_E:E_G\to E_H
@@ -257,7 +266,8 @@ such that
 
 ### Componentwise category-law proofs
 
-The identity is (id_V,id_E). For f:G->H and g:H->K define
+The identity is \((\mathrm{id}_{V_G},\mathrm{id}_{E_G})\). For
+\(f:G\to H\) and \(g:H\to K\), define
 
 \[
   g\circ f=(g_V\circ f_V,\ g_E\circ f_E).
@@ -277,138 +287,154 @@ The identity is (id_V,id_E). For f:G->H and g:H->K define
     \end{aligned}
     \]
 
-    The target equation is identical with t in place of s. Thus composition
-    is closed.
+    The target equation is identical with \(t\) in place of \(s\). Thus
+    composition is closed.
 
 ???+ proof "Identity, units, and associativity"
 
-    The identity components commute with s_G and t_G. Unit and associativity
-    follow by equality of vertex components and edge components; each
-    component equality is the ordinary function law in Set.
+    The identity components commute with \(s_G\) and \(t_G\). Unit and
+    associativity follow by equality of vertex components and edge components;
+    each component equality is the ordinary function law in \(\mathbf{Set}\).
 
-## 7. Pos: posets and monotone maps
+## 7. \(\mathbf{Pos}\): posets and monotone maps
 
 ### Objects and morphisms
 
-A poset is a pair (P, <=_P) whose relation is reflexive, transitive, and
-antisymmetric. A morphism f:(P,<=_P)->(Q,<=_Q) is monotone:
+A poset is a pair \((P,\leq_P)\) whose relation is reflexive, transitive, and
+antisymmetric. A morphism
+\(f:(P,\leq_P)\to(Q,\leq_Q)\) is monotone:
 
 \[
-  x\le_P y \Longrightarrow f(x)\le_Q f(y).
+  x\leq_P y\Longrightarrow f(x)\leq_Q f(y).
 \]
 
 ### Category-law proofs
 
 ???+ proof "Identity and composition are monotone"
 
-    If x<=_P y, then id_P(x)=x<=_P y=id_P(y), so the identity is
+    If \(x\leq_P y\), then
+    \(\mathrm{id}_P(x)=x\leq_P y=\mathrm{id}_P(y)\), so the identity is
     monotone.
 
-    If f:P->Q and g:Q->R are monotone, then x<=_P y implies
+    If \(f:P\to Q\) and \(g:Q\to R\) are monotone, then
+    \(x\leq_P y\) implies
 
     \[
-      (g\circ f)(x)=g(f(x))\le_R g(f(y))=(g\circ f)(y).
+      (g\circ f)(x)=g(f(x))\leq_R g(f(y))=(g\circ f)(y).
     \]
 
     Therefore composition is closed. Units and associativity are pointwise
-    function equalities inherited from Set.
+    function equalities inherited from \(\mathbf{Set}\).
 
 ## 8. Preorders as thin categories
 
-Let (P,<=) be a preorder: <= is reflexive and transitive, without requiring
-antisymmetry. Define a category P_<= by:
+Let \((P,\leq)\) be a preorder: \(\leq\) is reflexive and transitive, without
+requiring antisymmetry. Define a category \(\mathcal P_{\leq}\) by:
 
-- objects: the elements x in P;
-- a unique morphism x->y exactly when x<=y;
-- no morphism x->y when x<=y is false.
+- objects: the elements \(x\in P\);
+- a unique morphism \(x\to y\) exactly when \(x\leq y\);
+- no morphism \(x\to y\) when \(x\leq y\) is false.
 
-Reflexivity supplies id_x. Transitivity supplies the composite of the arrows
-x->y and y->z. Any two unit composites, or any two bracketings of a triple
-composite, are parallel arrows and therefore equal because the category is
-thin.
+Reflexivity supplies \(\mathrm{id}_x\). Transitivity supplies the composite of
+the arrows \(x\to y\) and \(y\to z\). Any two unit composites, or any two
+bracketings of a triple composite, are parallel arrows and therefore equal
+because the category is thin.
 
-### Relation to Pos
+### Relation to \(\mathbf{Pos}\)
 
-Every poset is a preorder, so a poset can be viewed as a thin category.
-This is different from Pos: Pos has entire posets as objects and monotone
-functions as morphisms. The preorder category associated with P has the
-elements of P as objects and at most one arrow between two elements.
+Every poset is a preorder, so a poset can be viewed as a thin category. This
+is different from \(\mathbf{Pos}\): \(\mathbf{Pos}\) has entire posets as
+objects and monotone functions as morphisms. The preorder category associated
+with \(P\) has the elements of \(P\) as objects and at most one arrow between
+two elements.
 
 ## 9. Opposite categories
 
-For a category C, the opposite category C^op has the same objects, reverses
-all morphisms, keeps the same identities, and reverses composition:
+For a category \(\mathcal C\), the opposite category \(\mathcal C^{op}\) has
+the same objects, reverses all morphisms, keeps the same identities, and
+reverses composition:
 
 \[
   f^{op}\circ_{op}g^{op}=(g\circ f)^{op}.
 \]
 
-If f:A->B and g:B->C in C, then f^op:B->A and g^op:C->B in C^op,
-and their composite is (g o f)^op:C->A.
+If \(f:A\to B\) and \(g:B\to C\) in \(\mathcal C\), then
+\(f^{op}:B\to A\) and \(g^{op}:C\to B\) in \(\mathcal C^{op}\), and their
+composite is \((g\circ f)^{op}:C\to A\).
 
 ???+ proof "Opposite category laws"
 
-    The unit laws in C^op are the corresponding unit laws in C:
+    The unit laws in \(\mathcal C^{op}\) are the corresponding unit laws in
+    \(\mathcal C\):
 
     \[
-      f^{op}\circ_{op}id_B=(id_B\circ f)^{op}=f^{op},
+      f^{op}\circ_{op}\mathrm{id}_B
+        =(\mathrm{id}_B\circ f)^{op}=f^{op},
       \qquad
-      id_A\circ_{op}f^{op}=(f\circ id_A)^{op}=f^{op}.
+      \mathrm{id}_A\circ_{op}f^{op}
+        =(f\circ\mathrm{id}_A)^{op}=f^{op}.
     \]
 
-    Associativity follows from associativity in C after reversing the order
-    of the composite. Equality in C^op is inherited from equality in C.
+    Associativity follows from associativity in \(\mathcal C\) after reversing
+    the order of the composite. Equality in \(\mathcal C^{op}\) is inherited
+    from equality in \(\mathcal C\).
 
-## 10. omegaCPO: omega-complete partial orders
+## 10. \(\omega\mathbf{CPO}\): omega-complete partial orders
 
 ### Objects and chains
 
-Write omega for the poset (N,<=). An omega-chain in a poset P is a monotone
-map c:omega->P; write c_n for c(n).
+Write \(\omega\) for the poset \((\mathbb N,\leq)\). An \(\omega\)-chain in a
+poset \(P\) is a monotone map \(c:\omega\to P\); write \(c_n=c(n)\).
 
-An omega-complete partial order, or omegaCPO, is a poset P in which every
-omega-chain has a supremum sup c. It is the least upper bound:
+An omega-complete partial order, or \(\omega\mathbf{CPO}\), is a poset \(P\)
+in which every \(\omega\)-chain has a supremum \(\sup c\). It is the least
+upper bound:
 
 \[
-  c_n\le \sup c\quad\text{for all }n,
+  c_n\leq\sup c\quad\text{for all }n,
 \]
 
-and if u is another upper bound, then sup c<=u.
+and if \(u\) is another upper bound, then \(\sup c\leq u\).
 
 ### Morphisms and based variants
 
-A morphism f:P->Q between omegaCPOs is monotone and preserves suprema:
+A morphism \(f:P\to Q\) between \(\omega\mathbf{CPO}\)s is monotone and
+preserves suprema:
 
 \[
   f(\sup c)=\sup(f_*c),
   \qquad (f_*c)_n=f(c_n).
 \]
 
-Such a map is continuous (Scott-continuous). The category of omegaCPOs and
-continuous maps is omegaCPO.
+Such a map is continuous (Scott-continuous). The category of
+\(\omega\mathbf{CPO}\)s and continuous maps is \(\omega\mathbf{CPO}\).
 
-If an omegaCPO has a least element bottom_P, it is based. A continuous map is
-strict when f(bottom_P)=bottom_Q. The textbook distinguishes:
+If an \(\omega\mathbf{CPO}\) has a least element \(\bot_P\), it is based. A
+continuous map is strict when \(f(\bot_P)=\bot_Q\). The textbook distinguishes:
 
-- omegaCPO_bottom: based omegaCPOs with all continuous maps;
-- omegaCPO_strict: based omegaCPOs with strict continuous maps.
+- \(\omega\mathbf{CPO}_{\bot}\): based \(\omega\mathbf{CPO}\)s with all
+  continuous maps;
+- \(\omega\mathbf{CPO}_{s}\): based \(\omega\mathbf{CPO}\)s with strict
+  continuous maps.
 
 Basedness is an object condition; strictness is an additional morphism
 condition. A continuous map need not be strict.
 
 ???+ proof "Identity is continuous"
 
-    For every omega-chain c,
+    For every \(\omega\)-chain \(c\),
 
     \[
-      id_P(\sup c)=\sup c=\sup(id_P{}_*(c)).
+      \mathrm{id}_P(\sup c)=\sup c=\sup((\mathrm{id}_P)_*c).
     \]
 
-    Thus id_P is continuous. If P is based, id_P is strict.
+    Thus \(\mathrm{id}_P\) is continuous. If \(P\) is based, then
+    \(\mathrm{id}_P(\bot_P)=\bot_P\), so it is strict.
 
 ???+ proof "Composition is continuous"
 
-    Let f:P->Q and g:Q->R be continuous. For an omega-chain c in P,
+    Let \(f:P\to Q\) and \(g:Q\to R\) be continuous. For an \(\omega\)-chain
+    \(c\) in \(P\),
 
     \[
     \begin{aligned}
@@ -420,10 +446,10 @@ condition. A continuous map need not be strict.
     \end{aligned}
     \]
 
-    Thus g o f is continuous. If f and g are strict, then
+    Thus \(g\circ f\) is continuous. If \(f\) and \(g\) are strict, then
 
     \[
-      (g\circ f)(bottom_P)=g(bottom_Q)=bottom_R,
+      (g\circ f)(\bot_P)=g(\bot_Q)=\bot_R,
     \]
 
     so strict maps are closed under composition.
@@ -432,18 +458,22 @@ condition. A continuous map need not be strict.
 
 | Model | Objects | Morphisms | Identity | Composition | Equality method |
 |---|---|---|---|---|---|
-| Set | Sets | Functions | Identity function | Function composition | Pointwise |
-| Set_bullet | Based sets (X,x0) | Basepoint-preserving functions | Identity function | Function composition | Pointwise plus basepoint |
-| Rel | Sets | Relations R subseteq X times Y | Diagonal relation | Existential relational composition | Membership equivalence |
-| Mon | Monoids | Unit- and multiplication-preserving functions | Identity homomorphism | Function composition | Pointwise plus structure |
-| DiGr | Graphs (V,E,s,t) | Vertex/edge maps commuting with s,t | Pair of identities | Componentwise composition | Componentwise |
-| Pos | Posets | Monotone functions | Identity function | Function composition | Pointwise plus order |
-| Preorder category | Elements of a preorder | Unique arrow x->y iff x<=y | Unique x->x | Transitivity | Uniqueness |
-| C^op | Objects of C | Reversed morphisms | Same identity | Reversed composition | Inherited |
-| omegaCPO | omegaCPOs | Continuous maps | Identity map | Function composition | Pointwise on chains |
+| \(\mathbf{Set}\) | Sets | Functions | \(\mathrm{id}\) | Function composition | Pointwise |
+| \(\mathbf{Set}_{\bullet}\) | Based sets \((X,x_0)\) | Basepoint-preserving functions | \(\mathrm{id}\) | Function composition | Pointwise; basepoint preservation is a morphism condition |
+| \(\mathbf{Rel}\) | Sets | Relations \(R\subseteq X\times Y\) | Diagonal relation | Existential relational composition | Membership equivalence |
+| \(\mathbf{Mon}\) | Monoids | Unit- and multiplication-preserving functions | Identity homomorphism | Function composition | Pointwise; structure preservation is a morphism condition |
+| \(\mathbf{DiGr}\) | Graphs \((V,E,s,t)\) | Vertex/edge maps commuting with \(s,t\) | Pair of identities | Componentwise composition | Componentwise |
+| \(\mathbf{Pos}\) | Posets | Monotone functions | Identity function | Function composition | Pointwise; monotonicity is a morphism condition |
+| Preorder category | Elements of a preorder | Unique arrow \(x\to y\) iff \(x\leq y\) | Unique \(x\to x\) | Transitivity | Uniqueness |
+| \(\mathcal C^{op}\) | Objects of \(\mathcal C\) | Reversed morphisms | Same identity | Reversed composition | Inherited |
+| \(\omega\mathbf{CPO}\) | \(\omega\mathbf{CPO}\)s | Continuous maps | Identity map | Function composition | Pointwise equality; supremum preservation is continuity |
 
-The based variants add the distinction that omegaCPO_bottom allows all
-continuous maps, while omegaCPO_strict restricts to strict continuous maps.
+In the last row, equality of two already valid continuous functions is ordinary
+pointwise equality on elements. Preservation of \(\omega\)-chain suprema is a
+separate condition used to prove that a function is continuous. The same
+distinction applies to basepoint preservation, monotonicity, and preservation
+of monoid operations: these are conditions for being a valid morphism, not
+extra conditions for equality between valid morphisms.
 
 ## 12. General proof strategies
 
@@ -458,14 +488,14 @@ A reliable template for structured categories is:
    componentwise equality for tuples, membership equivalence for relations,
    or uniqueness for thin categories.
 5. **Apply the ordinary laws.** After closure, unit and associativity usually
-   reduce to Set or to the original category.
+   reduce to \(\mathbf{Set}\) or to the original category.
 
 For domain-theoretic proofs, keep two obligations separate:
 
 - monotonicity compares individual elements of ordered domains;
-- continuity compares the image of an entire omega-chain with the supremum of
-  its image chain.
+- continuity compares the image of an entire \(\omega\)-chain with the supremum
+  of its image chain.
 
 For based models, state explicitly whether a morphism is merely continuous or
 is required to be strict. That distinction is essential in
-omegaCPO_bottom versus omegaCPO_strict.
+\(\omega\mathbf{CPO}_{\bot}\) versus \(\omega\mathbf{CPO}_{s}\).
