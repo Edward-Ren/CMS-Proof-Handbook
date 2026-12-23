@@ -1,0 +1,54 @@
+site_name: CMS Proof Handbook
+site_description: A personal proof handbook for Computational Models and Semantics
+site_url: https://edward-ren.github.io/CMS-Proof-Handbook/
+repo_url: https://github.com/Edward-Ren/CMS-Proof-Handbook
+repo_name: Edward-Ren/CMS-Proof-Handbook
+
+theme:
+  name: material
+  language: en
+  features:
+    - navigation.sections
+    - navigation.top
+    - search.suggest
+    - search.highlight
+    - content.code.copy
+  palette:
+    - media: "(prefers-color-scheme: light)"
+      scheme: default
+      toggle:
+        icon: material/brightness-7
+        name: Switch to dark mode
+    - media: "(prefers-color-scheme: dark)"
+      scheme: slate
+      toggle:
+        icon: material/brightness-4
+        name: Switch to light mode
+  font:
+    text: Inter
+    code: Roboto Mono
+
+markdown_extensions:
+  - admonition
+  - attr_list
+  - md_in_html
+  - pymdownx.details
+  - pymdownx.superfences
+  - pymdownx.arithmatex:
+      generic: true
+
+extra_css:
+  - stylesheets/extra.css
+
+extra_javascript:
+  - javascripts/proof-controls.js
+  - https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js
+
+nav:
+  - Home: index.md
+  - Categories: categories/index.md
+  - Functors:
+      - Overview: functors/index.md
+      - Problem 2.3(b) — Probability Distribution Functor: functors/distribution.md
+      - Exercise E3.10(a) — Opposite Category Functor: functors/opposite-category.md
+  - Natural Transformations: natural-transformations/index.md

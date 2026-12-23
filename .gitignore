@@ -1,0 +1,13 @@
+# The authoritative textbook is local source material and must never be published.
+*.pdf
+
+# Generated documentation output and local inspection artefacts.
+site/
+_pdf_pages/
+__pycache__/
+.pytest_cache/
+
+# Local virtual environments.
+.venv/
+venv/
+env/

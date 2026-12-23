@@ -1,0 +1,61 @@
+:root {
+  --md-text-font: "Inter", "Segoe UI", sans-serif;
+  --md-code-font: "Cascadia Code", Consolas, monospace;
+}
+
+.md-grid {
+  max-width: 76rem;
+}
+
+.md-content {
+  max-width: 54rem;
+}
+
+.md-typeset h1 {
+  font-weight: 650;
+  letter-spacing: -0.02em;
+}
+
+.md-typeset h2 {
+  margin-top: 2rem;
+}
+
+.md-typeset .admonition,
+.md-typeset details {
+  border-radius: 0.35rem;
+}
+
+.proof-controls {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+  margin: 0.75rem 0 1.25rem;
+}
+
+.proof-control {
+  border: 1px solid var(--md-default-fg-color--lightest);
+  border-radius: 0.25rem;
+  background: var(--md-default-bg-color);
+  color: var(--md-default-fg-color);
+  cursor: pointer;
+  font: inherit;
+  padding: 0.45rem 0.75rem;
+}
+
+.proof-control:hover,
+.proof-control:focus-visible {
+  border-color: var(--md-primary-fg-color);
+  color: var(--md-primary-fg-color);
+}
+
+.source-text {
+  border-left-color: #607d8b;
+}
+
+.reference-table {
+  width: 100%;
+}
+
+.reference-table th {
+  width: 11rem;
+}
