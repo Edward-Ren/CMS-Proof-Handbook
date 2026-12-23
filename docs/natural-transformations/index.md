@@ -1,3 +1,5 @@
 # Natural Transformations
 
-This section is reserved for future exercises. No exercises have been added here yet.
+The current natural-transformation exercise is:
+
+- [Exercise E3.8 — Inclusion as a Natural Transformation](inclusion.md)

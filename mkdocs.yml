@@ -51,4 +51,6 @@ nav:
       - Overview: functors/index.md
       - Problem 2.3(b) — Probability Distribution Functor: functors/distribution.md
       - Exercise E3.10(a) — Opposite Category Functor: functors/opposite-category.md
-  - Natural Transformations: natural-transformations/index.md
+  - Natural Transformations:
+      - Overview: natural-transformations/index.md
+      - Exercise E3.8 — Inclusion as a Natural Transformation: natural-transformations/inclusion.md
