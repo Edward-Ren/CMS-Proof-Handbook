@@ -56,6 +56,13 @@
   width: 100%;
 }
 
+.arithmatex {
+  max-width: 100%;
+  overflow-x: auto;
+  overflow-y: hidden;
+  padding-bottom: 0.15rem;
+}
+
 .reference-table th {
   width: 11rem;
 }
@@ -134,5 +141,9 @@
 
   .commutative-diagram .diagram-object {
     min-width: 4.5rem;
+  }
+
+  .arithmatex {
+    font-size: 0.95em;
   }
 }

@@ -1051,22 +1051,22 @@ S_y=\{x\in\operatorname{supp}\delta\mid f(x)=y\}.
 <summary>Step 4 — Preservation of identities</summary>
 <p>Let <span class="arithmatex">\(X\)</span> be a set. We prove</p>
 <div class="arithmatex">\[
-\mathcal D(id_X)=id_{\mathcal DX}.
+\mathcal D(\mathrm{id}_X)=\mathrm{id}_{\mathcal DX}.
 \]</div>
 <p>Let <span class="arithmatex">\(\delta\in\mathcal DX\)</span> and <span class="arithmatex">\(y\in X\)</span>. By the definition of the morphism mapping,</p>
 <div class="arithmatex">\[
 \begin{aligned}
-(\mathcal D(id_X))(\delta)(y)
-&amp;=\sum_{\substack{x\in\operatorname{supp}\delta\\id_X(x)=y}}\delta(x)\\
+(\mathcal D(\mathrm{id}_X))(\delta)(y)
+&amp;=\sum_{\substack{x\in\operatorname{supp}\delta\\\mathrm{id}_X(x)=y}}\delta(x)\\
 &amp;=\sum_{\substack{x\in\operatorname{supp}\delta\\x=y}}\delta(x)\\
 &amp;=\delta(y)\\
-&amp;=id_{\mathcal DX}(\delta)(y).
+&amp;=\mathrm{id}_{\mathcal DX}(\delta)(y).
 \end{aligned}
 \]</div>
-<p>The second equality uses <span class="arithmatex">\(id_X(x)=x\)</span>. For the third equality, if <span class="arithmatex">\(y\in\operatorname{supp}\delta\)</span>, the condition <span class="arithmatex">\(x=y\)</span> selects the single term <span class="arithmatex">\(\delta(y)\)</span>. If <span class="arithmatex">\(y\notin\operatorname{supp}\delta\)</span>, the indexed set is empty and the sum is <span class="arithmatex">\(0\)</span>; by the definition of support, <span class="arithmatex">\(\delta(y)=0\)</span> in that case. Thus the equality holds in both cases. The last equality is the definition of the identity function on the set <span class="arithmatex">\(\mathcal DX\)</span>: it sends <span class="arithmatex">\(\delta\)</span> to <span class="arithmatex">\(\delta\)</span>, so its value at <span class="arithmatex">\(y\)</span> is <span class="arithmatex">\(\delta(y)\)</span>.</p>
-<p>The two functions <span class="arithmatex">\((\mathcal D(id_X))(\delta)\)</span> and <span class="arithmatex">\(id_{\mathcal DX}(\delta)\)</span> have the same value for every <span class="arithmatex">\(y\in X\)</span>. They are therefore equal by pointwise equality. Since this holds for every <span class="arithmatex">\(\delta\in\mathcal DX\)</span>,</p>
+<p>The second equality uses <span class="arithmatex">\(\mathrm{id}_X(x)=x\)</span>. For the third equality, if <span class="arithmatex">\(y\in\operatorname{supp}\delta\)</span>, the condition <span class="arithmatex">\(x=y\)</span> selects the single term <span class="arithmatex">\(\delta(y)\)</span>. If <span class="arithmatex">\(y\notin\operatorname{supp}\delta\)</span>, the indexed set is empty and the sum is <span class="arithmatex">\(0\)</span>; by the definition of support, <span class="arithmatex">\(\delta(y)=0\)</span> in that case. Thus the equality holds in both cases. The last equality is the definition of the identity function on the set <span class="arithmatex">\(\mathcal DX\)</span>: it sends <span class="arithmatex">\(\delta\)</span> to <span class="arithmatex">\(\delta\)</span>, so its value at <span class="arithmatex">\(y\)</span> is <span class="arithmatex">\(\delta(y)\)</span>.</p>
+<p>The two functions <span class="arithmatex">\((\mathcal D(\mathrm{id}_X))(\delta)\)</span> and <span class="arithmatex">\(\mathrm{id}_{\mathcal DX}(\delta)\)</span> have the same value for every <span class="arithmatex">\(y\in X\)</span>. They are therefore equal by pointwise equality. Since this holds for every <span class="arithmatex">\(\delta\in\mathcal DX\)</span>,</p>
 <div class="arithmatex">\[
-\mathcal D(id_X)=id_{\mathcal DX}.
+\mathcal D(\mathrm{id}_X)=\mathrm{id}_{\mathcal DX}.
 \]</div>
 </details>
 <details class="proof" open="open">
