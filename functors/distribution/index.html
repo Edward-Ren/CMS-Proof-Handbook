@@ -1,0 +1,1102 @@
+
+<!doctype html>
+<html lang="en" class="no-js">
+  <head>
+    
+      <meta charset="utf-8">
+      <meta name="viewport" content="width=device-width,initial-scale=1">
+      
+        <meta name="description" content="A personal proof handbook for Computational Models and Semantics">
+      
+      
+      
+        <link rel="canonical" href="https://edward-ren.github.io/CMS-Proof-Handbook/functors/distribution/">
+      
+      
+        <link rel="prev" href="../">
+      
+      
+        <link rel="next" href="../opposite-category/">
+      
+      
+        
+      
+      
+      <link rel="icon" href="../../assets/images/favicon.png">
+      <meta name="generator" content="mkdocs-1.6.1, mkdocs-material-9.7.7">
+    
+    
+      
+        <title>Problem 2.3(b) — Probability Distribution Functor - CMS Proof Handbook</title>
+      
+    
+    
+      <link rel="stylesheet" href="../../assets/stylesheets/main.ec1eaa64.min.css">
+      
+        
+        <link rel="stylesheet" href="../../assets/stylesheets/palette.ab4e12ef.min.css">
+      
+      
+
+
+    
+    
+      
+    
+    
+      
+        
+        
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+        <link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Inter:300,300i,400,400i,700,700i%7CRoboto+Mono:400,400i,700,700i&display=fallback">
+        <style>:root{--md-text-font:"Inter";--md-code-font:"Roboto Mono"}</style>
+      
+    
+    
+      <link rel="stylesheet" href="../../stylesheets/extra.css">
+    
+    <script>__md_scope=new URL("../..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+    
+      
+
+    
+    
+  </head>
+  
+  
+    
+    
+      
+    
+    
+    
+    
+    <body dir="ltr" data-md-color-scheme="default" data-md-color-primary="indigo" data-md-color-accent="indigo">
+  
+    
+    <input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+    <input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+    <label class="md-overlay" for="__drawer"></label>
+    <div data-md-component="skip">
+      
+        
+        <a href="#problem-23b-probability-distribution-functor" class="md-skip">
+          Skip to content
+        </a>
+      
+    </div>
+    <div data-md-component="announce">
+      
+    </div>
+    
+    
+      
+
+  
+
+<header class="md-header md-header--shadow" data-md-component="header">
+  <nav class="md-header__inner md-grid" aria-label="Header">
+    <a href="../.." title="CMS Proof Handbook" class="md-header__button md-logo" aria-label="CMS Proof Handbook" data-md-component="logo">
+      
+  
+  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 8a3 3 0 0 0 3-3 3 3 0 0 0-3-3 3 3 0 0 0-3 3 3 3 0 0 0 3 3m0 3.54C9.64 9.35 6.5 8 3 8v11c3.5 0 6.64 1.35 9 3.54 2.36-2.19 5.5-3.54 9-3.54V8c-3.5 0-6.64 1.35-9 3.54"/></svg>
+
+    </a>
+    <label class="md-header__button md-icon" for="__drawer">
+      
+      <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+    </label>
+    <div class="md-header__title" data-md-component="header-title">
+      <div class="md-header__ellipsis">
+        <div class="md-header__topic">
+          <span class="md-ellipsis">
+            CMS Proof Handbook
+          </span>
+        </div>
+        <div class="md-header__topic" data-md-component="header-topic">
+          <span class="md-ellipsis">
+            
+              Problem 2.3(b) — Probability Distribution Functor
+            
+          </span>
+        </div>
+      </div>
+    </div>
+    
+      
+        <form class="md-header__option" data-md-component="palette">
+  
+    
+    
+    
+    <input class="md-option" data-md-color-media="(prefers-color-scheme: light)" data-md-color-scheme="default" data-md-color-primary="indigo" data-md-color-accent="indigo"  aria-label="Switch to dark mode"  type="radio" name="__palette" id="__palette_0">
+    
+      <label class="md-header__button md-icon" title="Switch to dark mode" for="__palette_1" hidden>
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 8a4 4 0 0 0-4 4 4 4 0 0 0 4 4 4 4 0 0 0 4-4 4 4 0 0 0-4-4m0 10a6 6 0 0 1-6-6 6 6 0 0 1 6-6 6 6 0 0 1 6 6 6 6 0 0 1-6 6m8-9.31V4h-4.69L12 .69 8.69 4H4v4.69L.69 12 4 15.31V20h4.69L12 23.31 15.31 20H20v-4.69L23.31 12z"/></svg>
+      </label>
+    
+  
+    
+    
+    
+    <input class="md-option" data-md-color-media="(prefers-color-scheme: dark)" data-md-color-scheme="slate" data-md-color-primary="indigo" data-md-color-accent="indigo"  aria-label="Switch to light mode"  type="radio" name="__palette" id="__palette_1">
+    
+      <label class="md-header__button md-icon" title="Switch to light mode" for="__palette_0" hidden>
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 18c-.89 0-1.74-.2-2.5-.55C11.56 16.5 13 14.42 13 12s-1.44-4.5-3.5-5.45C10.26 6.2 11.11 6 12 6a6 6 0 0 1 6 6 6 6 0 0 1-6 6m8-9.31V4h-4.69L12 .69 8.69 4H4v4.69L.69 12 4 15.31V20h4.69L12 23.31 15.31 20H20v-4.69L23.31 12z"/></svg>
+      </label>
+    
+  
+</form>
+      
+    
+    
+      <script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+    
+    
+    
+      
+      
+        <label class="md-header__button md-icon" for="__search">
+          
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+        </label>
+        <div class="md-search" data-md-component="search" role="dialog">
+  <label class="md-search__overlay" for="__search"></label>
+  <div class="md-search__inner" role="search">
+    <form class="md-search__form" name="search">
+      <input type="text" class="md-search__input" name="query" aria-label="Search" placeholder="Search" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+      <label class="md-search__icon md-icon" for="__search">
+        
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+        
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+      </label>
+      <nav class="md-search__options" aria-label="Search">
+        
+        <button type="reset" class="md-search__icon md-icon" title="Clear" aria-label="Clear" tabindex="-1">
+          
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+        </button>
+      </nav>
+      
+        <div class="md-search__suggest" data-md-component="search-suggest"></div>
+      
+    </form>
+    <div class="md-search__output">
+      <div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
+        <div class="md-search-result" data-md-component="search-result">
+          <div class="md-search-result__meta">
+            Initializing search
+          </div>
+          <ol class="md-search-result__list" role="presentation"></ol>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+      
+    
+    
+      <div class="md-header__source">
+        <a href="https://github.com/Edward-Ren/CMS-Proof-Handbook" title="Go to repository" class="md-source" data-md-component="source">
+  <div class="md-source__icon md-icon">
+    
+    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 448 512"><!--! Font Awesome Free 7.1.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2025 Fonticons, Inc.--><path d="M439.6 236.1 244 40.5c-5.4-5.5-12.8-8.5-20.4-8.5s-15 3-20.4 8.4L162.5 81l51.5 51.5c27.1-9.1 52.7 16.8 43.4 43.7l49.7 49.7c34.2-11.8 61.2 31 35.5 56.7-26.5 26.5-70.2-2.9-56-37.3L240.3 199v121.9c25.3 12.5 22.3 41.8 9.1 55-6.4 6.4-15.2 10.1-24.3 10.1s-17.8-3.6-24.3-10.1c-17.6-17.6-11.1-46.9 11.2-56v-123c-20.8-8.5-24.6-30.7-18.6-45L142.6 101 8.5 235.1C3 240.6 0 247.9 0 255.5s3 15 8.5 20.4l195.6 195.7c5.4 5.4 12.7 8.4 20.4 8.4s15-3 20.4-8.4l194.7-194.7c5.4-5.4 8.4-12.8 8.4-20.4s-3-15-8.4-20.4"/></svg>
+  </div>
+  <div class="md-source__repository">
+    Edward-Ren/CMS-Proof-Handbook
+  </div>
+</a>
+      </div>
+    
+  </nav>
+  
+</header>
+    
+    <div class="md-container" data-md-component="container">
+      
+      
+        
+          
+        
+      
+      <main class="md-main" data-md-component="main">
+        <div class="md-main__inner md-grid">
+          
+            
+              
+              <div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+                <div class="md-sidebar__scrollwrap">
+                  <div class="md-sidebar__inner">
+                    
+
+
+
+<nav class="md-nav md-nav--primary" aria-label="Navigation" data-md-level="0">
+  <label class="md-nav__title" for="__drawer">
+    <a href="../.." title="CMS Proof Handbook" class="md-nav__button md-logo" aria-label="CMS Proof Handbook" data-md-component="logo">
+      
+  
+  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 8a3 3 0 0 0 3-3 3 3 0 0 0-3-3 3 3 0 0 0-3 3 3 3 0 0 0 3 3m0 3.54C9.64 9.35 6.5 8 3 8v11c3.5 0 6.64 1.35 9 3.54 2.36-2.19 5.5-3.54 9-3.54V8c-3.5 0-6.64 1.35-9 3.54"/></svg>
+
+    </a>
+    CMS Proof Handbook
+  </label>
+  
+    <div class="md-nav__source">
+      <a href="https://github.com/Edward-Ren/CMS-Proof-Handbook" title="Go to repository" class="md-source" data-md-component="source">
+  <div class="md-source__icon md-icon">
+    
+    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 448 512"><!--! Font Awesome Free 7.1.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2025 Fonticons, Inc.--><path d="M439.6 236.1 244 40.5c-5.4-5.5-12.8-8.5-20.4-8.5s-15 3-20.4 8.4L162.5 81l51.5 51.5c27.1-9.1 52.7 16.8 43.4 43.7l49.7 49.7c34.2-11.8 61.2 31 35.5 56.7-26.5 26.5-70.2-2.9-56-37.3L240.3 199v121.9c25.3 12.5 22.3 41.8 9.1 55-6.4 6.4-15.2 10.1-24.3 10.1s-17.8-3.6-24.3-10.1c-17.6-17.6-11.1-46.9 11.2-56v-123c-20.8-8.5-24.6-30.7-18.6-45L142.6 101 8.5 235.1C3 240.6 0 247.9 0 255.5s3 15 8.5 20.4l195.6 195.7c5.4 5.4 12.7 8.4 20.4 8.4s15-3 20.4-8.4l194.7-194.7c5.4-5.4 8.4-12.8 8.4-20.4s-3-15-8.4-20.4"/></svg>
+  </div>
+  <div class="md-source__repository">
+    Edward-Ren/CMS-Proof-Handbook
+  </div>
+</a>
+    </div>
+  
+  <ul class="md-nav__list" data-md-scrollfix>
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../.." class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Home
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../categories/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Categories
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+    
+  
+  
+  
+    
+    
+    
+    
+      
+        
+        
+      
+    
+    
+    <li class="md-nav__item md-nav__item--active md-nav__item--section md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_3" checked>
+        
+          
+          <label class="md-nav__link" for="__nav_3" id="__nav_3_label" tabindex="">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Functors
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_3_label" aria-expanded="true">
+          <label class="md-nav__title" for="__nav_3">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    Functors
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Overview
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+    
+  
+  
+  
+    <li class="md-nav__item md-nav__item--active">
+      
+      <input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+      
+      
+        
+      
+      
+        <label class="md-nav__link md-nav__link--active" for="__toc">
+          
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Problem 2.3(b) — Probability Distribution Functor
+  
+
+    
+  </span>
+  
+  
+
+          <span class="md-nav__icon md-icon"></span>
+        </label>
+      
+      <a href="./" class="md-nav__link md-nav__link--active">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Problem 2.3(b) — Probability Distribution Functor
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+      
+        
+
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+  
+  
+  
+    
+  
+  
+    <label class="md-nav__title" for="__toc">
+      <span class="md-nav__icon md-icon"></span>
+      Table of contents
+    </label>
+    <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+      
+        <li class="md-nav__item">
+  <a href="#textbook-reference" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Textbook reference
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#original-question" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Original Question
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#given" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Given
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#to-prove" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        To Prove
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#complete-proof" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Complete Proof
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Complete Proof">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#step-31-range" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Step 3.1 — Range
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#step-32-finite-support" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Step 3.2 — Finite support
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#step-33-total-probability" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Step 3.3 — Total probability
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#conclusion" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Conclusion
+      
+    </span>
+  </a>
+  
+</li>
+      
+    </ul>
+  
+</nav>
+      
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../opposite-category/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Exercise E3.10(a) — Opposite Category Functor
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../natural-transformations/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Natural Transformations
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+  </ul>
+</nav>
+                  </div>
+                </div>
+              </div>
+            
+            
+              
+              <div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+                <div class="md-sidebar__scrollwrap">
+                  <div class="md-sidebar__inner">
+                    
+
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+  
+  
+  
+    
+  
+  
+    <label class="md-nav__title" for="__toc">
+      <span class="md-nav__icon md-icon"></span>
+      Table of contents
+    </label>
+    <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+      
+        <li class="md-nav__item">
+  <a href="#textbook-reference" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Textbook reference
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#original-question" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Original Question
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#given" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Given
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#to-prove" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        To Prove
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#complete-proof" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Complete Proof
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Complete Proof">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#step-31-range" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Step 3.1 — Range
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#step-32-finite-support" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Step 3.2 — Finite support
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#step-33-total-probability" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Step 3.3 — Total probability
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#conclusion" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Conclusion
+      
+    </span>
+  </a>
+  
+</li>
+      
+    </ul>
+  
+</nav>
+                  </div>
+                </div>
+              </div>
+            
+          
+          
+            <div class="md-content" data-md-component="content">
+              
+              <article class="md-content__inner md-typeset">
+                
+                  
+
+
+  
+  
+
+
+<h1 id="problem-23b-probability-distribution-functor">Problem 2.3(b) — Probability Distribution Functor</h1>
+<h2 id="textbook-reference">Textbook reference</h2>
+<table>
+<thead>
+<tr>
+<th>Item</th>
+<th>Verified reference</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Textbook</td>
+<td>Henning Basold, <em>Two-Voice Semantics</em></td>
+</tr>
+<tr>
+<td>Version</td>
+<td>v0.13.16</td>
+</tr>
+<tr>
+<td>Exercise</td>
+<td>Problem 2.3(b)</td>
+</tr>
+<tr>
+<td>Printed pages</td>
+<td>21–22</td>
+</tr>
+<tr>
+<td>PDF viewer pages inspected</td>
+<td>31–32</td>
+</tr>
+</tbody>
+</table>
+<p>The printed page numbers are the numbers printed in the textbook. The PDF viewer page numbers are listed separately because the PDF includes ten pages before printed page 1.</p>
+<h2 id="original-question">Original Question</h2>
+<p>The following is the relevant introductory text and the requested part, transcribed from the textbook.</p>
+<div class="admonition note">
+<p class="admonition-title">Original textbook context</p>
+<p><strong>Problem 2.3</strong> — Let <span class="arithmatex">\(X\)</span> be a set and denote by <span class="arithmatex">\([0,1]\)</span> the unit interval consisting of the real numbers from 0 to 1. For a map <span class="arithmatex">\(\delta:X\to[0,1]\)</span> we define the <strong>support</strong> of <span class="arithmatex">\(\delta\)</span> by</p>
+<div class="arithmatex">\[
+\operatorname{supp}\delta=\{x\in X\mid\delta(x)\neq0\}.
+\]</div>
+<p>A <strong>finite (probability) distribution</strong> over <span class="arithmatex">\(X\)</span> is a map <span class="arithmatex">\(\delta:X\to[0,1]\)</span> such that <span class="arithmatex">\(\operatorname{supp}\delta\)</span> is finite and</p>
+<div class="arithmatex">\[
+\sum_{x\in\operatorname{supp}\delta}\delta(x)=1.
+\]</div>
+<p>We denote by <span class="arithmatex">\(\mathcal DX\)</span> the set of finite distributions over <span class="arithmatex">\(X\)</span>.</p>
+<p><strong>b)</strong> Show that <span class="arithmatex">\(\mathcal D\)</span> extends to a functor <span class="arithmatex">\(\mathbf{Set}\to\mathbf{Set}\)</span>.</p>
+</div>
+<h2 id="given">Given</h2>
+<p>For every set <span class="arithmatex">\(X\)</span>, the set <span class="arithmatex">\(\mathcal DX\)</span> consists of all functions <span class="arithmatex">\(\delta:X\to[0,1]\)</span> whose support is finite and whose total probability is <span class="arithmatex">\(1\)</span>. Thus, if <span class="arithmatex">\(\delta\in\mathcal DX\)</span>, then</p>
+<div class="arithmatex">\[
+\operatorname{supp}\delta=\{x\in X\mid\delta(x)\neq0\}
+\]</div>
+<p>is finite and</p>
+<div class="arithmatex">\[
+\sum_{x\in\operatorname{supp}\delta}\delta(x)=1.
+\]</div>
+<p>For a function <span class="arithmatex">\(f:X\to Y\)</span>, we must construct a function</p>
+<div class="arithmatex">\[
+\mathcal Df:\mathcal DX\to\mathcal DY.
+\]</div>
+<h2 id="to-prove">To Prove</h2>
+<p>We must show that the object assignment <span class="arithmatex">\(X\mapsto\mathcal DX\)</span> and the morphism assignment <span class="arithmatex">\(f\mapsto\mathcal Df\)</span> define a functor <span class="arithmatex">\(\mathcal D:\mathbf{Set}\to\mathbf{Set}\)</span>. In particular, we must prove that the morphism assignment is well-defined and preserves identity functions and composition.</p>
+<h2 id="complete-proof">Complete Proof</h2>
+<details class="proof" open="open">
+<summary>Step 1 — Object mapping</summary>
+<p>Let <span class="arithmatex">\(X\)</span> be an arbitrary set. The required object mapping is</p>
+<div class="arithmatex">\[
+X\longmapsto\mathcal DX.
+\]</div>
+<p>By the definition quoted above,</p>
+<div class="arithmatex">\[
+\mathcal DX=
+\left\{
+\delta:X\to[0,1]\;\middle|\;
+\operatorname{supp}\delta\text{ is finite},
+\sum_{x\in\operatorname{supp}\delta}\delta(x)=1
+\right\}.
+\]</div>
+<p>Therefore every element <span class="arithmatex">\(\delta\in\mathcal DX\)</span> is a function with domain <span class="arithmatex">\(X\)</span> and codomain <span class="arithmatex">\([0,1]\)</span>. The notation <span class="arithmatex">\(\mathcal DX\)</span> denotes a set of functions, so <span class="arithmatex">\(\mathcal DX\)</span> is an object of <span class="arithmatex">\(\mathbf{Set}\)</span>. The same reasoning applies to every set <span class="arithmatex">\(Y\)</span>: <span class="arithmatex">\(\mathcal DY\)</span> is also a set, and hence an object of <span class="arithmatex">\(\mathbf{Set}\)</span>.</p>
+</details>
+<details class="proof" open="open">
+<summary>Step 2 — Morphism mapping</summary>
+<p>Let <span class="arithmatex">\(f:X\to Y\)</span> be an arbitrary function. Let <span class="arithmatex">\(\delta\in\mathcal DX\)</span>. Thus <span class="arithmatex">\(\delta:X\to[0,1]\)</span>, and its support</p>
+<div class="arithmatex">\[
+S=\operatorname{supp}\delta
+\]</div>
+<p>is a finite subset of <span class="arithmatex">\(X\)</span>.</p>
+<p>We construct a new function <span class="arithmatex">\(\gamma:Y\to[0,1]\)</span> by defining, for every <span class="arithmatex">\(y\in Y\)</span>,</p>
+<div class="arithmatex">\[
+\gamma(y)=
+\sum_{\substack{x\in\operatorname{supp}\delta\\f(x)=y}}
+\delta(x).
+\]</div>
+<p>The sum collects the probabilities of all elements <span class="arithmatex">\(x\)</span> in the support of <span class="arithmatex">\(\delta\)</span> that are sent by <span class="arithmatex">\(f\)</span> to the same element <span class="arithmatex">\(y\in Y\)</span>. This is necessary because different elements of <span class="arithmatex">\(X\)</span> can have the same image under <span class="arithmatex">\(f\)</span>, and their probabilities must then be added together.</p>
+<p>Define the image of <span class="arithmatex">\(\delta\)</span> under the proposed morphism mapping by</p>
+<div class="arithmatex">\[
+(\mathcal Df)(\delta)=\gamma.
+\]</div>
+<p>Here <span class="arithmatex">\(f\)</span> has type <span class="arithmatex">\(X\to Y\)</span>, <span class="arithmatex">\(\delta\)</span> has type <span class="arithmatex">\(X\to[0,1]\)</span>, <span class="arithmatex">\(\gamma\)</span> has type <span class="arithmatex">\(Y\to[0,1]\)</span>, and the proposed mapping has type</p>
+<div class="arithmatex">\[
+\mathcal Df:\mathcal DX\to\mathcal DY.
+\]</div>
+<p>It remains to prove that <span class="arithmatex">\(\gamma\)</span> really belongs to <span class="arithmatex">\(\mathcal DY\)</span>. That is the well-definedness argument in the next step.</p>
+</details>
+<details class="proof" open="open">
+<summary>Step 3 — Well-definedness</summary>
+<p>We prove that the function <span class="arithmatex">\(\gamma:Y\to[0,1]\)</span> constructed above is a finite probability distribution over <span class="arithmatex">\(Y\)</span>. The proof has three parts: its range is contained in <span class="arithmatex">\([0,1]\)</span>, its support is finite, and its total probability is <span class="arithmatex">\(1\)</span>.</p>
+<h3 id="step-31-range">Step 3.1 — Range</h3>
+<p>Let <span class="arithmatex">\(y\in Y\)</span>. Define</p>
+<div class="arithmatex">\[
+S_y=\{x\in\operatorname{supp}\delta\mid f(x)=y\}.
+\]</div>
+<p>Since <span class="arithmatex">\(S_y\subseteq\operatorname{supp}\delta\)</span> and every <span class="arithmatex">\(x\in\operatorname{supp}\delta\)</span> satisfies <span class="arithmatex">\(\delta(x)\in[0,1]\)</span>, every summand <span class="arithmatex">\(\delta(x)\)</span> is non-negative. Consequently,</p>
+<div class="arithmatex">\[
+0\leq\sum_{x\in S_y}\delta(x).
+\]</div>
+<p>By the definition of <span class="arithmatex">\(\gamma\)</span>, the sum on the left is <span class="arithmatex">\(\gamma(y)\)</span>. Thus <span class="arithmatex">\(0\leq\gamma(y)\)</span>.</p>
+<p>Moreover, <span class="arithmatex">\(S_y\)</span> is a subset of the finite support <span class="arithmatex">\(\operatorname{supp}\delta\)</span>. A sum of non-negative terms over a subset cannot exceed the sum over the whole finite support. Therefore,</p>
+<div class="arithmatex">\[
+\gamma(y)=\sum_{x\in S_y}\delta(x)
+\leq\sum_{x\in\operatorname{supp}\delta}\delta(x)=1.
+\]</div>
+<p>Hence <span class="arithmatex">\(0\leq\gamma(y)\leq1\)</span> for every <span class="arithmatex">\(y\in Y\)</span>. Therefore <span class="arithmatex">\(\gamma:Y\to[0,1]\)</span>.</p>
+<p>If <span class="arithmatex">\(S_y\)</span> is empty, the sum is the empty sum <span class="arithmatex">\(0\)</span>, so the same conclusion holds in that case as well.</p>
+<h3 id="step-32-finite-support">Step 3.2 — Finite support</h3>
+<p>By definition of support,</p>
+<div class="arithmatex">\[
+\operatorname{supp}\gamma
+=\{y\in Y\mid\gamma(y)\neq0\}.
+\]</div>
+<p>Using the definition of <span class="arithmatex">\(\gamma\)</span>, we have</p>
+<div class="arithmatex">\[
+\gamma(y)\neq0
+\iff
+\sum_{\substack{x\in\operatorname{supp}\delta\\f(x)=y}}
+\delta(x)\neq0.
+\]</div>
+<p>Every summand in this sum is non-negative. In addition, for every <span class="arithmatex">\(x\in\operatorname{supp}\delta\)</span>, the definition of support gives <span class="arithmatex">\(\delta(x)\neq0\)</span>, and the range condition <span class="arithmatex">\(\delta(x)\in[0,1]\)</span> then implies <span class="arithmatex">\(\delta(x)&gt;0\)</span>. Therefore the sum is nonzero exactly when at least one <span class="arithmatex">\(x\in\operatorname{supp}\delta\)</span> satisfies <span class="arithmatex">\(f(x)=y\)</span>. Thus</p>
+<div class="arithmatex">\[
+\begin{aligned}
+\operatorname{supp}\gamma
+&amp;=\{y\in Y\mid\exists x\in\operatorname{supp}\delta\text{ with }f(x)=y\}\\
+&amp;=f[\operatorname{supp}\delta].
+\end{aligned}
+\]</div>
+<p>The set <span class="arithmatex">\(\operatorname{supp}\delta\)</span> is finite by assumption. The direct image of a finite set under a function is finite: each element of <span class="arithmatex">\(f[\operatorname{supp}\delta]\)</span> is the image of at least one element of a finite set, so there can be only finitely many such image elements. Hence <span class="arithmatex">\(\operatorname{supp}\gamma\)</span> is finite.</p>
+<h3 id="step-33-total-probability">Step 3.3 — Total probability</h3>
+<p>We now compute the total probability of <span class="arithmatex">\(\gamma\)</span>. First, Step 3.2 gives <span class="arithmatex">\(\operatorname{supp}\gamma=f[\operatorname{supp}\delta]\)</span>, so the support in the summation index can be replaced:</p>
+<div class="arithmatex">\[
+\begin{aligned}
+\sum_{y\in\operatorname{supp}\gamma}\gamma(y)
+&amp;=\sum_{y\in f[\operatorname{supp}\delta]}\gamma(y)\\
+&amp;=\sum_{y\in f[\operatorname{supp}\delta]}
+\sum_{\substack{x\in\operatorname{supp}\delta\\f(x)=y}}
+\delta(x)\\
+&amp;=\sum_{x\in\operatorname{supp}\delta}\delta(x)\\
+&amp;=1.
+\end{aligned}
+\]</div>
+<p>Here are the justifications for the equalities:</p>
+<ol>
+<li>The first equality uses the support equality proved in Step 3.2.</li>
+<li>The second equality substitutes the definition of <span class="arithmatex">\(\gamma(y)\)</span>. This introduces an inner sum for each <span class="arithmatex">\(y\in f[\operatorname{supp}\delta]\)</span>.</li>
+<li>For the third equality, the finite support <span class="arithmatex">\(\operatorname{supp}\delta\)</span> is partitioned according to the value <span class="arithmatex">\(y=f(x)\)</span>. Each <span class="arithmatex">\(x\in\operatorname{supp}\delta\)</span> belongs to exactly one inner summation, namely the inner sum indexed by <span class="arithmatex">\(y=f(x)\)</span>. Conversely, every <span class="arithmatex">\(x\)</span> appearing in an inner sum belongs to <span class="arithmatex">\(\operatorname{supp}\delta\)</span>. Since the sums are finite, regrouping them is valid, and every original probability <span class="arithmatex">\(\delta(x)\)</span> is counted exactly once.</li>
+<li>The last equality is the defining total-probability condition for <span class="arithmatex">\(\delta\in\mathcal DX\)</span>.</li>
+</ol>
+<p>We have proved that <span class="arithmatex">\(\gamma:Y\to[0,1]\)</span>, that <span class="arithmatex">\(\operatorname{supp}\gamma\)</span> is finite, and that</p>
+<div class="arithmatex">\[
+\sum_{y\in\operatorname{supp}\gamma}\gamma(y)=1.
+\]</div>
+<p>Therefore <span class="arithmatex">\(\gamma\in\mathcal DY\)</span>. Since <span class="arithmatex">\(\delta\in\mathcal DX\)</span> was arbitrary, the assignment <span class="arithmatex">\((\mathcal Df)(\delta)=\gamma\)</span> is well-defined and gives a function <span class="arithmatex">\(\mathcal Df:\mathcal DX\to\mathcal DY\)</span>.</p>
+</details>
+<details class="proof" open="open">
+<summary>Step 4 — Preservation of identities</summary>
+<p>Let <span class="arithmatex">\(X\)</span> be a set. We prove</p>
+<div class="arithmatex">\[
+\mathcal D(id_X)=id_{\mathcal DX}.
+\]</div>
+<p>Let <span class="arithmatex">\(\delta\in\mathcal DX\)</span> and <span class="arithmatex">\(y\in X\)</span>. By the definition of the morphism mapping,</p>
+<div class="arithmatex">\[
+\begin{aligned}
+(\mathcal D(id_X))(\delta)(y)
+&amp;=\sum_{\substack{x\in\operatorname{supp}\delta\\id_X(x)=y}}\delta(x)\\
+&amp;=\sum_{\substack{x\in\operatorname{supp}\delta\\x=y}}\delta(x)\\
+&amp;=\delta(y)\\
+&amp;=id_{\mathcal DX}(\delta)(y).
+\end{aligned}
+\]</div>
+<p>The second equality uses <span class="arithmatex">\(id_X(x)=x\)</span>. For the third equality, if <span class="arithmatex">\(y\in\operatorname{supp}\delta\)</span>, the condition <span class="arithmatex">\(x=y\)</span> selects the single term <span class="arithmatex">\(\delta(y)\)</span>. If <span class="arithmatex">\(y\notin\operatorname{supp}\delta\)</span>, the indexed set is empty and the sum is <span class="arithmatex">\(0\)</span>; by the definition of support, <span class="arithmatex">\(\delta(y)=0\)</span> in that case. Thus the equality holds in both cases. The last equality is the definition of the identity function on the set <span class="arithmatex">\(\mathcal DX\)</span>: it sends <span class="arithmatex">\(\delta\)</span> to <span class="arithmatex">\(\delta\)</span>, so its value at <span class="arithmatex">\(y\)</span> is <span class="arithmatex">\(\delta(y)\)</span>.</p>
+<p>The two functions <span class="arithmatex">\((\mathcal D(id_X))(\delta)\)</span> and <span class="arithmatex">\(id_{\mathcal DX}(\delta)\)</span> have the same value for every <span class="arithmatex">\(y\in X\)</span>. They are therefore equal by pointwise equality. Since this holds for every <span class="arithmatex">\(\delta\in\mathcal DX\)</span>,</p>
+<div class="arithmatex">\[
+\mathcal D(id_X)=id_{\mathcal DX}.
+\]</div>
+</details>
+<details class="proof" open="open">
+<summary>Step 5 — Preservation of composition</summary>
+<p>Let</p>
+<div class="arithmatex">\[
+f:X\to Y,\qquad g:Y\to Z
+\]</div>
+<p>be arbitrary functions. Let <span class="arithmatex">\(\delta\in\mathcal DX\)</span>, let <span class="arithmatex">\(z\in Z\)</span>, and write</p>
+<div class="arithmatex">\[
+S=\operatorname{supp}\delta.
+\]</div>
+<p>We compute the value of the two proposed functions at the arbitrary element <span class="arithmatex">\(\delta\)</span>, and then at the arbitrary element <span class="arithmatex">\(z\)</span>:</p>
+<div class="arithmatex">\[
+\begin{aligned}
+(\mathcal D(g\circ f))(\delta)(z)
+&amp;=\sum_{\substack{x\in S\\(g\circ f)(x)=z}}\delta(x)\\
+&amp;=\sum_{\substack{x\in S\\g(f(x))=z}}\delta(x)\\
+&amp;=\sum_{\substack{y\in f[S]\\g(y)=z}}
+\sum_{\substack{x\in S\\f(x)=y}}\delta(x)\\
+&amp;=\sum_{\substack{y\in f[S]\\g(y)=z}}
+(\mathcal Df)(\delta)(y)\\
+&amp;= (\mathcal Dg)((\mathcal Df)(\delta))(z)\\
+&amp;= (\mathcal Dg\circ\mathcal Df)(\delta)(z).
+\end{aligned}
+\]</div>
+<p>The first equality is the definition of <span class="arithmatex">\(\mathcal D(g\circ f)\)</span>, with <span class="arithmatex">\(S=\operatorname{supp}\delta\)</span>. The second equality expands ordinary function composition: <span class="arithmatex">\((g\circ f)(x)=g(f(x))\)</span>.</p>
+<p>For the third equality, group the finite sum over <span class="arithmatex">\(x\in S\)</span> according to the intermediate value <span class="arithmatex">\(y=f(x)\)</span>. The possible intermediate values are exactly the elements of the direct image <span class="arithmatex">\(f[S]\)</span>. An element <span class="arithmatex">\(x\in S\)</span> satisfies <span class="arithmatex">\(g(f(x))=z\)</span> exactly when its group label <span class="arithmatex">\(y=f(x)\)</span> satisfies <span class="arithmatex">\(g(y)=z\)</span>. Each <span class="arithmatex">\(x\in S\)</span> has exactly one value <span class="arithmatex">\(y=f(x)\)</span>, so it occurs in exactly one inner sum. Conversely, every element of an inner sum satisfies <span class="arithmatex">\(x\in S\)</span> and <span class="arithmatex">\(g(f(x))=g(y)=z\)</span>. Because <span class="arithmatex">\(S\)</span> is finite, this regrouping of the sum is valid.</p>
+<p>The fourth equality uses the definition of <span class="arithmatex">\(\mathcal Df\)</span>:</p>
+<div class="arithmatex">\[
+(\mathcal Df)(\delta)(y)
+=\sum_{\substack{x\in\operatorname{supp}\delta\\f(x)=y}}\delta(x)
+=\sum_{\substack{x\in S\\f(x)=y}}\delta(x).
+\]</div>
+<p>By Step 3.2, the support of <span class="arithmatex">\((\mathcal Df)(\delta)\)</span> is <span class="arithmatex">\(f[S]\)</span>. Therefore the fifth equality is precisely the definition of <span class="arithmatex">\(\mathcal Dg\)</span>, applied to the distribution <span class="arithmatex">\((\mathcal Df)(\delta)\)</span>:</p>
+<div class="arithmatex">\[
+(\mathcal Dg)((\mathcal Df)(\delta))(z)
+=\sum_{\substack{y\in\operatorname{supp}((\mathcal Df)(\delta))\\g(y)=z}}
+(\mathcal Df)(\delta)(y)
+=\sum_{\substack{y\in f[S]\\g(y)=z}}
+(\mathcal Df)(\delta)(y).
+\]</div>
+<p>The final equality is the definition of ordinary composition of functions.</p>
+<p>We have shown that the functions <span class="arithmatex">\(\mathcal D(g\circ f)\)</span> and <span class="arithmatex">\(\mathcal Dg\circ\mathcal Df\)</span> have equal values at every <span class="arithmatex">\(\delta\in\mathcal DX\)</span>, and the displayed calculation shows equality of their resulting distributions at every <span class="arithmatex">\(z\in Z\)</span>. Hence, by pointwise equality,</p>
+<div class="arithmatex">\[
+\mathcal D(g\circ f)=\mathcal Dg\circ\mathcal Df.
+\]</div>
+</details>
+<h2 id="conclusion">Conclusion</h2>
+<p>The assignment <span class="arithmatex">\(X\mapsto\mathcal DX\)</span> sends every set to a set, and the assignment <span class="arithmatex">\(f\mapsto\mathcal Df\)</span> sends every function <span class="arithmatex">\(f:X\to Y\)</span> to a well-defined function <span class="arithmatex">\(\mathcal Df:\mathcal DX\to\mathcal DY\)</span>. It preserves identity functions and composition. Therefore <span class="arithmatex">\(\mathcal D\)</span> defines a functor</p>
+<div class="arithmatex">\[
+\mathcal D:\mathbf{Set}\to\mathbf{Set}.
+\]</div>
+<p>The required result has been proved.</p>
+
+
+
+
+
+
+
+
+
+
+
+
+                
+              </article>
+            </div>
+          
+          
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+        </div>
+        
+          <button type="button" class="md-top md-icon" data-md-component="top" hidden>
+  
+  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13 20h-2V8l-5.5 5.5-1.42-1.42L12 4.16l7.92 7.92-1.42 1.42L13 8z"/></svg>
+  Back to top
+</button>
+        
+      </main>
+      
+        <footer class="md-footer">
+  
+  <div class="md-footer-meta md-typeset">
+    <div class="md-footer-meta__inner md-grid">
+      <div class="md-copyright">
+  
+  
+    Made with
+    <a href="https://squidfunk.github.io/mkdocs-material/" target="_blank" rel="noopener">
+      Material for MkDocs
+    </a>
+  
+</div>
+      
+    </div>
+  </div>
+</footer>
+      
+    </div>
+    <div class="md-dialog" data-md-component="dialog">
+      <div class="md-dialog__inner md-typeset"></div>
+    </div>
+    
+    
+    
+      
+      
+      <script id="__config" type="application/json">{"annotate": null, "base": "../..", "features": ["navigation.sections", "navigation.top", "search.suggest", "search.highlight", "content.code.copy"], "search": "../../assets/javascripts/workers/search.2c215733.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
+    
+    
+      <script src="../../assets/javascripts/bundle.d7400e89.min.js"></script>
+      
+        <script src="../../javascripts/proof-controls.js"></script>
+      
+        <script src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js"></script>
+      
+    
+  </body>
+</html>
