@@ -1,30 +1,27 @@
 # {{ Exercise title }}
 
-## Textbook reference
-
-- **Textbook:** Henning Basold, *Two-Voice Semantics*
-- **Version:** {{ version }}
-- **Exercise:** {{ exercise number }}
-- **Printed page:** {{ printed page }}
+<small>{{ Exercise number }} · printed p. {{ printed page }} · PDF viewer p. {{ PDF viewer page }}</small>
 
 ## Original Question
 
-> {{ Exact question from the textbook }}
+!!! note "{{ Exercise number }}"
 
-## Given
+    {{ Exact question from the textbook }}
 
-{{ Definitions, sets, functions, morphisms, conditions, and assumptions from the question. }}
+## Prerequisites
 
-## To Prove
+{{ Only the definitions, formulas, and constructions needed below. }}
 
-{{ Exact mathematical goal. }}
+## Proof goal
 
-## Complete Proof
+{{ The precise statement to prove. }}
 
-???+ proof "Step 1 — ..."
+## Complete proof
 
-    ...
+???+ proof "Formal proof"
 
-## Conclusion
+    {{ Concise proof with explicit types and justifications. }}
 
-The required result has been proved.
+## Key Difficulties
+
+- {{ The genuinely difficult step. }}

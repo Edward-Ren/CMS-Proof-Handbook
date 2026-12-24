@@ -1,12 +1,16 @@
 # CMS Proof Handbook
 
-This handbook collects selected, fully worked proofs for Computational Models and Semantics. Each exercise is checked against the local textbook before it is added, and each proof states the relevant types and intermediate justifications explicitly.
+An exam revision handbook for Computational Models and Semantics. Each page
+states the question, the necessary definitions, the proof goal, a concise
+formal proof, and the main difficulty.
 
-## Current contents
+## Contents
 
-The handbook currently contains two functor exercises:
+- [Categories and Proof Methods](categories/index.md)
+- [Probability Distributions](functors/distribution.md)
+- [Opposite Category Functor](functors/opposite-category.md)
+- [Inclusion Natural Transformation](natural-transformations/inclusion.md)
+- [Dirac Natural Transformation](natural-transformations/dirac.md)
 
-- [Problem 2.3(b) — Probability Distribution Functor](functors/distribution.md)
-- [Exercise E3.10(a) — Opposite Category Functor](functors/opposite-category.md)
-
-The Categories and Natural Transformations sections are intentionally empty and ready for future exercises.
+The local textbook PDF is used to verify exercise wording and printed pages.
+It is excluded from Git and from the generated site.

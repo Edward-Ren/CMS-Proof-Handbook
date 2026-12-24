@@ -1,39 +1,25 @@
-# Problem 3.4(a) - Dirac Natural Transformation
+# Problem 3.4(a): Dirac Natural Transformation
 
-## Textbook reference
-
-| Item | Verified reference |
-| --- | --- |
-| Textbook | Henning Basold, *Two-Voice Semantics* |
-| Version | v0.13.16 |
-| Chapter | 3, Natural Transformations |
-| Exercise | Problem 3.4(a) |
-| Printed page | 31 |
-| PDF viewer page inspected | 41 |
-| Earlier definition used | Problem 2.3(c), printed page 22 |
-
-The printed page number is the number printed in the textbook. The PDF viewer page is listed separately because the PDF contains ten pages before printed page 1.
+<small>Printed p. 31 · PDF viewer p. 41 · Uses Problem 2.3(c), printed p. 22</small>
 
 ## Original Question
 
-!!! note "Original textbook question"
+!!! note "Problem 3.4"
 
-    **Problem 3.4** &mdash; In problem 2.3, we introduced the functor \(\mathcal D:\mathbf{Set}\to\mathbf{Set}\) that provides finite probability distributions over set.
+    In problem 2.3, we introduced the functor \(\mathcal D:\mathbf{Set}\to\mathbf{Set}\) that provides finite probability distributions over set.
 
     **a)** Show that the maps \(\eta_X\) from problem 2.3 form a natural transformation \(\mathrm{Id}_{\mathbf{Set}}\Rightarrow\mathcal D\).
 
-This page proves only part (a), as requested.
+## Prerequisites
 
-## Prerequisite knowledge
-
-For a function \(f:X\to Y\), the distribution functor acts by
+Problem 2.3(b) defines, for \(f:X\to Y\),
 
 \[
-(\mathcal Df)(\delta)(y)=
-\sum_{\substack{z\in\operatorname{supp}\delta\\f(z)=y}}\delta(z).
+(\mathcal Df)(p)(y)=
+\sum_{\substack{z\in X\\f(z)=y}}p(z).
 \]
 
-The Dirac component from Problem 2.3(c) is
+Problem 2.3(c) defines the Dirac component
 
 \[
 \eta_X:X\to\mathcal DX,\qquad
@@ -50,18 +36,15 @@ where
 \end{cases}
 \]
 
-## Natural-transformation data
+These are already established constructions. They are reused here.
 
-| Natural-transformation item | Concrete type or definition |
-| --- | --- |
-| Source functor | \(\mathrm{Id}_{\mathbf{Set}}:\mathbf{Set}\to\mathbf{Set}\) |
-| Target functor | \(\mathcal D:\mathbf{Set}\to\mathbf{Set}\) |
-| Component at \(X\) | \(\eta_X:X\to\mathcal DX\) |
-| Input morphism | \(f:X\to Y\) |
-| Naturality equation | \(\mathcal Df\circ\eta_X=\eta_Y\circ f\) |
-| Equality to establish | Equality of functions \(X\to\mathcal DY\) |
+## Proof goal
 
-For arbitrary \(f:X\to Y\), the naturality square is:
+For every \(f:X\to Y\), prove
+
+\[
+\mathcal Df\circ\eta_X=\eta_Y\circ f.
+\]
 
 <table class="commutative-diagram" aria-label="Naturality square for Dirac distributions">
   <tr>
@@ -81,75 +64,66 @@ For arbitrary \(f:X\to Y\), the naturality square is:
   </tr>
 </table>
 
-The top path is \(\mathcal Df\circ\eta_X\), and the bottom path is \(\eta_Y\circ f\).
-
 ## Complete proof
 
-???+ proof "Naturality by two pointwise calculations"
+???+ proof "Naturality by pointwise equality at two levels"
 
-    Let \(X\) and \(Y\) be sets and let \(f:X\to Y\) be a function. We prove
-
-    \[
-    \mathcal Df\circ\eta_X=\eta_Y\circ f.
-    \]
-
-    Both sides have type \(X\to\mathcal DY\). Let \(x\in X\) be arbitrary. To prove equality of the two distributions at \(x\), let \(y\in Y\) be arbitrary.
-
-    For the upper-right path, the definition of \(\eta_X\) and the distribution functor gives
+    Let \(f:X\to Y\), \(x\in X\), and \(y\in Y\). The upper-right path gives
 
     \[
     \begin{aligned}
     ((\mathcal Df\circ\eta_X)(x))(y)
     &=(\mathcal Df)(\eta_X(x))(y)\\
     &=\sum_{\substack{z\in X\\f(z)=y}}\eta_X(x)(z)\\
-    &=\begin{cases}
+    &=
+    \begin{cases}
     1,&f(x)=y,\\
     0,&f(x)\neq y.
     \end{cases}
     \end{aligned}
     \]
 
-    The last equality holds because \(\eta_X(x)\) is \(1\) at \(x\) and \(0\) at every other element. If \(f(x)=y\), the sum contains the single nonzero term at \(z=x\); if \(f(x)\neq y\), every term is zero.
+    The sum is \(1\) exactly when the fibre over \(y\) contains \(x\); all
+    other terms are \(0\).
 
-    For the lower-left path, the definition of composition and of the Dirac component at \(Y\) gives
+    The lower-left path gives
 
     \[
-    \begin{aligned}
     ((\eta_Y\circ f)(x))(y)
-    &=\eta_Y(f(x))(y)\\
-    &=\begin{cases}
+    =\eta_Y(f(x))(y)
+    =
+    \begin{cases}
     1,&y=f(x),\\
     0,&y\neq f(x).
     \end{cases}
-    \end{aligned}
     \]
 
-    These two displayed values are equal because \(f(x)=y\) is equivalent to \(y=f(x)\). Hence, for the arbitrary \(y\in Y\),
-
-    \[
-    ((\mathcal Df\circ\eta_X)(x))(y)=((\eta_Y\circ f)(x))(y).
-    \]
-
-    By pointwise equality of functions \(Y\to[0,1]\),
+    These values are equal because \(f(x)=y\) iff \(y=f(x)\). Thus the two
+    distributions agree at every \(y\in Y\):
 
     \[
     (\mathcal Df\circ\eta_X)(x)=(\eta_Y\circ f)(x).
     \]
 
-    Finally, \(x\in X\) was arbitrary. By pointwise equality of functions \(X\to\mathcal DY\),
+    Since this holds for every \(x\in X\), pointwise equality at the outer
+    level gives
 
     \[
     \mathcal Df\circ\eta_X=\eta_Y\circ f.
     \]
 
-    This is the naturality condition for the family \(\{\eta_X\}_X\). Therefore the Dirac maps form a natural transformation
+    Therefore
 
     \[
-    \eta:\mathrm{Id}_{\mathbf{Set}}\Rightarrow\mathcal D.
+    \eta:\mathrm{Id}_{\mathbf{Set}}\Rightarrow\mathcal D
     \]
 
-## Key difficulties
+    is a natural transformation.
 
-- The first pointwise comparison is in \(\mathcal DY\): both distributions must agree at every \(y\in Y\).
-- The second pointwise comparison is in \(\mathcal D\): the resulting functions \(X\to\mathcal DY\) must agree at every \(x\in X\).
-- The pushforward of a Dirac distribution remains Dirac, but its point moves from \(x\) to \(f(x)\).
+## Key Difficulties
+
+- The proof reuses the pushforward formula and the Dirac definition from
+  Problem 2.3; neither construction is rebuilt here.
+- The fibre sum is \(1\) when \(f(x)=y\) and \(0\) otherwise.
+- Pointwise equality is applied first to distributions \(Y\to[0,1]\), then to
+  the outer functions \(X\to\mathcal DY\).
