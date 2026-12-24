@@ -26,4 +26,7 @@
   decorative controls or visual elements that compete with the mathematics.
 - Use clear English and proper LaTeX delimiters for all mathematical notation.
 
-The textbook PDF in the project root is authoritative. If a suspected textbook error is found, retain the original text and add a separate, clearly labelled note.
+The authoritative textbook source is
+\(D:\CMS_proof\two-voice-semantics-0.13.16.pdf\), version v0.13.16. If a
+suspected textbook error is found, retain the original text and add a separate,
+clearly labelled note.

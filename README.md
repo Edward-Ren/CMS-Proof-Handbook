@@ -4,9 +4,9 @@ An exam revision handbook for Computational Models and Semantics. It contains
 only the exercises requested by the owner, with textbook wording preserved and
 proofs written with explicit types.
 
-The local PDF \`two-voice-semantics-0.13.16.pdf\` is authoritative for exercise
-wording and printed page numbers. It is excluded from Git and from the
-generated site.
+The local PDF \`two-voice-semantics-0.13.16.pdf\` (v0.13.16) is authoritative
+for exercise wording and printed page numbers. It is excluded from Git and from
+the generated site.
 
 ## Local use
 
