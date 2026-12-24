@@ -304,3 +304,79 @@ The assignment \(X\mapsto\mathcal DX\) sends every set to a set, and the assignm
 \]
 
 The required result has been proved.
+
+## Problem 2.3(c) - Dirac distribution
+
+### Textbook reference
+
+| Item | Verified reference |
+| --- | --- |
+| Textbook | Henning Basold, *Two-Voice Semantics* |
+| Version | v0.13.16 |
+| Exercise | Problem 2.3(c) |
+| Printed page | 22 |
+| PDF viewer page inspected | 32 |
+
+The printed page number is the number printed in the textbook. The PDF viewer page is listed separately because the PDF contains ten pages before printed page 1.
+
+### Original Question
+
+!!! note "Original textbook question"
+
+    **c)** Show that for every set \(X\) there is a map \(\eta_X:X\to\mathcal DX\).
+
+### Proof goal
+
+For each set \(X\), construct a function
+
+\[
+\eta_X:X\to\mathcal DX.
+\]
+
+The value \(\eta_X(x)\) should be the distribution concentrated at \(x\), with probability \(1\) at \(x\) and probability \(0\) everywhere else.
+
+### Complete proof
+
+???+ proof "Dirac distribution at a point"
+
+    Let \(X\) be a set. For every \(x\in X\), define a function
+
+    \[
+    \delta_x:X\to[0,1]
+    \]
+
+    by
+
+    \[
+    \delta_x(z)=
+    \begin{cases}
+    1,&z=x,\\
+    0,&z\neq x.
+    \end{cases}
+    \]
+
+    This is a function with domain \(X\) and codomain \([0,1]\). Its support is exactly
+
+    \[
+    \operatorname{supp}\delta_x=\{x\}.
+    \]
+
+    The support is finite, and the total probability is
+
+    \[
+    \sum_{z\in\operatorname{supp}\delta_x}\delta_x(z)
+    =\sum_{z\in\{x\}}\delta_x(z)
+    =\delta_x(x)=1.
+    \]
+
+    Therefore \(\delta_x\in\mathcal DX\) for every \(x\in X\). Define
+
+    \[
+    \eta_X:X\to\mathcal DX,\qquad \eta_X(x)=\delta_x.
+    \]
+
+    Thus \(\eta_X\) is a well-defined map with the required domain and codomain. If \(X=\varnothing\), this is the unique function \(\varnothing\to\mathcal D\varnothing\), so the construction also covers the empty set.
+
+### Key difficulty
+
+The important point is to prove membership in \(\mathcal DX\), not merely to write down a point mass. The support must be finite and its probability sum must be \(1\); for the Dirac distribution these facts follow from \(\operatorname{supp}\delta_x=\{x\}\) and \(\delta_x(x)=1\).

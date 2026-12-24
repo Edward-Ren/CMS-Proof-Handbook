@@ -310,3 +310,9 @@ i:\mathrm{Id}_{\mathbf{Set}}\Rightarrow U\circ E.
 \]
 
 The required result has been proved.
+
+## Key Difficulties
+
+- The component (i_X) has codomain (U(EX)), not (X); the tagged value ((1,x)) is essential to its type.
+- Naturality is an equality of functions (X\to U(EY)), so it must be checked at an arbitrary (x\in X).
+- The equality follows from the action of (Ef) on tagged elements, not from treating (i_X) as an identity function.

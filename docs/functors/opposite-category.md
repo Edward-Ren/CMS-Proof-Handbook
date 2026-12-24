@@ -46,6 +46,20 @@ in \(\mathbf{Set}^{op}\). The opposite category has the same objects as \(\mathb
 
 We must define the action of \(H\) on opposite morphisms and prove that the resulting assignment \(H:\mathbf{Set}^{op}\to\mathbf{Set}\) is a functor. In particular, it must be well-defined and preserve identities and composition.
 
+## Type discipline
+
+The opposite-category notation changes the categorical direction of the input morphism; it does not require (f) to have an inverse. For an ordinary function (f:X\to Y), the corresponding morphism in (mathbf{Set}^{op}) is (f^{op}:Y\to X), while the induced function is precomposition:
+
+| Item | Type |
+| --- | --- |
+| (f) | (X\to Y) in (mathbf{Set}) |
+| (f^{op}) | (Y\to X) in (mathbf{Set}^{op}) |
+| (h) | (Y\to A), hence (h\in A^Y) |
+| (H(f^{op})(h)=h\circ f) | (X\to A), hence an element of (A^X) |
+| (H(f^{op})) | (A^Y\to A^X) |
+
+Thus (H) is contravariant with respect to ordinary functions, but covariant as a functor whose domain is the opposite category.
+
 ## Complete Proof
 
 ???+ proof "Step 1 — Object mapping"
