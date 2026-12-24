@@ -1,0 +1,1853 @@
+
+<!doctype html>
+<html lang="en" class="no-js">
+  <head>
+    
+      <meta charset="utf-8">
+      <meta name="viewport" content="width=device-width,initial-scale=1">
+      
+        <meta name="description" content="A personal proof handbook for Computational Models and Semantics">
+      
+      
+      
+        <link rel="canonical" href="https://edward-ren.github.io/CMS-Proof-Handbook/domain-theory/subdistributions/">
+      
+      
+        <link rel="prev" href="../../natural-transformations/dirac/">
+      
+      
+      
+        
+      
+      
+      <link rel="icon" href="../../assets/images/favicon.png">
+      <meta name="generator" content="mkdocs-1.6.1, mkdocs-material-9.7.7">
+    
+    
+      
+        <title>Problem 5.2(a-e) - Subdistributions, Functors and Based Posets - CMS Proof Handbook</title>
+      
+    
+    
+      <link rel="stylesheet" href="../../assets/stylesheets/main.ec1eaa64.min.css">
+      
+        
+        <link rel="stylesheet" href="../../assets/stylesheets/palette.ab4e12ef.min.css">
+      
+      
+
+
+    
+    
+      
+    
+    
+      
+        
+        
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+        <link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Inter:300,300i,400,400i,700,700i%7CRoboto+Mono:400,400i,700,700i&display=fallback">
+        <style>:root{--md-text-font:"Inter";--md-code-font:"Roboto Mono"}</style>
+      
+    
+    
+      <link rel="stylesheet" href="../../stylesheets/extra.css">
+    
+    <script>__md_scope=new URL("../..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+    
+      
+
+    
+    
+  </head>
+  
+  
+    
+    
+      
+    
+    
+    
+    
+    <body dir="ltr" data-md-color-scheme="default" data-md-color-primary="indigo" data-md-color-accent="indigo">
+  
+    
+    <input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+    <input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+    <label class="md-overlay" for="__drawer"></label>
+    <div data-md-component="skip">
+      
+        
+        <a href="#problem-52a-e-subdistributions-functors-and-based-posets" class="md-skip">
+          Skip to content
+        </a>
+      
+    </div>
+    <div data-md-component="announce">
+      
+    </div>
+    
+    
+      
+
+  
+
+<header class="md-header md-header--shadow" data-md-component="header">
+  <nav class="md-header__inner md-grid" aria-label="Header">
+    <a href="../.." title="CMS Proof Handbook" class="md-header__button md-logo" aria-label="CMS Proof Handbook" data-md-component="logo">
+      
+  
+  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 8a3 3 0 0 0 3-3 3 3 0 0 0-3-3 3 3 0 0 0-3 3 3 3 0 0 0 3 3m0 3.54C9.64 9.35 6.5 8 3 8v11c3.5 0 6.64 1.35 9 3.54 2.36-2.19 5.5-3.54 9-3.54V8c-3.5 0-6.64 1.35-9 3.54"/></svg>
+
+    </a>
+    <label class="md-header__button md-icon" for="__drawer">
+      
+      <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+    </label>
+    <div class="md-header__title" data-md-component="header-title">
+      <div class="md-header__ellipsis">
+        <div class="md-header__topic">
+          <span class="md-ellipsis">
+            CMS Proof Handbook
+          </span>
+        </div>
+        <div class="md-header__topic" data-md-component="header-topic">
+          <span class="md-ellipsis">
+            
+              Problem 5.2(a-e) - Subdistributions, Functors and Based Posets
+            
+          </span>
+        </div>
+      </div>
+    </div>
+    
+      
+        <form class="md-header__option" data-md-component="palette">
+  
+    
+    
+    
+    <input class="md-option" data-md-color-media="(prefers-color-scheme: light)" data-md-color-scheme="default" data-md-color-primary="indigo" data-md-color-accent="indigo"  aria-label="Switch to dark mode"  type="radio" name="__palette" id="__palette_0">
+    
+      <label class="md-header__button md-icon" title="Switch to dark mode" for="__palette_1" hidden>
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 8a4 4 0 0 0-4 4 4 4 0 0 0 4 4 4 4 0 0 0 4-4 4 4 0 0 0-4-4m0 10a6 6 0 0 1-6-6 6 6 0 0 1 6-6 6 6 0 0 1 6 6 6 6 0 0 1-6 6m8-9.31V4h-4.69L12 .69 8.69 4H4v4.69L.69 12 4 15.31V20h4.69L12 23.31 15.31 20H20v-4.69L23.31 12z"/></svg>
+      </label>
+    
+  
+    
+    
+    
+    <input class="md-option" data-md-color-media="(prefers-color-scheme: dark)" data-md-color-scheme="slate" data-md-color-primary="indigo" data-md-color-accent="indigo"  aria-label="Switch to light mode"  type="radio" name="__palette" id="__palette_1">
+    
+      <label class="md-header__button md-icon" title="Switch to light mode" for="__palette_0" hidden>
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 18c-.89 0-1.74-.2-2.5-.55C11.56 16.5 13 14.42 13 12s-1.44-4.5-3.5-5.45C10.26 6.2 11.11 6 12 6a6 6 0 0 1 6 6 6 6 0 0 1-6 6m8-9.31V4h-4.69L12 .69 8.69 4H4v4.69L.69 12 4 15.31V20h4.69L12 23.31 15.31 20H20v-4.69L23.31 12z"/></svg>
+      </label>
+    
+  
+</form>
+      
+    
+    
+      <script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+    
+    
+    
+      
+      
+        <label class="md-header__button md-icon" for="__search">
+          
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+        </label>
+        <div class="md-search" data-md-component="search" role="dialog">
+  <label class="md-search__overlay" for="__search"></label>
+  <div class="md-search__inner" role="search">
+    <form class="md-search__form" name="search">
+      <input type="text" class="md-search__input" name="query" aria-label="Search" placeholder="Search" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+      <label class="md-search__icon md-icon" for="__search">
+        
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+        
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+      </label>
+      <nav class="md-search__options" aria-label="Search">
+        
+        <button type="reset" class="md-search__icon md-icon" title="Clear" aria-label="Clear" tabindex="-1">
+          
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+        </button>
+      </nav>
+      
+        <div class="md-search__suggest" data-md-component="search-suggest"></div>
+      
+    </form>
+    <div class="md-search__output">
+      <div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
+        <div class="md-search-result" data-md-component="search-result">
+          <div class="md-search-result__meta">
+            Initializing search
+          </div>
+          <ol class="md-search-result__list" role="presentation"></ol>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+      
+    
+    
+      <div class="md-header__source">
+        <a href="https://github.com/Edward-Ren/CMS-Proof-Handbook" title="Go to repository" class="md-source" data-md-component="source">
+  <div class="md-source__icon md-icon">
+    
+    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 448 512"><!--! Font Awesome Free 7.1.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2025 Fonticons, Inc.--><path d="M439.6 236.1 244 40.5c-5.4-5.5-12.8-8.5-20.4-8.5s-15 3-20.4 8.4L162.5 81l51.5 51.5c27.1-9.1 52.7 16.8 43.4 43.7l49.7 49.7c34.2-11.8 61.2 31 35.5 56.7-26.5 26.5-70.2-2.9-56-37.3L240.3 199v121.9c25.3 12.5 22.3 41.8 9.1 55-6.4 6.4-15.2 10.1-24.3 10.1s-17.8-3.6-24.3-10.1c-17.6-17.6-11.1-46.9 11.2-56v-123c-20.8-8.5-24.6-30.7-18.6-45L142.6 101 8.5 235.1C3 240.6 0 247.9 0 255.5s3 15 8.5 20.4l195.6 195.7c5.4 5.4 12.7 8.4 20.4 8.4s15-3 20.4-8.4l194.7-194.7c5.4-5.4 8.4-12.8 8.4-20.4s-3-15-8.4-20.4"/></svg>
+  </div>
+  <div class="md-source__repository">
+    Edward-Ren/CMS-Proof-Handbook
+  </div>
+</a>
+      </div>
+    
+  </nav>
+  
+</header>
+    
+    <div class="md-container" data-md-component="container">
+      
+      
+        
+          
+        
+      
+      <main class="md-main" data-md-component="main">
+        <div class="md-main__inner md-grid">
+          
+            
+              
+              <div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+                <div class="md-sidebar__scrollwrap">
+                  <div class="md-sidebar__inner">
+                    
+
+
+
+<nav class="md-nav md-nav--primary" aria-label="Navigation" data-md-level="0">
+  <label class="md-nav__title" for="__drawer">
+    <a href="../.." title="CMS Proof Handbook" class="md-nav__button md-logo" aria-label="CMS Proof Handbook" data-md-component="logo">
+      
+  
+  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 8a3 3 0 0 0 3-3 3 3 0 0 0-3-3 3 3 0 0 0-3 3 3 3 0 0 0 3 3m0 3.54C9.64 9.35 6.5 8 3 8v11c3.5 0 6.64 1.35 9 3.54 2.36-2.19 5.5-3.54 9-3.54V8c-3.5 0-6.64 1.35-9 3.54"/></svg>
+
+    </a>
+    CMS Proof Handbook
+  </label>
+  
+    <div class="md-nav__source">
+      <a href="https://github.com/Edward-Ren/CMS-Proof-Handbook" title="Go to repository" class="md-source" data-md-component="source">
+  <div class="md-source__icon md-icon">
+    
+    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 448 512"><!--! Font Awesome Free 7.1.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2025 Fonticons, Inc.--><path d="M439.6 236.1 244 40.5c-5.4-5.5-12.8-8.5-20.4-8.5s-15 3-20.4 8.4L162.5 81l51.5 51.5c27.1-9.1 52.7 16.8 43.4 43.7l49.7 49.7c34.2-11.8 61.2 31 35.5 56.7-26.5 26.5-70.2-2.9-56-37.3L240.3 199v121.9c25.3 12.5 22.3 41.8 9.1 55-6.4 6.4-15.2 10.1-24.3 10.1s-17.8-3.6-24.3-10.1c-17.6-17.6-11.1-46.9 11.2-56v-123c-20.8-8.5-24.6-30.7-18.6-45L142.6 101 8.5 235.1C3 240.6 0 247.9 0 255.5s3 15 8.5 20.4l195.6 195.7c5.4 5.4 12.7 8.4 20.4 8.4s15-3 20.4-8.4l194.7-194.7c5.4-5.4 8.4-12.8 8.4-20.4s-3-15-8.4-20.4"/></svg>
+  </div>
+  <div class="md-source__repository">
+    Edward-Ren/CMS-Proof-Handbook
+  </div>
+</a>
+    </div>
+  
+  <ul class="md-nav__list" data-md-scrollfix>
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../.." class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Home
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../categories/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Categories
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    
+    
+    
+    
+      
+        
+        
+      
+    
+    
+    <li class="md-nav__item md-nav__item--section md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_3" >
+        
+          
+          <label class="md-nav__link" for="__nav_3" id="__nav_3_label" tabindex="">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Functors
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_3_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_3">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    Functors
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../functors/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Overview
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../functors/distribution/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Problem 2.3(b) and (c) - Probability Distributions
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../functors/opposite-category/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Exercise E3.10(a) - Opposite Category Functor
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    
+    
+    
+    
+      
+        
+        
+      
+    
+    
+    <li class="md-nav__item md-nav__item--section md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_4" >
+        
+          
+          <label class="md-nav__link" for="__nav_4" id="__nav_4_label" tabindex="">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Natural Transformations
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_4_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_4">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    Natural Transformations
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../natural-transformations/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Overview
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../natural-transformations/inclusion/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Exercise E3.8 - Inclusion as a Natural Transformation
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../natural-transformations/dirac/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Problem 3.4(a) - Dirac Natural Transformation
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+    
+  
+  
+  
+    
+    
+    
+    
+      
+        
+        
+      
+    
+    
+    <li class="md-nav__item md-nav__item--active md-nav__item--section md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_5" checked>
+        
+          
+          <label class="md-nav__link" for="__nav_5" id="__nav_5_label" tabindex="">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Domain Theory
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_5_label" aria-expanded="true">
+          <label class="md-nav__title" for="__nav_5">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    Domain Theory
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+    
+  
+  
+  
+    <li class="md-nav__item md-nav__item--active">
+      
+      <input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+      
+      
+        
+      
+      
+        <label class="md-nav__link md-nav__link--active" for="__toc">
+          
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Problem 5.2(a-e) - Subdistributions, Functors and Based Posets
+  
+
+    
+  </span>
+  
+  
+
+          <span class="md-nav__icon md-icon"></span>
+        </label>
+      
+      <a href="./" class="md-nav__link md-nav__link--active">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Problem 5.2(a-e) - Subdistributions, Functors and Based Posets
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+      
+        
+
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+  
+  
+  
+    
+  
+  
+    <label class="md-nav__title" for="__toc">
+      <span class="md-nav__icon md-icon"></span>
+      Table of contents
+    </label>
+    <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+      
+        <li class="md-nav__item">
+  <a href="#original-question" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Original Question
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#problem-52a" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Problem 5.2(a)
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Problem 5.2(a)">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#original-question_1" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Original Question
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#given-and-goal" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Given and Goal
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#proof-sketch" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Proof Sketch
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#complete-proof" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Complete Proof
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#problem-52b" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Problem 5.2(b)
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Problem 5.2(b)">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#original-question_2" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Original Question
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#given-and-goal_1" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Given and Goal
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#proof-sketch_1" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Proof Sketch
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#complete-proof_1" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Complete Proof
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#problem-52c" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Problem 5.2(c)
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Problem 5.2(c)">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#original-question_3" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Original Question
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#given-and-goal_2" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Given and Goal
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#proof-sketch_2" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Proof Sketch
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#complete-proof_2" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Complete Proof
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#problem-52d" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Problem 5.2(d)
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Problem 5.2(d)">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#original-question_4" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Original Question
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#given-and-goal_3" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Given and Goal
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#proof-sketch_3" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Proof Sketch
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#complete-proof_3" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Complete Proof
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#problem-52e" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Problem 5.2(e)
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Problem 5.2(e)">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#original-question_5" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Original Question
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#given-and-goal_4" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Given and Goal
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#proof-sketch_4" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Proof Sketch
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#complete-proof_4" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Complete Proof
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#key-difficulties" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Key Difficulties
+      
+    </span>
+  </a>
+  
+</li>
+      
+    </ul>
+  
+</nav>
+      
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+    
+  </ul>
+</nav>
+                  </div>
+                </div>
+              </div>
+            
+            
+              
+              <div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+                <div class="md-sidebar__scrollwrap">
+                  <div class="md-sidebar__inner">
+                    
+
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+  
+  
+  
+    
+  
+  
+    <label class="md-nav__title" for="__toc">
+      <span class="md-nav__icon md-icon"></span>
+      Table of contents
+    </label>
+    <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+      
+        <li class="md-nav__item">
+  <a href="#original-question" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Original Question
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#problem-52a" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Problem 5.2(a)
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Problem 5.2(a)">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#original-question_1" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Original Question
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#given-and-goal" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Given and Goal
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#proof-sketch" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Proof Sketch
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#complete-proof" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Complete Proof
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#problem-52b" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Problem 5.2(b)
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Problem 5.2(b)">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#original-question_2" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Original Question
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#given-and-goal_1" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Given and Goal
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#proof-sketch_1" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Proof Sketch
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#complete-proof_1" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Complete Proof
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#problem-52c" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Problem 5.2(c)
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Problem 5.2(c)">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#original-question_3" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Original Question
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#given-and-goal_2" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Given and Goal
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#proof-sketch_2" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Proof Sketch
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#complete-proof_2" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Complete Proof
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#problem-52d" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Problem 5.2(d)
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Problem 5.2(d)">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#original-question_4" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Original Question
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#given-and-goal_3" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Given and Goal
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#proof-sketch_3" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Proof Sketch
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#complete-proof_3" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Complete Proof
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#problem-52e" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Problem 5.2(e)
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Problem 5.2(e)">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#original-question_5" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Original Question
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#given-and-goal_4" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Given and Goal
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#proof-sketch_4" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Proof Sketch
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#complete-proof_4" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Complete Proof
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#key-difficulties" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Key Difficulties
+      
+    </span>
+  </a>
+  
+</li>
+      
+    </ul>
+  
+</nav>
+                  </div>
+                </div>
+              </div>
+            
+          
+          
+            <div class="md-content" data-md-component="content">
+              
+              <article class="md-content__inner md-typeset">
+                
+                  
+
+
+  
+  
+
+
+<h1 id="problem-52a-e-subdistributions-functors-and-based-posets">Problem 5.2(a--e): Subdistributions, Functors and Based Posets</h1>
+<p><small>Printed p. 55 · PDF viewer p. 65 · Textbook v0.13.16</small></p>
+<h2 id="original-question">Original Question</h2>
+<div class="admonition note">
+<p class="admonition-title">Problem 5.2</p>
+<p>In this exercise, we extend the finite distributions to countable distributions, which will be required to give denotational semantics to a probabilistic variant of Imp.</p>
+<p>Recall that a series is a sum
+<span class="arithmatex">\(\sum_{k=0}^{\infty}x_k\)</span> over a sequence of real numbers
+<span class="arithmatex">\(x:\mathbb N\to\mathbb R\)</span>. It converges if the sequence of partial sums
+<span class="arithmatex">\(\sum_{k=0}^{n}x_k\)</span> converges, and</p>
+<div class="arithmatex">\[
+\sum_{k=0}^{\infty}x_k=\lim_{n\to\infty}\sum_{k=0}^{n}x_k.
+\]</div>
+<p>We say that a map <span class="arithmatex">\(\rho:X\to[0,1]\)</span> has countable support if
+<span class="arithmatex">\(\operatorname{supp}\rho\)</span> is countable, see problem 2.3 for the
+definition of support and section A.1 for the definition of countable. In
+this case, we get an injective map
+<span class="arithmatex">\(i:\operatorname{supp}\rho\to\mathbb N\)</span>, which we can invert on its image
+in the sense that <span class="arithmatex">\(i\)</span> restricts to an isomorphism
+<span class="arithmatex">\(i:\operatorname{supp}\rho\to\operatorname{im}i\)</span> with an inverse, say
+<span class="arithmatex">\(j:\operatorname{im}i\to\operatorname{supp}\rho\)</span>. From this, we can
+define a sequence <span class="arithmatex">\(\widetilde\rho\)</span> by</p>
+<div class="arithmatex">\[
+\widetilde\rho_k=
+\begin{cases}
+\rho(j(k)),&amp;k\in\operatorname{im}i,\\
+0,&amp;\text{otherwise}.
+\end{cases}
+\]</div>
+<p>Let us note that, if the series
+<span class="arithmatex">\(\sum_{k=0}^{\infty}\widetilde\rho_k\)</span> converges for some choice of
+<span class="arithmatex">\(i:\operatorname{supp}\rho\to\mathbb N\)</span>, then it converges for all
+possible choices and always to the same value. This justifies the
+following definition. We define</p>
+<div class="arithmatex">\[
+\sum_{x\in X}\rho(x)=\sum_{k=0}^{\infty}\widetilde\rho_k
+\]</div>
+<p>and call <span class="arithmatex">\(\rho\)</span> a subdistribution if
+<span class="arithmatex">\(\sum_{x\in X}\rho(x)\leq1\)</span>.</p>
+<p><strong>a)</strong> Show that <span class="arithmatex">\(\rho:\mathbb N\to[0,1]\)</span> given by
+<span class="arithmatex">\(\rho(n)=\exp(-1-n)\)</span>, where <span class="arithmatex">\(\exp\)</span> is the exponential function, is a
+subdistribution. Hint: Look up geometric series.</p>
+<p><strong>b)</strong> Show every finite distribution in the sense of problem 2.3 is a
+subdistribution.</p>
+<p>This allows us do define the set <span class="arithmatex">\(\mathcal SX\)</span> of subdistributions on
+<span class="arithmatex">\(X\)</span>.</p>
+<p><strong>c)</strong> Show that <span class="arithmatex">\(\mathcal S\)</span> can be extended to a functor
+<span class="arithmatex">\(\mathbf{Set}\to\mathbf{Set}\)</span>. Hint: You can use essentially the same
+definition on maps as for <span class="arithmatex">\(\mathcal D\)</span> in problem 2.3, and you may use
+without proof that the forimage <span class="arithmatex">\(f^{-1}(U)\)</span> of a countable set <span class="arithmatex">\(U\)</span> is
+countable.</p>
+<p>Let us define the following order relation on <span class="arithmatex">\(\mathcal S(X)\)</span>:</p>
+<div class="arithmatex">\[
+\rho\leq\gamma
+\quad\text{iff}\quad
+\operatorname{supp}\rho\subseteq\operatorname{supp}\gamma
+\ \text{and}\quad
+\forall x\in\operatorname{supp}\rho.\ \rho(x)=\gamma(x).
+\]</div>
+<p><strong>d)</strong> Show that <span class="arithmatex">\(\leq\)</span> is a partial order on <span class="arithmatex">\(\mathcal S(X)\)</span>.</p>
+<p><strong>e)</strong> Determine the least element of the poset <span class="arithmatex">\(\mathcal S(X)\)</span>.</p>
+</div>
+<div class="admonition note">
+<p class="admonition-title">Textbook terminology note</p>
+<p>The textbook prints “forimage” in part (c), together with the notation
+<span class="arithmatex">\(f^{-1}(U)\)</span>. The proof below uses the standard term <strong>preimage</strong> for
+<span class="arithmatex">\(f^{-1}(U)\)</span>. The support argument uses the image of a countable support,
+which is countable; it does not use a claim that an arbitrary preimage of
+a countable set is countable.</p>
+</div>
+<h2 id="problem-52a">Problem 5.2(a)</h2>
+<h3 id="original-question_1">Original Question</h3>
+<p>Show that <span class="arithmatex">\(\rho:\mathbb N\to[0,1]\)</span> given by
+<span class="arithmatex">\(\rho(n)=\exp(-1-n)\)</span>, where <span class="arithmatex">\(\exp\)</span> is the exponential function, is a
+subdistribution. Hint: Look up geometric series.</p>
+<h3 id="given-and-goal">Given and Goal</h3>
+<p>For <span class="arithmatex">\(n\in\mathbb N\)</span>, define</p>
+<div class="arithmatex">\[
+\rho(n)=e^{-1-n}.
+\]</div>
+<p>We must show that its values lie in <span class="arithmatex">\([0,1]\)</span>, its support is countable, its
+series converges, and its total probability is at most <span class="arithmatex">\(1\)</span>.</p>
+<h3 id="proof-sketch">Proof Sketch</h3>
+<p>Rewrite the sequence as a geometric sequence with ratio <span class="arithmatex">\(e^{-1}\)</span>. Every term
+is positive, so the support is <span class="arithmatex">\(\mathbb N\)</span>, and the geometric-series formula
+gives the total mass.</p>
+<h3 id="complete-proof">Complete Proof</h3>
+<details class="proof" open="open">
+<summary>Subdistribution calculation</summary>
+<p>Since <span class="arithmatex">\(e&gt;1\)</span> and <span class="arithmatex">\(n\geq0\)</span>,</p>
+<div class="arithmatex">\[
+0&lt;\rho(n)=e^{-1-n}=e^{-1}(e^{-1})^n\leq e^{-1}&lt;1.
+\]</div>
+<p>Hence <span class="arithmatex">\(\rho(n)\in[0,1]\)</span> for every <span class="arithmatex">\(n\in\mathbb N\)</span>. The same formula
+gives <span class="arithmatex">\(\rho(n)&gt;0\)</span> for every <span class="arithmatex">\(n\)</span>, so</p>
+<div class="arithmatex">\[
+\operatorname{supp}\rho
+=\{n\in\mathbb N\mid\rho(n)\neq0\}
+=\mathbb N.
+\]</div>
+<p>The support is countable. The total probability is the geometric series</p>
+<div class="arithmatex">\[
+\begin{aligned}
+\sum_{n\in\mathbb N}\rho(n)
+&amp;=\sum_{n=0}^{\infty}e^{-1-n}\\
+&amp;=e^{-1}\sum_{n=0}^{\infty}(e^{-1})^n\\
+&amp;=\frac{e^{-1}}{1-e^{-1}}
+=\frac{1}{e-1}.
+\end{aligned}
+\]</div>
+<p>The ratio <span class="arithmatex">\(e^{-1}\)</span> lies in <span class="arithmatex">\((0,1)\)</span>, so the geometric series converges.
+Since <span class="arithmatex">\(e&gt;2\)</span>, we have
+[
+\frac{1}{e-1}&lt;1.
+]
+Thus <span class="arithmatex">\(\sum_{n\in\mathbb N}\rho(n)\leq1\)</span>, and <span class="arithmatex">\(\rho\)</span> is a
+subdistribution.</p>
+</details>
+<h2 id="problem-52b">Problem 5.2(b)</h2>
+<h3 id="original-question_2">Original Question</h3>
+<p>Show every finite distribution in the sense of problem 2.3 is a
+subdistribution.</p>
+<h3 id="given-and-goal_1">Given and Goal</h3>
+<p>Let <span class="arithmatex">\(p\in\mathcal DX\)</span>. Then <span class="arithmatex">\(p:X\to[0,1]\)</span>, its support is finite, and</p>
+<div class="arithmatex">\[
+\sum_{x\in\operatorname{supp}p}p(x)=1.
+\]</div>
+<p>We must show <span class="arithmatex">\(p\in\mathcal SX\)</span>.</p>
+<h3 id="proof-sketch_1">Proof Sketch</h3>
+<p>The finite support is countable, and the sum over it is a finite convergent
+sum. Its value is <span class="arithmatex">\(1\)</span>, which satisfies the subdistribution bound.</p>
+<h3 id="complete-proof_1">Complete Proof</h3>
+<details class="proof" open="open">
+<summary>Finite distributions are subdistributions</summary>
+<p>Let <span class="arithmatex">\(p\in\mathcal DX\)</span>. By definition,
+<span class="arithmatex">\(\operatorname{supp}p\)</span> is finite, hence countable. Since <span class="arithmatex">\(p(x)=0\)</span>
+outside its support, the sum over <span class="arithmatex">\(X\)</span> is the finite sum</p>
+<div class="arithmatex">\[
+\sum_{x\in X}p(x)
+=\sum_{x\in\operatorname{supp}p}p(x)
+=1.
+\]</div>
+<p>Every finite sum converges, and <span class="arithmatex">\(1\leq1\)</span>. Therefore <span class="arithmatex">\(p\)</span> is a
+subdistribution, so</p>
+<div class="arithmatex">\[
+\mathcal DX\subseteq\mathcal SX.
+\]</div>
+</details>
+<h2 id="problem-52c">Problem 5.2(c)</h2>
+<h3 id="original-question_3">Original Question</h3>
+<p>Show that <span class="arithmatex">\(\mathcal S\)</span> can be extended to a functor
+<span class="arithmatex">\(\mathbf{Set}\to\mathbf{Set}\)</span>. Hint: You can use essentially the same
+definition on maps as for <span class="arithmatex">\(\mathcal D\)</span> in problem 2.3, and you may use
+without proof that the forimage <span class="arithmatex">\(f^{-1}(U)\)</span> of a countable set <span class="arithmatex">\(U\)</span> is
+countable.</p>
+<h3 id="given-and-goal_2">Given and Goal</h3>
+<p>For every set <span class="arithmatex">\(X\)</span>, <span class="arithmatex">\(\mathcal SX\)</span> is the set of maps
+<span class="arithmatex">\(\rho:X\to[0,1]\)</span> with countable support and total mass at most <span class="arithmatex">\(1\)</span>. For
+<span class="arithmatex">\(f:X\to Y\)</span>, construct</p>
+<div class="arithmatex">\[
+\mathcal Sf:\mathcal SX\to\mathcal SY.
+\]</div>
+<h3 id="proof-sketch_2">Proof Sketch</h3>
+<p>Push a subdistribution forward by summing its mass over each preimage. The
+support becomes the image of the original countable support. The non-negative
+terms can be regrouped by fibres, so total mass is preserved. Identity and
+composition then follow from the same fibre calculations.</p>
+<h3 id="complete-proof_2">Complete Proof</h3>
+<details class="proof" open="open">
+<summary>Subdistribution functor</summary>
+<p>Let <span class="arithmatex">\(f:X\to Y\)</span> and <span class="arithmatex">\(\rho\in\mathcal SX\)</span>. Write
+<span class="arithmatex">\(T=\operatorname{supp}\rho\)</span>. Define</p>
+<div class="arithmatex">\[
+(\mathcal Sf)(\rho)(y)
+=
+\sum_{x\in T\cap f^{-1}(\{y\})}\rho(x)
+\qquad(y\in Y).
+\]</div>
+<p>The sum is a subseries of
+<span class="arithmatex">\(\sum_{x\in T}\rho(x)\)</span>. Its terms are non-negative, and the latter
+series converges because <span class="arithmatex">\(\rho\)</span> is a subdistribution. Therefore the
+displayed sum converges and</p>
+<div class="arithmatex">\[
+0\leq(\mathcal Sf)(\rho)(y)
+\leq\sum_{x\in T}\rho(x)\leq1.
+\]</div>
+<p>Thus <span class="arithmatex">\((\mathcal Sf)(\rho):Y\to[0,1]\)</span>. Since every <span class="arithmatex">\(\rho(x)\)</span> with
+<span class="arithmatex">\(x\in T\)</span> is positive,</p>
+<div class="arithmatex">\[
+\operatorname{supp}((\mathcal Sf)(\rho))=f[T].
+\]</div>
+<p>The set <span class="arithmatex">\(T\)</span> is countable, so its image <span class="arithmatex">\(f[T]\)</span> is countable. Hence the
+pushforward has countable support. The fibres
+<span class="arithmatex">\(T\cap f^{-1}(\{y\})\)</span>, for <span class="arithmatex">\(y\in f[T]\)</span>, partition <span class="arithmatex">\(T\)</span>. Regrouping
+non-negative summands by this countable partition gives</p>
+<div class="arithmatex">\[
+\begin{aligned}
+\sum_{y\in Y}(\mathcal Sf)(\rho)(y)
+&amp;=\sum_{y\in f[T]}
+  \sum_{x\in T\cap f^{-1}(\{y\})}\rho(x)\\
+&amp;=\sum_{x\in T}\rho(x)\\
+&amp;\leq1.
+\end{aligned}
+\]</div>
+<p>Therefore <span class="arithmatex">\((\mathcal Sf)(\rho)\in\mathcal SY\)</span>, and
+<span class="arithmatex">\(\mathcal Sf:\mathcal SX\to\mathcal SY\)</span> is well-defined.</p>
+<p>For the identity function, let <span class="arithmatex">\(y\in X\)</span>. Then</p>
+<div class="arithmatex">\[
+\begin{aligned}
+(\mathcal S(\mathrm{id}_X))(\rho)(y)
+&amp;=\sum_{x\in T\cap\mathrm{id}_X^{-1}(\{y\})}\rho(x)\\
+&amp;=\sum_{x\in T\cap\{y\}}\rho(x)
+=\rho(y).
+\end{aligned}
+\]</div>
+<p>This includes <span class="arithmatex">\(y\notin T\)</span>, when both sides are <span class="arithmatex">\(0\)</span>. Hence
+[
+\mathcal S(\mathrm{id}<em SX="SX" _mathcal="\mathcal">X)=\mathrm{id}</em>.
+]</p>
+<p>Let <span class="arithmatex">\(g:Y\to Z\)</span>, let <span class="arithmatex">\(\rho\in\mathcal SX\)</span>, and let <span class="arithmatex">\(z\in Z\)</span>. Using
+<span class="arithmatex">\(T=\operatorname{supp}\rho\)</span>, the fibres of <span class="arithmatex">\(f\)</span> give</p>
+<div class="arithmatex">\[
+\begin{aligned}
+(\mathcal S(g\circ f))(\rho)(z)
+&amp;=\sum_{x\in T\cap(g\circ f)^{-1}(\{z\})}\rho(x)\\
+&amp;=\sum_{y\in f[T]\cap g^{-1}(\{z\})}
+  \sum_{x\in T\cap f^{-1}(\{y\})}\rho(x)\\
+&amp;= (\mathcal Sg)((\mathcal Sf)(\rho))(z).
+\end{aligned}
+\]</div>
+<p>The second equality regroups the non-negative summands according to the
+unique intermediate value <span class="arithmatex">\(y=f(x)\)</span>. The regrouping is valid for the
+countable series because all terms are non-negative. Equality holds for
+every <span class="arithmatex">\(z\in Z\)</span>, so</p>
+<div class="arithmatex">\[
+\mathcal S(g\circ f)=\mathcal Sg\circ\mathcal Sf.
+\]</div>
+<p>The object assignment <span class="arithmatex">\(X\mapsto\mathcal SX\)</span> and the morphism assignment
+<span class="arithmatex">\(f\mapsto\mathcal Sf\)</span> therefore define a functor
+[
+\mathcal S:\mathbf{Set}\to\mathbf{Set}.
+]</p>
+</details>
+<h2 id="problem-52d">Problem 5.2(d)</h2>
+<h3 id="original-question_4">Original Question</h3>
+<p>Define</p>
+<div class="arithmatex">\[
+\rho\leq\gamma
+\quad\text{iff}\quad
+\operatorname{supp}\rho\subseteq\operatorname{supp}\gamma
+\ \text{and}\quad
+\forall x\in\operatorname{supp}\rho.\ \rho(x)=\gamma(x).
+\]</div>
+<p>Show that <span class="arithmatex">\(\leq\)</span> is a partial order on <span class="arithmatex">\(\mathcal S(X)\)</span>.</p>
+<h3 id="given-and-goal_3">Given and Goal</h3>
+<p>Let <span class="arithmatex">\(\rho,\gamma,\lambda\in\mathcal SX\)</span>. The relation compares support
+inclusion and equality of values on the smaller support. We must prove
+reflexivity, antisymmetry, and transitivity.</p>
+<h3 id="proof-sketch_3">Proof Sketch</h3>
+<p>Reflexivity is immediate. For antisymmetry, the two order relations give
+support inclusion in both directions, hence equal supports; equality on the
+common support and zero values outside it give equality of the functions.
+Transitivity combines support inclusion and equality on the first support.</p>
+<h3 id="complete-proof_3">Complete Proof</h3>
+<details class="proof" open="open">
+<summary>Partial-order laws</summary>
+<p><strong>Reflexivity.</strong> For <span class="arithmatex">\(\rho\in\mathcal SX\)</span>,
+<span class="arithmatex">\(\operatorname{supp}\rho\subseteq\operatorname{supp}\rho\)</span>, and
+<span class="arithmatex">\(\rho(x)=\rho(x)\)</span> for every <span class="arithmatex">\(x\in\operatorname{supp}\rho\)</span>. Hence
+<span class="arithmatex">\(\rho\leq\rho\)</span>.</p>
+<p><strong>Antisymmetry.</strong> Suppose <span class="arithmatex">\(\rho\leq\gamma\)</span> and <span class="arithmatex">\(\gamma\leq\rho\)</span>. Then</p>
+<div class="arithmatex">\[
+\operatorname{supp}\rho\subseteq\operatorname{supp}\gamma
+\quad\text{and}\quad
+\operatorname{supp}\gamma\subseteq\operatorname{supp}\rho,
+\]</div>
+<p>so
+[
+\operatorname{supp}\rho=\operatorname{supp}\gamma.
+]</p>
+<p>If <span class="arithmatex">\(x\)</span> belongs to this common support, the relation
+<span class="arithmatex">\(\rho\leq\gamma\)</span> gives <span class="arithmatex">\(\rho(x)=\gamma(x)\)</span>. If <span class="arithmatex">\(x\)</span> is outside the
+common support, then <span class="arithmatex">\(\rho(x)=0=\gamma(x)\)</span> by the definition of support.
+Thus <span class="arithmatex">\(\rho(x)=\gamma(x)\)</span> for every <span class="arithmatex">\(x\in X\)</span>, so <span class="arithmatex">\(\rho=\gamma\)</span>.</p>
+<p><strong>Transitivity.</strong> Suppose <span class="arithmatex">\(\rho\leq\gamma\)</span> and <span class="arithmatex">\(\gamma\leq\lambda\)</span>.
+Then
+[
+\operatorname{supp}\rho
+\subseteq\operatorname{supp}\gamma
+\subseteq\operatorname{supp}\lambda.
+]
+For every <span class="arithmatex">\(x\in\operatorname{supp}\rho\)</span>,
+[
+\rho(x)=\gamma(x)=\lambda(x).
+]
+Therefore <span class="arithmatex">\(\rho\leq\lambda\)</span>.</p>
+<p>The relation is reflexive, antisymmetric, and transitive. Hence
+<span class="arithmatex">\((\mathcal SX,\leq)\)</span> is a poset.</p>
+</details>
+<h2 id="problem-52e">Problem 5.2(e)</h2>
+<h3 id="original-question_5">Original Question</h3>
+<p>Determine the least element of the poset <span class="arithmatex">\(\mathcal S(X)\)</span>.</p>
+<h3 id="given-and-goal_4">Given and Goal</h3>
+<p>Define the zero function</p>
+<div class="arithmatex">\[
+\bot_X:X\to[0,1],\qquad \bot_X(x)=0\quad(x\in X).
+\]</div>
+<p>We must prove that <span class="arithmatex">\(\bot_X\in\mathcal SX\)</span> and that
+<span class="arithmatex">\(\bot_X\leq\rho\)</span> for every <span class="arithmatex">\(\rho\in\mathcal SX\)</span>.</p>
+<h3 id="proof-sketch_4">Proof Sketch</h3>
+<p>The zero function has empty support and total mass <span class="arithmatex">\(0\)</span>. Its support is
+therefore contained in every support, and equality on its support is
+vacuously true.</p>
+<h3 id="complete-proof_4">Complete Proof</h3>
+<details class="proof" open="open">
+<summary>The zero subdistribution is least</summary>
+<p>The support of <span class="arithmatex">\(\bot_X\)</span> is</p>
+<div class="arithmatex">\[
+\operatorname{supp}\bot_X
+=\{x\in X\mid\bot_X(x)\neq0\}
+=\varnothing.
+\]</div>
+<p>The empty set is countable, and the empty series has value <span class="arithmatex">\(0\)</span>. Hence</p>
+<div class="arithmatex">\[
+\sum_{x\in X}\bot_X(x)=0\leq1,
+\]</div>
+<p>so <span class="arithmatex">\(\bot_X\in\mathcal SX\)</span>.</p>
+<p>Let <span class="arithmatex">\(\rho\in\mathcal SX\)</span>. Since
+<span class="arithmatex">\(\operatorname{supp}\bot_X=\varnothing\)</span>,</p>
+<div class="arithmatex">\[
+\operatorname{supp}\bot_X\subseteq\operatorname{supp}\rho.
+\]</div>
+<p>The condition
+<span class="arithmatex">\(\forall x\in\operatorname{supp}\bot_X.\ \bot_X(x)=\rho(x)\)</span> is
+vacuously true because there is no <span class="arithmatex">\(x\in\varnothing\)</span>. Therefore
+<span class="arithmatex">\(\bot_X\leq\rho\)</span>.</p>
+<p>Thus <span class="arithmatex">\(\bot_X\)</span> is the least element of <span class="arithmatex">\(\mathcal SX\)</span>, and
+<span class="arithmatex">\((\mathcal SX,\leq,\bot_X)\)</span> is a based poset. The zero function
+<span class="arithmatex">\(\bot_X\)</span> is the element; its support is the separate set
+<span class="arithmatex">\(\varnothing\)</span>.</p>
+</details>
+<h2 id="key-difficulties">Key Difficulties</h2>
+<ul>
+<li>Countable support permits an infinite series, so convergence must be checked
+  before using total mass.</li>
+<li>In the pushforward, the fibres of <span class="arithmatex">\(f\)</span> partition the original support.
+  Regrouping their non-negative masses preserves the total.</li>
+<li>The order is not ordinary pointwise order. It requires support inclusion and
+  equality on the smaller support.</li>
+<li>Antisymmetry needs equality of supports before values outside the support can
+  be compared.</li>
+<li>The least element is the zero function, whose support is empty.</li>
+</ul>
+
+
+
+
+
+
+
+
+
+
+
+
+                
+              </article>
+            </div>
+          
+          
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+        </div>
+        
+          <button type="button" class="md-top md-icon" data-md-component="top" hidden>
+  
+  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13 20h-2V8l-5.5 5.5-1.42-1.42L12 4.16l7.92 7.92-1.42 1.42L13 8z"/></svg>
+  Back to top
+</button>
+        
+      </main>
+      
+        <footer class="md-footer">
+  
+  <div class="md-footer-meta md-typeset">
+    <div class="md-footer-meta__inner md-grid">
+      <div class="md-copyright">
+  
+  
+    Made with
+    <a href="https://squidfunk.github.io/mkdocs-material/" target="_blank" rel="noopener">
+      Material for MkDocs
+    </a>
+  
+</div>
+      
+    </div>
+  </div>
+</footer>
+      
+    </div>
+    <div class="md-dialog" data-md-component="dialog">
+      <div class="md-dialog__inner md-typeset"></div>
+    </div>
+    
+    
+    
+      
+      
+      <script id="__config" type="application/json">{"annotate": null, "base": "../..", "features": ["navigation.sections", "navigation.top", "search.suggest", "search.highlight", "content.code.copy"], "search": "../../assets/javascripts/workers/search.2c215733.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
+    
+    
+      <script src="../../assets/javascripts/bundle.d7400e89.min.js"></script>
+      
+        <script src="../../javascripts/proof-controls.js"></script>
+      
+        <script src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js"></script>
+      
+    
+  </body>
+</html>
