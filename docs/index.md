@@ -12,6 +12,7 @@ formal proof, and the main difficulty.
 - [Inclusion Natural Transformation](natural-transformations/inclusion.md)
 - [Dirac Natural Transformation](natural-transformations/dirac.md)
 - [Problem 5.2(a-e): Subdistributions, Functors and Based Posets](domain-theory/subdistributions.md)
+- [Problem 6.1: Subdistributions as an \(\omega\)CPO](domain-theory/omega-cpo-subdistributions.md)
 
 The local textbook PDF is used to verify exercise wording and printed pages.
 It is excluded from Git and from the generated site.
