@@ -27,7 +27,7 @@
     
     
       
-        <title>Exercise E3.10(a) — Opposite Category Functor - CMS Proof Handbook</title>
+        <title>Exercise E3.10(a) - Opposite Category Functor - CMS Proof Handbook</title>
       
     
     
@@ -116,7 +116,7 @@
         <div class="md-header__topic" data-md-component="header-topic">
           <span class="md-ellipsis">
             
-              Exercise E3.10(a) — Opposite Category Functor
+              Exercise E3.10(a) - Opposite Category Functor
             
           </span>
         </div>
@@ -407,7 +407,7 @@
   <span class="md-ellipsis">
     
   
-    Problem 2.3(b) — Probability Distribution Functor
+    Problem 2.3(b) and (c) - Probability Distributions
   
 
     
@@ -444,7 +444,7 @@
   <span class="md-ellipsis">
     
   
-    Exercise E3.10(a) — Opposite Category Functor
+    Exercise E3.10(a) - Opposite Category Functor
   
 
     
@@ -462,7 +462,7 @@
   <span class="md-ellipsis">
     
   
-    Exercise E3.10(a) — Opposite Category Functor
+    Exercise E3.10(a) - Opposite Category Functor
   
 
     
@@ -525,6 +525,17 @@
     <span class="md-ellipsis">
       
         To Prove
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#type-discipline" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Type discipline
       
     </span>
   </a>
@@ -663,7 +674,35 @@
   <span class="md-ellipsis">
     
   
-    Exercise E3.8 — Inclusion as a Natural Transformation
+    Exercise E3.8 - Inclusion as a Natural Transformation
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../natural-transformations/dirac/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Problem 3.4(a) - Dirac Natural Transformation
   
 
     
@@ -748,6 +787,17 @@
     <span class="md-ellipsis">
       
         To Prove
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#type-discipline" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Type discipline
       
     </span>
   </a>
@@ -850,6 +900,39 @@ f^{op}:Y\to X
 <p>in <span class="arithmatex">\(\mathbf{Set}^{op}\)</span>. The opposite category has the same objects as <span class="arithmatex">\(\mathbf{Set}\)</span>, but reverses the direction of every morphism.</p>
 <h2 id="to-prove">To Prove</h2>
 <p>We must define the action of <span class="arithmatex">\(H\)</span> on opposite morphisms and prove that the resulting assignment <span class="arithmatex">\(H:\mathbf{Set}^{op}\to\mathbf{Set}\)</span> is a functor. In particular, it must be well-defined and preserve identities and composition.</p>
+<h2 id="type-discipline">Type discipline</h2>
+<p>The opposite-category notation changes the categorical direction of the input morphism; it does not require (f) to have an inverse. For an ordinary function (f:X\to Y), the corresponding morphism in (mathbf{Set}^{op}) is (f^{op}:Y\to X), while the induced function is precomposition:</p>
+<table>
+<thead>
+<tr>
+<th>Item</th>
+<th>Type</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>(f)</td>
+<td>(X\to Y) in (mathbf{Set})</td>
+</tr>
+<tr>
+<td>(f^{op})</td>
+<td>(Y\to X) in (mathbf{Set}^{op})</td>
+</tr>
+<tr>
+<td>(h)</td>
+<td>(Y\to A), hence (h\in A^Y)</td>
+</tr>
+<tr>
+<td>(H(f^{op})(h)=h\circ f)</td>
+<td>(X\to A), hence an element of (A^X)</td>
+</tr>
+<tr>
+<td>(H(f^{op}))</td>
+<td>(A^Y\to A^X)</td>
+</tr>
+</tbody>
+</table>
+<p>Thus (H) is contravariant with respect to ordinary functions, but covariant as a functor whose domain is the opposite category.</p>
 <h2 id="complete-proof">Complete Proof</h2>
 <details class="proof" open="open">
 <summary>Step 1 — Object mapping</summary>
