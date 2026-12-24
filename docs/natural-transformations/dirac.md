@@ -19,6 +19,10 @@ Problem 2.3(b) defines, for \(f:X\to Y\),
 \sum_{\substack{z\in X\\f(z)=y}}p(z).
 \]
 
+Here \(\{z\in X\mid f(z)=y\}=f^{-1}(\{y\})\) is the preimage of \(y\): the
+elements of \(X\) sent to \(y\). This is a set-valued operation
+\(f^{-1}:\mathcal P(Y)\to\mathcal P(X)\), not an inverse function.
+
 Problem 2.3(c) defines the Dirac component
 
 \[

@@ -30,6 +30,34 @@ For \(\delta\in\mathcal DX\), its support is finite and its values sum to \(1\).
 For \(f:X\to Y\), probabilities of points with the same image must be
 combined.
 
+For \(f:X\to Y\) and \(y\in Y\), the preimage of the singleton \(\{y\}\) is
+
+\[
+\boxed{f^{-1}(\{y\})=\{x\in X\mid f(x)=y\}}.
+\]
+
+It is the set of all elements in \(X\) that \(f\) maps to \(y\). The types have
+different roles: \(f:X\to Y\) maps individual elements, \(y\in Y\) is the
+selected output, \(f^{-1}(\{y\})\subseteq X\) collects its inputs, and \(p(x)\)
+is the probability assigned to \(x\). Therefore
+
+\[
+(\mathcal Df)(p)(y)
+=\underbrace{\sum_{x\in f^{-1}(\{y\})}
+  \underbrace{p(x)}_{\text{original probability}}}
+  _{\text{all elements mapped to }y}.
+\]
+
+The construction first finds the elements mapped to \(y\), then adds their
+original probabilities. More generally,
+
+\[
+f^{-1}:\mathcal P(Y)\to\mathcal P(X)
+\]
+
+maps subsets of \(Y\) to subsets of \(X\). It is not an inverse function
+\(Y\to X\), and \(f\) need not be invertible.
+
 ## Proof goal
 
 For (b), define \(\mathcal Df:\mathcal DX\to\mathcal DY\) and prove the
