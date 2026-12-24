@@ -488,17 +488,6 @@
     <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
       
         <li class="md-nav__item">
-  <a href="#textbook-reference" class="md-nav__link">
-    <span class="md-ellipsis">
-      
-        Textbook reference
-      
-    </span>
-  </a>
-  
-</li>
-      
-        <li class="md-nav__item">
   <a href="#original-question" class="md-nav__link">
     <span class="md-ellipsis">
       
@@ -510,10 +499,10 @@
 </li>
       
         <li class="md-nav__item">
-  <a href="#given" class="md-nav__link">
+  <a href="#prerequisites" class="md-nav__link">
     <span class="md-ellipsis">
       
-        Given
+        Prerequisites
       
     </span>
   </a>
@@ -521,21 +510,10 @@
 </li>
       
         <li class="md-nav__item">
-  <a href="#to-prove" class="md-nav__link">
+  <a href="#proof-goal" class="md-nav__link">
     <span class="md-ellipsis">
       
-        To Prove
-      
-    </span>
-  </a>
-  
-</li>
-      
-        <li class="md-nav__item">
-  <a href="#type-discipline" class="md-nav__link">
-    <span class="md-ellipsis">
-      
-        Type discipline
+        Proof goal
       
     </span>
   </a>
@@ -546,7 +524,7 @@
   <a href="#complete-proof" class="md-nav__link">
     <span class="md-ellipsis">
       
-        Complete Proof
+        Complete proof
       
     </span>
   </a>
@@ -554,10 +532,10 @@
 </li>
       
         <li class="md-nav__item">
-  <a href="#conclusion" class="md-nav__link">
+  <a href="#key-difficulties" class="md-nav__link">
     <span class="md-ellipsis">
       
-        Conclusion
+        Key Difficulties
       
     </span>
   </a>
@@ -750,17 +728,6 @@
     <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
       
         <li class="md-nav__item">
-  <a href="#textbook-reference" class="md-nav__link">
-    <span class="md-ellipsis">
-      
-        Textbook reference
-      
-    </span>
-  </a>
-  
-</li>
-      
-        <li class="md-nav__item">
   <a href="#original-question" class="md-nav__link">
     <span class="md-ellipsis">
       
@@ -772,10 +739,10 @@
 </li>
       
         <li class="md-nav__item">
-  <a href="#given" class="md-nav__link">
+  <a href="#prerequisites" class="md-nav__link">
     <span class="md-ellipsis">
       
-        Given
+        Prerequisites
       
     </span>
   </a>
@@ -783,21 +750,10 @@
 </li>
       
         <li class="md-nav__item">
-  <a href="#to-prove" class="md-nav__link">
+  <a href="#proof-goal" class="md-nav__link">
     <span class="md-ellipsis">
       
-        To Prove
-      
-    </span>
-  </a>
-  
-</li>
-      
-        <li class="md-nav__item">
-  <a href="#type-discipline" class="md-nav__link">
-    <span class="md-ellipsis">
-      
-        Type discipline
+        Proof goal
       
     </span>
   </a>
@@ -808,7 +764,7 @@
   <a href="#complete-proof" class="md-nav__link">
     <span class="md-ellipsis">
       
-        Complete Proof
+        Complete proof
       
     </span>
   </a>
@@ -816,10 +772,10 @@
 </li>
       
         <li class="md-nav__item">
-  <a href="#conclusion" class="md-nav__link">
+  <a href="#key-difficulties" class="md-nav__link">
     <span class="md-ellipsis">
       
-        Conclusion
+        Key Difficulties
       
     </span>
   </a>
@@ -846,225 +802,84 @@
   
 
 
-<h1 id="exercise-e310a-opposite-category-functor">Exercise E3.10(a) — Opposite Category Functor</h1>
-<h2 id="textbook-reference">Textbook reference</h2>
-<table>
-<thead>
-<tr>
-<th>Item</th>
-<th>Verified reference</th>
-</tr>
-</thead>
-<tbody>
-<tr>
-<td>Textbook</td>
-<td>Henning Basold, <em>Two-Voice Semantics</em></td>
-</tr>
-<tr>
-<td>Version</td>
-<td>v0.13.16</td>
-</tr>
-<tr>
-<td>Exercise</td>
-<td>Exercise E3.10(a)</td>
-</tr>
-<tr>
-<td>Printed page</td>
-<td>29</td>
-</tr>
-<tr>
-<td>PDF viewer page inspected</td>
-<td>39</td>
-</tr>
-</tbody>
-</table>
-<p>The printed page number is the number printed in the textbook. The PDF viewer page is listed separately because the PDF includes ten pages before printed page 1.</p>
+<h1 id="exercise-e310a-opposite-category-functor">Exercise E3.10(a): Opposite Category Functor</h1>
+<p><small>Printed p. 29 · PDF viewer p. 39</small></p>
 <h2 id="original-question">Original Question</h2>
-<p>The following introductory definition and part (a) are transcribed from the textbook. Part (b) is intentionally not included or solved.</p>
 <div class="admonition note">
-<p class="admonition-title">Original textbook question</p>
-<p><strong>Exercise E3.10</strong> — The opposite of a category <span class="arithmatex">\(\mathcal C\)</span> is the category <span class="arithmatex">\(\mathcal C^{op}\)</span> with object <span class="arithmatex">\(\lvert\mathcal C^{op}\rvert=\lvert\mathcal C\rvert\)</span> and morphism <span class="arithmatex">\(\mathcal C^{op}(A,B)=\mathcal C(B,A)\)</span>, that is, <span class="arithmatex">\(\mathcal C^{op}\)</span> has the same objects as <span class="arithmatex">\(\mathcal C\)</span> but morphisms point in the reverse direction.</p>
+<p class="admonition-title">Exercise E3.10</p>
+<p>The opposite of a category <span class="arithmatex">\(\mathcal C\)</span> is the category <span class="arithmatex">\(\mathcal C^{op}\)</span> with object <span class="arithmatex">\(\lvert\mathcal C^{op}\rvert=\lvert\mathcal C\rvert\)</span> and morphism <span class="arithmatex">\(\mathcal C^{op}(A,B)=\mathcal C(B,A)\)</span>, that is, <span class="arithmatex">\(\mathcal C^{op}\)</span> has the same objects as <span class="arithmatex">\(\mathcal C\)</span> but morphisms point in the reverse direction.</p>
 <p>Let <span class="arithmatex">\(A\)</span> be a fixed set.</p>
 <p><strong>a)</strong> Define a functor <span class="arithmatex">\(H:\mathbf{Set}^{op}\to\mathbf{Set}\)</span> given on objects by mapping a set <span class="arithmatex">\(X\)</span> to the set of maps <span class="arithmatex">\(X\to A\)</span>, that is, by <span class="arithmatex">\(HX=A^X\)</span>.</p>
 </div>
-<h2 id="given">Given</h2>
-<p>Let <span class="arithmatex">\(A\)</span> be a fixed set. For every set <span class="arithmatex">\(X\)</span>, define</p>
+<h2 id="prerequisites">Prerequisites</h2>
+<p>For a set <span class="arithmatex">\(X\)</span>,</p>
 <div class="arithmatex">\[
-HX=A^X=\{h\mid h:X\to A\}.
+HX=A^X=\{p\mid p:X\to A\}.
 \]</div>
-<p>Thus, <span class="arithmatex">\(A^X\)</span> is the set of all functions from <span class="arithmatex">\(X\)</span> to <span class="arithmatex">\(A\)</span>.</p>
-<p>If <span class="arithmatex">\(f:X\to Y\)</span> is a function in <span class="arithmatex">\(\mathbf{Set}\)</span>, then its corresponding opposite morphism is</p>
+<p>If <span class="arithmatex">\(f:X\to Y\)</span> in <span class="arithmatex">\(\mathbf{Set}\)</span>, then <span class="arithmatex">\(f^{op}:Y\to X\)</span> in
+<span class="arithmatex">\(\mathbf{Set}^{op}\)</span>. The superscript <span class="arithmatex">\(op\)</span> records the reversed categorical
+direction; it does not assert that <span class="arithmatex">\(f\)</span> has an inverse.</p>
+<h2 id="proof-goal">Proof goal</h2>
+<p>Define the action of <span class="arithmatex">\(H\)</span> on <span class="arithmatex">\(f^{op}\)</span> and prove</p>
 <div class="arithmatex">\[
-f^{op}:Y\to X
-\]</div>
-<p>in <span class="arithmatex">\(\mathbf{Set}^{op}\)</span>. The opposite category has the same objects as <span class="arithmatex">\(\mathbf{Set}\)</span>, but reverses the direction of every morphism.</p>
-<h2 id="to-prove">To Prove</h2>
-<p>We must define the action of <span class="arithmatex">\(H\)</span> on opposite morphisms and prove that the resulting assignment <span class="arithmatex">\(H:\mathbf{Set}^{op}\to\mathbf{Set}\)</span> is a functor. In particular, it must be well-defined and preserve identities and composition.</p>
-<h2 id="type-discipline">Type discipline</h2>
-<p>The opposite-category notation changes the categorical direction of the input morphism; it does not require (f) to have an inverse. For an ordinary function (f:X\to Y), the corresponding morphism in (mathbf{Set}^{op}) is (f^{op}:Y\to X), while the induced function is precomposition:</p>
-<table>
-<thead>
-<tr>
-<th>Item</th>
-<th>Type</th>
-</tr>
-</thead>
-<tbody>
-<tr>
-<td>(f)</td>
-<td>(X\to Y) in (mathbf{Set})</td>
-</tr>
-<tr>
-<td>(f^{op})</td>
-<td>(Y\to X) in (mathbf{Set}^{op})</td>
-</tr>
-<tr>
-<td>(h)</td>
-<td>(Y\to A), hence (h\in A^Y)</td>
-</tr>
-<tr>
-<td>(H(f^{op})(h)=h\circ f)</td>
-<td>(X\to A), hence an element of (A^X)</td>
-</tr>
-<tr>
-<td>(H(f^{op}))</td>
-<td>(A^Y\to A^X)</td>
-</tr>
-</tbody>
-</table>
-<p>Thus (H) is contravariant with respect to ordinary functions, but covariant as a functor whose domain is the opposite category.</p>
-<h2 id="complete-proof">Complete Proof</h2>
-<details class="proof" open="open">
-<summary>Step 1 — Object mapping</summary>
-<p>For every set <span class="arithmatex">\(X\)</span>, define the object mapping by</p>
-<div class="arithmatex">\[
-HX=A^X=\{h\mid h:X\to A\}.
-\]</div>
-<p>The set <span class="arithmatex">\(A^X\)</span> contains exactly the functions whose domain is <span class="arithmatex">\(X\)</span> and whose codomain is <span class="arithmatex">\(A\)</span>. Therefore <span class="arithmatex">\(HX\)</span> is a set and hence an object of <span class="arithmatex">\(\mathbf{Set}\)</span>.</p>
-</details>
-<details class="proof" open="open">
-<summary>Step 2 — Morphism mapping</summary>
-<p>Let <span class="arithmatex">\(f:X\to Y\)</span> be an arbitrary morphism in <span class="arithmatex">\(\mathbf{Set}\)</span>. The corresponding opposite morphism is</p>
-<div class="arithmatex">\[
-f^{op}:Y\to X
-\]</div>
-<p>in <span class="arithmatex">\(\mathbf{Set}^{op}\)</span>.</p>
-<p>Since</p>
-<div class="arithmatex">\[
-HX=A^X,\qquad HY=A^Y,
-\]</div>
-<p>the functor must send <span class="arithmatex">\(f^{op}:Y\to X\)</span> to a function from <span class="arithmatex">\(HY\)</span> to <span class="arithmatex">\(HX\)</span>. We therefore construct</p>
-<div class="arithmatex">\[
-H(f^{op}):A^Y\to A^X.
-\]</div>
-<p>Let <span class="arithmatex">\(h\in A^Y\)</span>. By definition of <span class="arithmatex">\(A^Y\)</span>, <span class="arithmatex">\(h\)</span> is a function</p>
-<div class="arithmatex">\[
-h:Y\to A.
-\]</div>
-<p>Define</p>
-<div class="arithmatex">\[
-H(f^{op})(h)=h\circ f.
-\]</div>
-<p>The construction sends a function <span class="arithmatex">\(h:Y\to A\)</span> to its composite with <span class="arithmatex">\(f:X\to Y\)</span>. Thus it reverses the direction on function spaces, as required by the opposite-category input <span class="arithmatex">\(f^{op}:Y\to X\)</span>.</p>
-</details>
-<details class="proof" open="open">
-<summary>Step 3 — Well-definedness</summary>
-<p>Let <span class="arithmatex">\(h\in A^Y\)</span>. Then, by definition of the function space <span class="arithmatex">\(A^Y\)</span>,</p>
-<div class="arithmatex">\[
-h:Y\to A.
-\]</div>
-<p>The original morphism has type</p>
-<div class="arithmatex">\[
-f:X\to Y.
-\]</div>
-<p>The codomain of <span class="arithmatex">\(f\)</span> is <span class="arithmatex">\(Y\)</span>, which is the domain of <span class="arithmatex">\(h\)</span>. Therefore the composite <span class="arithmatex">\(h\circ f\)</span> is well-defined and has type</p>
-<div class="arithmatex">\[
-h\circ f:X\to A.
-\]</div>
-<p>By the definition of <span class="arithmatex">\(A^X\)</span>, this means <span class="arithmatex">\(h\circ f\in A^X\)</span>. Hence</p>
-<div class="arithmatex">\[
-h\in A^Y\implies H(f^{op})(h)=h\circ f\in A^X.
-\]</div>
-<p>Therefore the construction is well-defined as a function</p>
-<div class="arithmatex">\[
-H(f^{op}):A^Y\to A^X.
-\]</div>
-</details>
-<details class="proof" open="open">
-<summary>Step 4 — Preservation of identities</summary>
-<p>Let <span class="arithmatex">\(X\)</span> be a set. We prove</p>
-<div class="arithmatex">\[
-H(\mathrm{id}_X^{op})=\mathrm{id}_{HX}.
-\]</div>
-<p>Let <span class="arithmatex">\(h\in A^X\)</span>. Then <span class="arithmatex">\(h:X\to A\)</span>. By the definition of the morphism mapping,</p>
-<div class="arithmatex">\[
-\begin{aligned}
-H(\mathrm{id}_X^{op})(h)
-&amp;=h\circ \mathrm{id}_X\\
-&amp;=h\\
-&amp;=\mathrm{id}_{A^X}(h).
-\end{aligned}
-\]</div>
-<p>The first equality is the definition of <span class="arithmatex">\(H\)</span> on the opposite identity morphism. The second equality is the identity law for ordinary function composition: composing <span class="arithmatex">\(h\)</span> with <span class="arithmatex">\(\mathrm{id}_X:X\to X\)</span> leaves <span class="arithmatex">\(h\)</span> unchanged. The last equality is the definition of the identity function on the set <span class="arithmatex">\(A^X=HX\)</span>.</p>
-<p>Thus <span class="arithmatex">\(H(\mathrm{id}_X^{op})(h)=\mathrm{id}_{HX}(h)\)</span> for every <span class="arithmatex">\(h\in A^X=HX\)</span>. By pointwise equality of functions,</p>
-<div class="arithmatex">\[
-H(\mathrm{id}_X^{op})=\mathrm{id}_{HX}.
-\]</div>
-</details>
-<details class="proof" open="open">
-<summary>Step 5 — Preservation of composition</summary>
-<p>Let</p>
-<div class="arithmatex">\[
-f:X\to Y,\qquad g:Y\to Z
-\]</div>
-<p>be arbitrary morphisms in <span class="arithmatex">\(\mathbf{Set}\)</span>. In the opposite category, these become</p>
-<div class="arithmatex">\[
-f^{op}:Y\to X,\qquad g^{op}:Z\to Y.
-\]</div>
-<p>The composition rule in the opposite category reverses the order of the corresponding ordinary composition:</p>
-<div class="arithmatex">\[
-f^{op}\circ g^{op}=(g\circ f)^{op}.
-\]</div>
-<p>Indeed, both sides are the opposite morphism from <span class="arithmatex">\(Z\)</span> to <span class="arithmatex">\(X\)</span> corresponding to the ordinary morphism <span class="arithmatex">\(g\circ f:X\to Z\)</span>.</p>
-<p>We prove</p>
-<div class="arithmatex">\[
+H(\mathrm{id}_X^{op})=\mathrm{id}_{HX},
+\qquad
 H(f^{op}\circ g^{op})
 =H(f^{op})\circ H(g^{op}).
 \]</div>
-<p>Let <span class="arithmatex">\(h\in A^Z\)</span>. By definition of <span class="arithmatex">\(A^Z\)</span>,</p>
+<h2 id="complete-proof">Complete proof</h2>
+<details class="proof" open="open">
+<summary>Precomposition defines the functor</summary>
+<p>Let <span class="arithmatex">\(f:X\to Y\)</span> in <span class="arithmatex">\(\mathbf{Set}\)</span>. A morphism
+<span class="arithmatex">\(f^{op}:Y\to X\)</span> must be sent to a function <span class="arithmatex">\(HY\to HX\)</span>. Define</p>
 <div class="arithmatex">\[
-h:Z\to A.
+H(f^{op}):A^Y\to A^X,\qquad
+H(f^{op})(p)=p\circ f.
 \]</div>
-<p>Now calculate:</p>
+<p>Here <span class="arithmatex">\(p\in A^Y\)</span> means <span class="arithmatex">\(p:Y\to A\)</span>. Therefore
+<span class="arithmatex">\(p\circ f:X\to A\)</span>, so <span class="arithmatex">\(p\circ f\in A^X\)</span>. This proves
+well-definedness. The function <span class="arithmatex">\(H(f^{op})\)</span> accepts <span class="arithmatex">\(p\)</span> because its
+domain is <span class="arithmatex">\(A^Y\)</span>, and precomposition changes its type from <span class="arithmatex">\(Y\to A\)</span> to
+<span class="arithmatex">\(X\to A\)</span>.</p>
+<p>For the identity,</p>
+<div class="arithmatex">\[
+H(\mathrm{id}_X^{op})(p)
+=p\circ\mathrm{id}_X
+=p
+=\mathrm{id}_{HX}(p).
+\]</div>
+<p>Hence <span class="arithmatex">\(H(\mathrm{id}_X^{op})=\mathrm{id}_{HX}\)</span> by pointwise equality.</p>
+<p>Let <span class="arithmatex">\(f:X\to Y\)</span>, <span class="arithmatex">\(g:Y\to Z\)</span>, and <span class="arithmatex">\(p:Z\to A\)</span>. In the opposite
+category,</p>
+<div class="arithmatex">\[
+f^{op}\circ_{op}g^{op}=(g\circ f)^{op}.
+\]</div>
+<p>Thus</p>
 <div class="arithmatex">\[
 \begin{aligned}
-H(f^{op}\circ g^{op})(h)
-&amp;=H((g\circ f)^{op})(h)\\
-&amp;=h\circ(g\circ f)\\
-&amp;=(h\circ g)\circ f\\
-&amp;=H(f^{op})(h\circ g)\\
-&amp;=H(f^{op})(H(g^{op})(h))\\
-&amp;=(H(f^{op})\circ H(g^{op}))(h).
+H(f^{op}\circ_{op}g^{op})(p)
+&amp;=H((g\circ f)^{op})(p)\\
+&amp;=p\circ(g\circ f)\\
+&amp;=(p\circ g)\circ f\\
+&amp;=H(f^{op})(H(g^{op})(p))\\
+&amp;=(H(f^{op})\circ H(g^{op}))(p).
 \end{aligned}
 \]</div>
-<p>The first equality uses the opposite-category composition rule <span class="arithmatex">\(f^{op}\circ g^{op}=(g\circ f)^{op}\)</span>. The second equality uses the definition of <span class="arithmatex">\(H\)</span> on an opposite morphism corresponding to <span class="arithmatex">\(g\circ f:X\to Z\)</span>. The third equality is associativity of ordinary function composition. The fourth equality uses the definition of <span class="arithmatex">\(H(f^{op})\)</span>, applied to the function <span class="arithmatex">\(h\circ g:Y\to A\)</span>. The fifth equality uses the definition <span class="arithmatex">\(H(g^{op})(h)=h\circ g\)</span>. The final equality is the definition of ordinary composition of the two functions <span class="arithmatex">\(H(f^{op})\)</span> and <span class="arithmatex">\(H(g^{op})\)</span>.</p>
-<p>The element <span class="arithmatex">\(h\in A^Z\)</span> was arbitrary. Therefore the two functions have equal values at every element of <span class="arithmatex">\(A^Z\)</span>, and pointwise equality gives</p>
-<div class="arithmatex">\[
-H(f^{op}\circ g^{op})
-=H(f^{op})\circ H(g^{op}).
-\]</div>
+<p>This holds for every <span class="arithmatex">\(p\in A^Z\)</span>, so pointwise equality proves the
+composition law. Therefore <span class="arithmatex">\(H:\mathbf{Set}^{op}\to\mathbf{Set}\)</span> is a
+functor.</p>
 </details>
-<h2 id="conclusion">Conclusion</h2>
-<p>The object assignment <span class="arithmatex">\(X\mapsto HX=A^X\)</span> is well-defined. For every opposite morphism <span class="arithmatex">\(f^{op}:Y\to X\)</span>, the assignment</p>
-<div class="arithmatex">\[
-H(f^{op}):A^Y\to A^X,\qquad h\longmapsto h\circ f
-\]</div>
-<p>is well-defined. The assignment preserves identity morphisms and composition. Therefore</p>
-<div class="arithmatex">\[
-H:\mathbf{Set}^{op}\to\mathbf{Set}
-\]</div>
-<p>is a functor.</p>
-<p>The required result has been proved.</p>
+<h2 id="key-difficulties">Key Difficulties</h2>
+<ul>
+<li><span class="arithmatex">\(H\)</span> sends the set <span class="arithmatex">\(X\)</span> to the function set <span class="arithmatex">\(A^X\)</span>; its input is therefore
+  a function <span class="arithmatex">\(p:X\to A\)</span>, not an element of <span class="arithmatex">\(X\)</span>.</li>
+<li>Precomposition with <span class="arithmatex">\(f:X\to Y\)</span> changes <span class="arithmatex">\(p:Y\to A\)</span> into
+  <span class="arithmatex">\(p\circ f:X\to A\)</span>, which explains the reversed direction.</li>
+<li>The identity is written <span class="arithmatex">\(\mathrm{id}_X^{op}\)</span> because it is the identity
+  morphism in <span class="arithmatex">\(\mathbf{Set}^{op}\)</span>.</li>
+<li>Functor laws are equalities of functions, so pointwise equality is the final
+  proof step.</li>
+</ul>
 
 
 

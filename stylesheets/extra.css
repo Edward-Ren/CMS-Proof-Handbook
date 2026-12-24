@@ -4,11 +4,19 @@
 }
 
 .md-grid {
-  max-width: 76rem;
+  max-width: 72rem;
 }
 
 .md-content {
   max-width: 54rem;
+}
+
+.md-typeset > small:first-of-type {
+  color: var(--md-default-fg-color--light);
+  display: block;
+  font-size: 0.78rem;
+  letter-spacing: 0.02em;
+  margin: -0.75rem 0 1.75rem;
 }
 
 .md-typeset h1 {
@@ -23,6 +31,27 @@
 .md-typeset .admonition,
 .md-typeset details {
   border-radius: 0.35rem;
+  box-shadow: none;
+  margin: 1.25rem 0;
+}
+
+.md-typeset .admonition.note {
+  border-left-width: 0.2rem;
+}
+
+.md-typeset table:not(.commutative-diagram) {
+  display: block;
+  max-width: 100%;
+  overflow-x: auto;
+}
+
+.md-typeset table:not(.commutative-diagram) th {
+  white-space: nowrap;
+}
+
+.md-typeset table:not(.commutative-diagram) td,
+.md-typeset table:not(.commutative-diagram) th {
+  vertical-align: top;
 }
 
 .proof-controls {
@@ -125,6 +154,14 @@
 }
 
 @media screen and (max-width: 600px) {
+  .md-content {
+    max-width: 100%;
+  }
+
+  .md-typeset > small:first-of-type {
+    margin-bottom: 1.25rem;
+  }
+
   .object-flow {
     align-items: stretch;
     flex-direction: column;

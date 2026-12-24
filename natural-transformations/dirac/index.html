@@ -629,17 +629,6 @@
     <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
       
         <li class="md-nav__item">
-  <a href="#textbook-reference" class="md-nav__link">
-    <span class="md-ellipsis">
-      
-        Textbook reference
-      
-    </span>
-  </a>
-  
-</li>
-      
-        <li class="md-nav__item">
   <a href="#original-question" class="md-nav__link">
     <span class="md-ellipsis">
       
@@ -651,10 +640,10 @@
 </li>
       
         <li class="md-nav__item">
-  <a href="#prerequisite-knowledge" class="md-nav__link">
+  <a href="#prerequisites" class="md-nav__link">
     <span class="md-ellipsis">
       
-        Prerequisite knowledge
+        Prerequisites
       
     </span>
   </a>
@@ -662,10 +651,10 @@
 </li>
       
         <li class="md-nav__item">
-  <a href="#natural-transformation-data" class="md-nav__link">
+  <a href="#proof-goal" class="md-nav__link">
     <span class="md-ellipsis">
       
-        Natural-transformation data
+        Proof goal
       
     </span>
   </a>
@@ -687,7 +676,7 @@
   <a href="#key-difficulties" class="md-nav__link">
     <span class="md-ellipsis">
       
-        Key difficulties
+        Key Difficulties
       
     </span>
   </a>
@@ -737,17 +726,6 @@
     <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
       
         <li class="md-nav__item">
-  <a href="#textbook-reference" class="md-nav__link">
-    <span class="md-ellipsis">
-      
-        Textbook reference
-      
-    </span>
-  </a>
-  
-</li>
-      
-        <li class="md-nav__item">
   <a href="#original-question" class="md-nav__link">
     <span class="md-ellipsis">
       
@@ -759,10 +737,10 @@
 </li>
       
         <li class="md-nav__item">
-  <a href="#prerequisite-knowledge" class="md-nav__link">
+  <a href="#prerequisites" class="md-nav__link">
     <span class="md-ellipsis">
       
-        Prerequisite knowledge
+        Prerequisites
       
     </span>
   </a>
@@ -770,10 +748,10 @@
 </li>
       
         <li class="md-nav__item">
-  <a href="#natural-transformation-data" class="md-nav__link">
+  <a href="#proof-goal" class="md-nav__link">
     <span class="md-ellipsis">
       
-        Natural-transformation data
+        Proof goal
       
     </span>
   </a>
@@ -795,7 +773,7 @@
   <a href="#key-difficulties" class="md-nav__link">
     <span class="md-ellipsis">
       
-        Key difficulties
+        Key Difficulties
       
     </span>
   </a>
@@ -822,61 +800,21 @@
   
 
 
-<h1 id="problem-34a-dirac-natural-transformation">Problem 3.4(a) - Dirac Natural Transformation</h1>
-<h2 id="textbook-reference">Textbook reference</h2>
-<table>
-<thead>
-<tr>
-<th>Item</th>
-<th>Verified reference</th>
-</tr>
-</thead>
-<tbody>
-<tr>
-<td>Textbook</td>
-<td>Henning Basold, <em>Two-Voice Semantics</em></td>
-</tr>
-<tr>
-<td>Version</td>
-<td>v0.13.16</td>
-</tr>
-<tr>
-<td>Chapter</td>
-<td>3, Natural Transformations</td>
-</tr>
-<tr>
-<td>Exercise</td>
-<td>Problem 3.4(a)</td>
-</tr>
-<tr>
-<td>Printed page</td>
-<td>31</td>
-</tr>
-<tr>
-<td>PDF viewer page inspected</td>
-<td>41</td>
-</tr>
-<tr>
-<td>Earlier definition used</td>
-<td>Problem 2.3(c), printed page 22</td>
-</tr>
-</tbody>
-</table>
-<p>The printed page number is the number printed in the textbook. The PDF viewer page is listed separately because the PDF contains ten pages before printed page 1.</p>
+<h1 id="problem-34a-dirac-natural-transformation">Problem 3.4(a): Dirac Natural Transformation</h1>
+<p><small>Printed p. 31 · PDF viewer p. 41 · Uses Problem 2.3(c), printed p. 22</small></p>
 <h2 id="original-question">Original Question</h2>
 <div class="admonition note">
-<p class="admonition-title">Original textbook question</p>
-<p><strong>Problem 3.4</strong> &mdash; In problem 2.3, we introduced the functor <span class="arithmatex">\(\mathcal D:\mathbf{Set}\to\mathbf{Set}\)</span> that provides finite probability distributions over set.</p>
+<p class="admonition-title">Problem 3.4</p>
+<p>In problem 2.3, we introduced the functor <span class="arithmatex">\(\mathcal D:\mathbf{Set}\to\mathbf{Set}\)</span> that provides finite probability distributions over set.</p>
 <p><strong>a)</strong> Show that the maps <span class="arithmatex">\(\eta_X\)</span> from problem 2.3 form a natural transformation <span class="arithmatex">\(\mathrm{Id}_{\mathbf{Set}}\Rightarrow\mathcal D\)</span>.</p>
 </div>
-<p>This page proves only part (a), as requested.</p>
-<h2 id="prerequisite-knowledge">Prerequisite knowledge</h2>
-<p>For a function <span class="arithmatex">\(f:X\to Y\)</span>, the distribution functor acts by</p>
+<h2 id="prerequisites">Prerequisites</h2>
+<p>Problem 2.3(b) defines, for <span class="arithmatex">\(f:X\to Y\)</span>,</p>
 <div class="arithmatex">\[
-(\mathcal Df)(\delta)(y)=
-\sum_{\substack{z\in\operatorname{supp}\delta\\f(z)=y}}\delta(z).
+(\mathcal Df)(p)(y)=
+\sum_{\substack{z\in X\\f(z)=y}}p(z).
 \]</div>
-<p>The Dirac component from Problem 2.3(c) is</p>
+<p>Problem 2.3(c) defines the Dirac component</p>
 <div class="arithmatex">\[
 \eta_X:X\to\mathcal DX,\qquad
 \eta_X(x)=\delta_x,
@@ -889,42 +827,12 @@
 0,&amp;z\neq x.
 \end{cases}
 \]</div>
-<h2 id="natural-transformation-data">Natural-transformation data</h2>
-<table>
-<thead>
-<tr>
-<th>Natural-transformation item</th>
-<th>Concrete type or definition</th>
-</tr>
-</thead>
-<tbody>
-<tr>
-<td>Source functor</td>
-<td><span class="arithmatex">\(\mathrm{Id}_{\mathbf{Set}}:\mathbf{Set}\to\mathbf{Set}\)</span></td>
-</tr>
-<tr>
-<td>Target functor</td>
-<td><span class="arithmatex">\(\mathcal D:\mathbf{Set}\to\mathbf{Set}\)</span></td>
-</tr>
-<tr>
-<td>Component at <span class="arithmatex">\(X\)</span></td>
-<td><span class="arithmatex">\(\eta_X:X\to\mathcal DX\)</span></td>
-</tr>
-<tr>
-<td>Input morphism</td>
-<td><span class="arithmatex">\(f:X\to Y\)</span></td>
-</tr>
-<tr>
-<td>Naturality equation</td>
-<td><span class="arithmatex">\(\mathcal Df\circ\eta_X=\eta_Y\circ f\)</span></td>
-</tr>
-<tr>
-<td>Equality to establish</td>
-<td>Equality of functions <span class="arithmatex">\(X\to\mathcal DY\)</span></td>
-</tr>
-</tbody>
-</table>
-<p>For arbitrary <span class="arithmatex">\(f:X\to Y\)</span>, the naturality square is:</p>
+<p>These are already established constructions. They are reused here.</p>
+<h2 id="proof-goal">Proof goal</h2>
+<p>For every <span class="arithmatex">\(f:X\to Y\)</span>, prove</p>
+<div class="arithmatex">\[
+\mathcal Df\circ\eta_X=\eta_Y\circ f.
+\]</div>
 <table class="commutative-diagram" aria-label="Naturality square for Dirac distributions">
   <tr>
     <td class="diagram-object">\(X\)</td>
@@ -943,61 +851,57 @@
   </tr>
 </table>
 
-<p>The top path is <span class="arithmatex">\(\mathcal Df\circ\eta_X\)</span>, and the bottom path is <span class="arithmatex">\(\eta_Y\circ f\)</span>.</p>
 <h2 id="complete-proof">Complete proof</h2>
 <details class="proof" open="open">
-<summary>Naturality by two pointwise calculations</summary>
-<p>Let <span class="arithmatex">\(X\)</span> and <span class="arithmatex">\(Y\)</span> be sets and let <span class="arithmatex">\(f:X\to Y\)</span> be a function. We prove</p>
-<div class="arithmatex">\[
-\mathcal Df\circ\eta_X=\eta_Y\circ f.
-\]</div>
-<p>Both sides have type <span class="arithmatex">\(X\to\mathcal DY\)</span>. Let <span class="arithmatex">\(x\in X\)</span> be arbitrary. To prove equality of the two distributions at <span class="arithmatex">\(x\)</span>, let <span class="arithmatex">\(y\in Y\)</span> be arbitrary.</p>
-<p>For the upper-right path, the definition of <span class="arithmatex">\(\eta_X\)</span> and the distribution functor gives</p>
+<summary>Naturality by pointwise equality at two levels</summary>
+<p>Let <span class="arithmatex">\(f:X\to Y\)</span>, <span class="arithmatex">\(x\in X\)</span>, and <span class="arithmatex">\(y\in Y\)</span>. The upper-right path gives</p>
 <div class="arithmatex">\[
 \begin{aligned}
 ((\mathcal Df\circ\eta_X)(x))(y)
 &amp;=(\mathcal Df)(\eta_X(x))(y)\\
 &amp;=\sum_{\substack{z\in X\\f(z)=y}}\eta_X(x)(z)\\
-&amp;=\begin{cases}
+&amp;=
+\begin{cases}
 1,&amp;f(x)=y,\\
 0,&amp;f(x)\neq y.
 \end{cases}
 \end{aligned}
 \]</div>
-<p>The last equality holds because <span class="arithmatex">\(\eta_X(x)\)</span> is <span class="arithmatex">\(1\)</span> at <span class="arithmatex">\(x\)</span> and <span class="arithmatex">\(0\)</span> at every other element. If <span class="arithmatex">\(f(x)=y\)</span>, the sum contains the single nonzero term at <span class="arithmatex">\(z=x\)</span>; if <span class="arithmatex">\(f(x)\neq y\)</span>, every term is zero.</p>
-<p>For the lower-left path, the definition of composition and of the Dirac component at <span class="arithmatex">\(Y\)</span> gives</p>
+<p>The sum is <span class="arithmatex">\(1\)</span> exactly when the fibre over <span class="arithmatex">\(y\)</span> contains <span class="arithmatex">\(x\)</span>; all
+other terms are <span class="arithmatex">\(0\)</span>.</p>
+<p>The lower-left path gives</p>
 <div class="arithmatex">\[
-\begin{aligned}
 ((\eta_Y\circ f)(x))(y)
-&amp;=\eta_Y(f(x))(y)\\
-&amp;=\begin{cases}
+=\eta_Y(f(x))(y)
+=
+\begin{cases}
 1,&amp;y=f(x),\\
 0,&amp;y\neq f(x).
 \end{cases}
-\end{aligned}
 \]</div>
-<p>These two displayed values are equal because <span class="arithmatex">\(f(x)=y\)</span> is equivalent to <span class="arithmatex">\(y=f(x)\)</span>. Hence, for the arbitrary <span class="arithmatex">\(y\in Y\)</span>,</p>
-<div class="arithmatex">\[
-((\mathcal Df\circ\eta_X)(x))(y)=((\eta_Y\circ f)(x))(y).
-\]</div>
-<p>By pointwise equality of functions <span class="arithmatex">\(Y\to[0,1]\)</span>,</p>
+<p>These values are equal because <span class="arithmatex">\(f(x)=y\)</span> iff <span class="arithmatex">\(y=f(x)\)</span>. Thus the two
+distributions agree at every <span class="arithmatex">\(y\in Y\)</span>:</p>
 <div class="arithmatex">\[
 (\mathcal Df\circ\eta_X)(x)=(\eta_Y\circ f)(x).
 \]</div>
-<p>Finally, <span class="arithmatex">\(x\in X\)</span> was arbitrary. By pointwise equality of functions <span class="arithmatex">\(X\to\mathcal DY\)</span>,</p>
+<p>Since this holds for every <span class="arithmatex">\(x\in X\)</span>, pointwise equality at the outer
+level gives</p>
 <div class="arithmatex">\[
 \mathcal Df\circ\eta_X=\eta_Y\circ f.
 \]</div>
-<p>This is the naturality condition for the family <span class="arithmatex">\(\{\eta_X\}_X\)</span>. Therefore the Dirac maps form a natural transformation</p>
+<p>Therefore</p>
 <div class="arithmatex">\[
-\eta:\mathrm{Id}_{\mathbf{Set}}\Rightarrow\mathcal D.
+\eta:\mathrm{Id}_{\mathbf{Set}}\Rightarrow\mathcal D
 \]</div>
+<p>is a natural transformation.</p>
 </details>
-<h2 id="key-difficulties">Key difficulties</h2>
+<h2 id="key-difficulties">Key Difficulties</h2>
 <ul>
-<li>The first pointwise comparison is in <span class="arithmatex">\(\mathcal DY\)</span>: both distributions must agree at every <span class="arithmatex">\(y\in Y\)</span>.</li>
-<li>The second pointwise comparison is in <span class="arithmatex">\(\mathcal D\)</span>: the resulting functions <span class="arithmatex">\(X\to\mathcal DY\)</span> must agree at every <span class="arithmatex">\(x\in X\)</span>.</li>
-<li>The pushforward of a Dirac distribution remains Dirac, but its point moves from <span class="arithmatex">\(x\)</span> to <span class="arithmatex">\(f(x)\)</span>.</li>
+<li>The proof reuses the pushforward formula and the Dirac definition from
+  Problem 2.3; neither construction is rebuilt here.</li>
+<li>The fibre sum is <span class="arithmatex">\(1\)</span> when <span class="arithmatex">\(f(x)=y\)</span> and <span class="arithmatex">\(0\)</span> otherwise.</li>
+<li>Pointwise equality is applied first to distributions <span class="arithmatex">\(Y\to[0,1]\)</span>, then to
+  the outer functions <span class="arithmatex">\(X\to\mathcal DY\)</span>.</li>
 </ul>
 
 
