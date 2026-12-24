@@ -845,6 +845,27 @@
 <p>For <span class="arithmatex">\(\delta\in\mathcal DX\)</span>, its support is finite and its values sum to <span class="arithmatex">\(1\)</span>.
 For <span class="arithmatex">\(f:X\to Y\)</span>, probabilities of points with the same image must be
 combined.</p>
+<p>For <span class="arithmatex">\(f:X\to Y\)</span> and <span class="arithmatex">\(y\in Y\)</span>, the preimage of the singleton <span class="arithmatex">\(\{y\}\)</span> is</p>
+<div class="arithmatex">\[
+\boxed{f^{-1}(\{y\})=\{x\in X\mid f(x)=y\}}.
+\]</div>
+<p>It is the set of all elements in <span class="arithmatex">\(X\)</span> that <span class="arithmatex">\(f\)</span> maps to <span class="arithmatex">\(y\)</span>. The types have
+different roles: <span class="arithmatex">\(f:X\to Y\)</span> maps individual elements, <span class="arithmatex">\(y\in Y\)</span> is the
+selected output, <span class="arithmatex">\(f^{-1}(\{y\})\subseteq X\)</span> collects its inputs, and <span class="arithmatex">\(p(x)\)</span>
+is the probability assigned to <span class="arithmatex">\(x\)</span>. Therefore</p>
+<div class="arithmatex">\[
+(\mathcal Df)(p)(y)
+=\underbrace{\sum_{x\in f^{-1}(\{y\})}
+  \underbrace{p(x)}_{\text{original probability}}}
+  _{\text{all elements mapped to }y}.
+\]</div>
+<p>The construction first finds the elements mapped to <span class="arithmatex">\(y\)</span>, then adds their
+original probabilities. More generally,</p>
+<div class="arithmatex">\[
+f^{-1}:\mathcal P(Y)\to\mathcal P(X)
+\]</div>
+<p>maps subsets of <span class="arithmatex">\(Y\)</span> to subsets of <span class="arithmatex">\(X\)</span>. It is not an inverse function
+<span class="arithmatex">\(Y\to X\)</span>, and <span class="arithmatex">\(f\)</span> need not be invertible.</p>
 <h2 id="proof-goal">Proof goal</h2>
 <p>For (b), define <span class="arithmatex">\(\mathcal Df:\mathcal DX\to\mathcal DY\)</span> and prove the
 identity and composition laws. For (c), construct a map
