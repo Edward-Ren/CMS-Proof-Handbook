@@ -153,6 +153,50 @@
   vertical-align: middle;
 }
 
+.commutative-svg {
+  color: var(--md-default-fg-color);
+  margin: 1.5rem auto;
+  max-width: 42rem;
+  overflow-x: auto;
+  text-align: center;
+}
+
+.commutative-svg svg {
+  display: block;
+  height: auto;
+  margin: 0 auto;
+  max-width: 100%;
+  min-width: 30rem;
+  width: 100%;
+}
+
+.commutative-svg .diagram-node {
+  fill: var(--md-default-bg-color);
+  stroke: currentColor;
+  stroke-width: 1.5;
+}
+
+.commutative-svg .diagram-line {
+  fill: none;
+  stroke: currentColor;
+  stroke-width: 1.8;
+}
+
+.commutative-svg .diagram-object,
+.commutative-svg .diagram-label {
+  fill: currentColor;
+  font-family: var(--md-text-font-family, sans-serif);
+}
+
+.commutative-svg .diagram-object {
+  font-size: 24px;
+  font-weight: 600;
+}
+
+.commutative-svg .diagram-label {
+  font-size: 20px;
+}
+
 @media screen and (max-width: 600px) {
   .md-content {
     max-width: 100%;
@@ -178,6 +222,10 @@
 
   .commutative-diagram .diagram-object {
     min-width: 4.5rem;
+  }
+
+  .commutative-svg svg {
+    min-width: 25rem;
   }
 
   .arithmatex {

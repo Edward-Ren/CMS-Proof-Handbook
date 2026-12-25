@@ -58,3 +58,5 @@ nav:
   - Domain Theory:
       - Problem 5.2(a-e) - Subdistributions, Functors and Based Posets: domain-theory/subdistributions.md
       - Problem 6.1 - Subdistributions as an \(\omega\)CPO: domain-theory/omega-cpo-subdistributions.md
+  - Fixed-Point Theory:
+      - Kleene Fixed-Point Theorem: domain-theory/kleene-fixed-point.md
