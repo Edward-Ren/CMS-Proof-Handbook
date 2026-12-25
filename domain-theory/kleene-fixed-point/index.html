@@ -1,0 +1,2089 @@
+
+<!doctype html>
+<html lang="en" class="no-js">
+  <head>
+    
+      <meta charset="utf-8">
+      <meta name="viewport" content="width=device-width,initial-scale=1">
+      
+        <meta name="description" content="A personal proof handbook for Computational Models and Semantics">
+      
+      
+      
+        <link rel="canonical" href="https://edward-ren.github.io/CMS-Proof-Handbook/domain-theory/kleene-fixed-point/">
+      
+      
+        <link rel="prev" href="../omega-cpo-subdistributions/">
+      
+      
+      
+        
+      
+      
+      <link rel="icon" href="../../assets/images/favicon.png">
+      <meta name="generator" content="mkdocs-1.6.1, mkdocs-material-9.7.7">
+    
+    
+      
+        <title>Kleene Fixed-Point Theorem - CMS Proof Handbook</title>
+      
+    
+    
+      <link rel="stylesheet" href="../../assets/stylesheets/main.ec1eaa64.min.css">
+      
+        
+        <link rel="stylesheet" href="../../assets/stylesheets/palette.ab4e12ef.min.css">
+      
+      
+
+
+    
+    
+      
+    
+    
+      
+        
+        
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+        <link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Inter:300,300i,400,400i,700,700i%7CRoboto+Mono:400,400i,700,700i&display=fallback">
+        <style>:root{--md-text-font:"Inter";--md-code-font:"Roboto Mono"}</style>
+      
+    
+    
+      <link rel="stylesheet" href="../../stylesheets/extra.css">
+    
+    <script>__md_scope=new URL("../..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+    
+      
+
+    
+    
+  </head>
+  
+  
+    
+    
+      
+    
+    
+    
+    
+    <body dir="ltr" data-md-color-scheme="default" data-md-color-primary="indigo" data-md-color-accent="indigo">
+  
+    
+    <input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+    <input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+    <label class="md-overlay" for="__drawer"></label>
+    <div data-md-component="skip">
+      
+        
+        <a href="#kleene-fixed-point-theorem" class="md-skip">
+          Skip to content
+        </a>
+      
+    </div>
+    <div data-md-component="announce">
+      
+    </div>
+    
+    
+      
+
+  
+
+<header class="md-header md-header--shadow" data-md-component="header">
+  <nav class="md-header__inner md-grid" aria-label="Header">
+    <a href="../.." title="CMS Proof Handbook" class="md-header__button md-logo" aria-label="CMS Proof Handbook" data-md-component="logo">
+      
+  
+  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 8a3 3 0 0 0 3-3 3 3 0 0 0-3-3 3 3 0 0 0-3 3 3 3 0 0 0 3 3m0 3.54C9.64 9.35 6.5 8 3 8v11c3.5 0 6.64 1.35 9 3.54 2.36-2.19 5.5-3.54 9-3.54V8c-3.5 0-6.64 1.35-9 3.54"/></svg>
+
+    </a>
+    <label class="md-header__button md-icon" for="__drawer">
+      
+      <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+    </label>
+    <div class="md-header__title" data-md-component="header-title">
+      <div class="md-header__ellipsis">
+        <div class="md-header__topic">
+          <span class="md-ellipsis">
+            CMS Proof Handbook
+          </span>
+        </div>
+        <div class="md-header__topic" data-md-component="header-topic">
+          <span class="md-ellipsis">
+            
+              Kleene Fixed-Point Theorem
+            
+          </span>
+        </div>
+      </div>
+    </div>
+    
+      
+        <form class="md-header__option" data-md-component="palette">
+  
+    
+    
+    
+    <input class="md-option" data-md-color-media="(prefers-color-scheme: light)" data-md-color-scheme="default" data-md-color-primary="indigo" data-md-color-accent="indigo"  aria-label="Switch to dark mode"  type="radio" name="__palette" id="__palette_0">
+    
+      <label class="md-header__button md-icon" title="Switch to dark mode" for="__palette_1" hidden>
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 8a4 4 0 0 0-4 4 4 4 0 0 0 4 4 4 4 0 0 0 4-4 4 4 0 0 0-4-4m0 10a6 6 0 0 1-6-6 6 6 0 0 1 6-6 6 6 0 0 1 6 6 6 6 0 0 1-6 6m8-9.31V4h-4.69L12 .69 8.69 4H4v4.69L.69 12 4 15.31V20h4.69L12 23.31 15.31 20H20v-4.69L23.31 12z"/></svg>
+      </label>
+    
+  
+    
+    
+    
+    <input class="md-option" data-md-color-media="(prefers-color-scheme: dark)" data-md-color-scheme="slate" data-md-color-primary="indigo" data-md-color-accent="indigo"  aria-label="Switch to light mode"  type="radio" name="__palette" id="__palette_1">
+    
+      <label class="md-header__button md-icon" title="Switch to light mode" for="__palette_0" hidden>
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 18c-.89 0-1.74-.2-2.5-.55C11.56 16.5 13 14.42 13 12s-1.44-4.5-3.5-5.45C10.26 6.2 11.11 6 12 6a6 6 0 0 1 6 6 6 6 0 0 1-6 6m8-9.31V4h-4.69L12 .69 8.69 4H4v4.69L.69 12 4 15.31V20h4.69L12 23.31 15.31 20H20v-4.69L23.31 12z"/></svg>
+      </label>
+    
+  
+</form>
+      
+    
+    
+      <script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+    
+    
+    
+      
+      
+        <label class="md-header__button md-icon" for="__search">
+          
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+        </label>
+        <div class="md-search" data-md-component="search" role="dialog">
+  <label class="md-search__overlay" for="__search"></label>
+  <div class="md-search__inner" role="search">
+    <form class="md-search__form" name="search">
+      <input type="text" class="md-search__input" name="query" aria-label="Search" placeholder="Search" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+      <label class="md-search__icon md-icon" for="__search">
+        
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+        
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+      </label>
+      <nav class="md-search__options" aria-label="Search">
+        
+        <button type="reset" class="md-search__icon md-icon" title="Clear" aria-label="Clear" tabindex="-1">
+          
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+        </button>
+      </nav>
+      
+        <div class="md-search__suggest" data-md-component="search-suggest"></div>
+      
+    </form>
+    <div class="md-search__output">
+      <div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
+        <div class="md-search-result" data-md-component="search-result">
+          <div class="md-search-result__meta">
+            Initializing search
+          </div>
+          <ol class="md-search-result__list" role="presentation"></ol>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+      
+    
+    
+      <div class="md-header__source">
+        <a href="https://github.com/Edward-Ren/CMS-Proof-Handbook" title="Go to repository" class="md-source" data-md-component="source">
+  <div class="md-source__icon md-icon">
+    
+    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 448 512"><!--! Font Awesome Free 7.1.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2025 Fonticons, Inc.--><path d="M439.6 236.1 244 40.5c-5.4-5.5-12.8-8.5-20.4-8.5s-15 3-20.4 8.4L162.5 81l51.5 51.5c27.1-9.1 52.7 16.8 43.4 43.7l49.7 49.7c34.2-11.8 61.2 31 35.5 56.7-26.5 26.5-70.2-2.9-56-37.3L240.3 199v121.9c25.3 12.5 22.3 41.8 9.1 55-6.4 6.4-15.2 10.1-24.3 10.1s-17.8-3.6-24.3-10.1c-17.6-17.6-11.1-46.9 11.2-56v-123c-20.8-8.5-24.6-30.7-18.6-45L142.6 101 8.5 235.1C3 240.6 0 247.9 0 255.5s3 15 8.5 20.4l195.6 195.7c5.4 5.4 12.7 8.4 20.4 8.4s15-3 20.4-8.4l194.7-194.7c5.4-5.4 8.4-12.8 8.4-20.4s-3-15-8.4-20.4"/></svg>
+  </div>
+  <div class="md-source__repository">
+    Edward-Ren/CMS-Proof-Handbook
+  </div>
+</a>
+      </div>
+    
+  </nav>
+  
+</header>
+    
+    <div class="md-container" data-md-component="container">
+      
+      
+        
+          
+        
+      
+      <main class="md-main" data-md-component="main">
+        <div class="md-main__inner md-grid">
+          
+            
+              
+              <div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+                <div class="md-sidebar__scrollwrap">
+                  <div class="md-sidebar__inner">
+                    
+
+
+
+<nav class="md-nav md-nav--primary" aria-label="Navigation" data-md-level="0">
+  <label class="md-nav__title" for="__drawer">
+    <a href="../.." title="CMS Proof Handbook" class="md-nav__button md-logo" aria-label="CMS Proof Handbook" data-md-component="logo">
+      
+  
+  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 8a3 3 0 0 0 3-3 3 3 0 0 0-3-3 3 3 0 0 0-3 3 3 3 0 0 0 3 3m0 3.54C9.64 9.35 6.5 8 3 8v11c3.5 0 6.64 1.35 9 3.54 2.36-2.19 5.5-3.54 9-3.54V8c-3.5 0-6.64 1.35-9 3.54"/></svg>
+
+    </a>
+    CMS Proof Handbook
+  </label>
+  
+    <div class="md-nav__source">
+      <a href="https://github.com/Edward-Ren/CMS-Proof-Handbook" title="Go to repository" class="md-source" data-md-component="source">
+  <div class="md-source__icon md-icon">
+    
+    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 448 512"><!--! Font Awesome Free 7.1.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2025 Fonticons, Inc.--><path d="M439.6 236.1 244 40.5c-5.4-5.5-12.8-8.5-20.4-8.5s-15 3-20.4 8.4L162.5 81l51.5 51.5c27.1-9.1 52.7 16.8 43.4 43.7l49.7 49.7c34.2-11.8 61.2 31 35.5 56.7-26.5 26.5-70.2-2.9-56-37.3L240.3 199v121.9c25.3 12.5 22.3 41.8 9.1 55-6.4 6.4-15.2 10.1-24.3 10.1s-17.8-3.6-24.3-10.1c-17.6-17.6-11.1-46.9 11.2-56v-123c-20.8-8.5-24.6-30.7-18.6-45L142.6 101 8.5 235.1C3 240.6 0 247.9 0 255.5s3 15 8.5 20.4l195.6 195.7c5.4 5.4 12.7 8.4 20.4 8.4s15-3 20.4-8.4l194.7-194.7c5.4-5.4 8.4-12.8 8.4-20.4s-3-15-8.4-20.4"/></svg>
+  </div>
+  <div class="md-source__repository">
+    Edward-Ren/CMS-Proof-Handbook
+  </div>
+</a>
+    </div>
+  
+  <ul class="md-nav__list" data-md-scrollfix>
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../.." class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Home
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../categories/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Categories
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    
+    
+    
+    
+      
+        
+        
+      
+    
+    
+    <li class="md-nav__item md-nav__item--section md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_3" >
+        
+          
+          <label class="md-nav__link" for="__nav_3" id="__nav_3_label" tabindex="">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Functors
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_3_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_3">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    Functors
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../functors/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Overview
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../functors/distribution/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Problem 2.3(b) and (c) - Probability Distributions
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../functors/opposite-category/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Exercise E3.10(a) - Opposite Category Functor
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    
+    
+    
+    
+      
+        
+        
+      
+    
+    
+    <li class="md-nav__item md-nav__item--section md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_4" >
+        
+          
+          <label class="md-nav__link" for="__nav_4" id="__nav_4_label" tabindex="">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Natural Transformations
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_4_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_4">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    Natural Transformations
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../natural-transformations/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Overview
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../natural-transformations/inclusion/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Exercise E3.8 - Inclusion as a Natural Transformation
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../natural-transformations/dirac/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Problem 3.4(a) - Dirac Natural Transformation
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    
+    
+    
+    
+      
+        
+        
+      
+    
+    
+    <li class="md-nav__item md-nav__item--section md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_5" >
+        
+          
+          <label class="md-nav__link" for="__nav_5" id="__nav_5_label" tabindex="">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Domain Theory
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_5_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_5">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    Domain Theory
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../subdistributions/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Problem 5.2(a-e) - Subdistributions, Functors and Based Posets
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../omega-cpo-subdistributions/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Problem 6.1 - Subdistributions as an \(\omega\)CPO
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+    
+  
+  
+  
+    
+    
+    
+    
+      
+        
+        
+      
+    
+    
+    <li class="md-nav__item md-nav__item--active md-nav__item--section md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_6" checked>
+        
+          
+          <label class="md-nav__link" for="__nav_6" id="__nav_6_label" tabindex="">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Fixed-Point Theory
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_6_label" aria-expanded="true">
+          <label class="md-nav__title" for="__nav_6">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    Fixed-Point Theory
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+    
+  
+  
+  
+    <li class="md-nav__item md-nav__item--active">
+      
+      <input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+      
+      
+        
+      
+      
+        <label class="md-nav__link md-nav__link--active" for="__toc">
+          
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Kleene Fixed-Point Theorem
+  
+
+    
+  </span>
+  
+  
+
+          <span class="md-nav__icon md-icon"></span>
+        </label>
+      
+      <a href="./" class="md-nav__link md-nav__link--active">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Kleene Fixed-Point Theorem
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+      
+        
+
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+  
+  
+  
+    
+  
+  
+    <label class="md-nav__title" for="__toc">
+      <span class="md-nav__icon md-icon"></span>
+      Table of contents
+    </label>
+    <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+      
+        <li class="md-nav__item">
+  <a href="#definitions-and-notation" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Definitions and notation
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#exercise-e63-characterisation-of-chains" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Exercise E6.3: Characterisation of chains
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Exercise E6.3: Characterisation of chains">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#original-question" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Original Question
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#given-assumptions" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Given / Assumptions
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#proof-sketch" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Proof Sketch
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#complete-proof" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Complete Proof
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#lemma-63-construction-of-the-iteration-chain" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Lemma 6.3: Construction of the iteration chain
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Lemma 6.3: Construction of the iteration chain">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#original-question_1" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Original Question
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#given-assumptions_1" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Given / Assumptions
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#proof-sketch_1" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Proof Sketch
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#complete-proof_1" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Complete Proof
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#lemma-611-properties-of-supremum" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Lemma 6.11: Properties of supremum
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Lemma 6.11: Properties of supremum">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#original-question_2" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Original Question
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#given-assumptions_2" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Given / Assumptions
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#proof-sketch_2" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Proof Sketch
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#complete-proof_2" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Complete Proof
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#theorem-612-kleenes-fixed-point-theorem" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Theorem 6.12: Kleene's Fixed-Point Theorem
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Theorem 6.12: Kleene&#39;s Fixed-Point Theorem">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#original-question_3" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Original Question
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#given-assumptions_3" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Given / Assumptions
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#proof-sketch_3" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Proof Sketch
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#complete-proof_3" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Complete Proof
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#proof-dependencies" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Proof dependencies
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#exam-revision-summary" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Exam revision summary
+      
+    </span>
+  </a>
+  
+</li>
+      
+    </ul>
+  
+</nav>
+      
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+    
+  </ul>
+</nav>
+                  </div>
+                </div>
+              </div>
+            
+            
+              
+              <div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+                <div class="md-sidebar__scrollwrap">
+                  <div class="md-sidebar__inner">
+                    
+
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+  
+  
+  
+    
+  
+  
+    <label class="md-nav__title" for="__toc">
+      <span class="md-nav__icon md-icon"></span>
+      Table of contents
+    </label>
+    <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+      
+        <li class="md-nav__item">
+  <a href="#definitions-and-notation" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Definitions and notation
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#exercise-e63-characterisation-of-chains" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Exercise E6.3: Characterisation of chains
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Exercise E6.3: Characterisation of chains">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#original-question" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Original Question
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#given-assumptions" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Given / Assumptions
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#proof-sketch" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Proof Sketch
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#complete-proof" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Complete Proof
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#lemma-63-construction-of-the-iteration-chain" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Lemma 6.3: Construction of the iteration chain
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Lemma 6.3: Construction of the iteration chain">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#original-question_1" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Original Question
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#given-assumptions_1" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Given / Assumptions
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#proof-sketch_1" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Proof Sketch
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#complete-proof_1" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Complete Proof
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#lemma-611-properties-of-supremum" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Lemma 6.11: Properties of supremum
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Lemma 6.11: Properties of supremum">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#original-question_2" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Original Question
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#given-assumptions_2" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Given / Assumptions
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#proof-sketch_2" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Proof Sketch
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#complete-proof_2" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Complete Proof
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#theorem-612-kleenes-fixed-point-theorem" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Theorem 6.12: Kleene's Fixed-Point Theorem
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Theorem 6.12: Kleene&#39;s Fixed-Point Theorem">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#original-question_3" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Original Question
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#given-assumptions_3" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Given / Assumptions
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#proof-sketch_3" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Proof Sketch
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#complete-proof_3" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Complete Proof
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#proof-dependencies" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Proof dependencies
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#exam-revision-summary" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Exam revision summary
+      
+    </span>
+  </a>
+  
+</li>
+      
+    </ul>
+  
+</nav>
+                  </div>
+                </div>
+              </div>
+            
+          
+          
+            <div class="md-content" data-md-component="content">
+              
+              <article class="md-content__inner md-typeset">
+                
+                  
+
+
+  
+  
+
+
+<h1 id="kleene-fixed-point-theorem">Kleene Fixed-Point Theorem</h1>
+<p><small>Exercise E6.3, Lemmas 6.3 and 6.11, Theorem 6.12 · Printed pp. 58–64 · PDF viewer pp. 68–74 · Textbook v0.13.16</small></p>
+<h2 id="definitions-and-notation">Definitions and notation</h2>
+<p>Let</p>
+<div class="arithmatex">\[
+\omega=(\mathbb N,\leq).
+\]</div>
+<p>For a poset <span class="arithmatex">\((P,\leq_P)\)</span>, define</p>
+<div class="arithmatex">\[
+[\omega,P]=\{c:\omega\to P\mid c\text{ is monotone}\}.
+\]</div>
+<p>Thus <span class="arithmatex">\(P\)</span> is the poset whose elements are being approximated, while
+<span class="arithmatex">\([\omega,P]\)</span> is the set of monotone maps from <span class="arithmatex">\(\omega\)</span> to <span class="arithmatex">\(P\)</span>. We write</p>
+<div class="arithmatex">\[
+c_n=c(n)\in P.
+\]</div>
+<p>An individual <span class="arithmatex">\(c\in[\omega,P]\)</span> is a chain, and <span class="arithmatex">\(c_n\)</span> is one element of
+that chain. A chain need not start at the least element of <span class="arithmatex">\(P\)</span>. The pointwise
+order on <span class="arithmatex">\([\omega,P]\)</span> is</p>
+<div class="arithmatex">\[
+c\leq c'
+\quad\Longleftrightarrow\quad
+\forall n\in\mathbb N,\ c_n\leq_P c'_n.
+\]</div>
+<p>If every chain has a least upper bound, then the supremum operation has type</p>
+<div class="arithmatex">\[
+\sup:[\omega,P]\to P.
+\]</div>
+<p>An element <span class="arithmatex">\(u\in P\)</span> is an upper bound of a chain <span class="arithmatex">\(c\)</span> when</p>
+<div class="arithmatex">\[
+\forall n\in\mathbb N,quad c_n\leq_Pu.
+\]</div>
+<p>The supremum <span class="arithmatex">\(\sup c\)</span> is the least upper bound: it is an upper bound of
+<span class="arithmatex">\(c\)</span>, and every upper bound <span class="arithmatex">\(u\)</span> satisfies</p>
+<div class="arithmatex">\[
+(\forall n\in\mathbb N, c_n\leq_Pu)
+\quad\Longrightarrow\quad
+\sup c\leq_Pu.
+\]</div>
+<p>An <span class="arithmatex">\(\omega\)</span>CPO is a poset in which every chain has a supremum. A monotone
+map <span class="arithmatex">\(f:P\to Q\)</span> is continuous when it preserves suprema of chains:</p>
+<div class="arithmatex">\[
+f(\sup c)=\sup_{n\in\mathbb N}f(c_n).
+\]</div>
+<p>Monotonicity compares individual elements, whereas continuity compares the
+image of an entire chain with the supremum of its image chain. For a monotone
+map <span class="arithmatex">\(f:P\to Q\)</span>, the induced map on chains is</p>
+<div class="arithmatex">\[
+f_*:[\omega,P]\to[\omega,Q],
+\qquad
+(f_*c)_n=f(c_n).
+\]</div>
+<div class="admonition note">
+<p class="admonition-title">数学要点</p>
+<p>链是按自然数编号的单调逼近过程。上界只需要高于链中的每一项，
+而上确界还必须低于所有上界。连续性正是保持这种上确界的性质。</p>
+</div>
+<h2 id="exercise-e63-characterisation-of-chains">Exercise E6.3: Characterisation of chains</h2>
+<h3 id="original-question">Original Question</h3>
+<div class="admonition note">
+<p class="admonition-title">Exercise E6.3</p>
+<p>Prove that a map <span class="arithmatex">\(c:\mathbb N\to P\)</span> is a chain if and only if
+<span class="arithmatex">\(c(n)\leq_Pc(n+1)\)</span> for all <span class="arithmatex">\(n\in\mathbb N\)</span>.</p>
+</div>
+<h3 id="given-assumptions">Given / Assumptions</h3>
+<p>Let <span class="arithmatex">\((P,\leq_P)\)</span> be a poset and let <span class="arithmatex">\(c:\mathbb N\to P\)</span>. Write
+<span class="arithmatex">\(c_n=c(n)\)</span>. We must prove the equivalence</p>
+<div class="arithmatex">\[
+c\text{ is monotone}
+\quad\Longleftrightarrow\quad
+\forall n\in\mathbb N,\ c_n\leq_Pc_{n+1}.
+\]</div>
+<h3 id="proof-sketch">Proof Sketch</h3>
+<p>The forward implication uses <span class="arithmatex">\(n\leq n+1\)</span>. For the converse, write
+<span class="arithmatex">\(m=n+k\)</span> and use induction on <span class="arithmatex">\(k\)</span> to extend adjacent inequalities to
+<span class="arithmatex">\(c_n\leq_Pc_m\)</span>.</p>
+<h3 id="complete-proof">Complete Proof</h3>
+<details class="proof" open="open">
+<summary>Adjacent inequalities characterise chains</summary>
+<p><strong>Forward direction.</strong> Suppose that <span class="arithmatex">\(c\)</span> is a chain. By definition,
+<span class="arithmatex">\(c:\omega\to P\)</span> is monotone, so</p>
+<div class="arithmatex">\[
+n\leq m\quad\Longrightarrow\quad c_n\leq_Pc_m.
+\]</div>
+<p>Taking <span class="arithmatex">\(m=n+1\)</span> gives</p>
+<div class="arithmatex">\[
+c_n\leq_Pc_{n+1}
+\qquad(n\in\mathbb N).
+\]</div>
+<p><strong>Backward direction.</strong> Suppose that</p>
+<div class="arithmatex">\[
+c_n\leq_Pc_{n+1}
+\qquad(n\in\mathbb N).
+\]</div>
+<p>To prove that <span class="arithmatex">\(c\)</span> is monotone, let <span class="arithmatex">\(n,m\in\mathbb N\)</span> with
+<span class="arithmatex">\(n\leq m\)</span>. There is some <span class="arithmatex">\(k\in\mathbb N\)</span> such that <span class="arithmatex">\(m=n+k\)</span>. We
+prove by induction on <span class="arithmatex">\(k\)</span> that</p>
+<div class="arithmatex">\[
+c_n\leq_Pc_{n+k}.
+\]</div>
+<p>For <span class="arithmatex">\(k=0\)</span>, reflexivity gives</p>
+<div class="arithmatex">\[
+c_n\leq_Pc_n.
+\]</div>
+<p>Now assume the induction hypothesis
+<span class="arithmatex">\(c_n\leq_Pc_{n+k}\)</span>. By the assumed adjacent inequality at index
+<span class="arithmatex">\(n+k\)</span>,</p>
+<div class="arithmatex">\[
+c_{n+k}\leq_Pc_{n+k+1}.
+\]</div>
+<p>Hence transitivity gives</p>
+<div class="arithmatex">\[
+c_n\leq_Pc_{n+k}\leq_Pc_{n+k+1},
+\qquad\text{so}\qquad
+c_n\leq_Pc_{n+k+1}.
+\]</div>
+<p>The induction proves <span class="arithmatex">\(c_n\leq_Pc_{n+k}=c_m\)</span>. Therefore <span class="arithmatex">\(c\)</span> is
+monotone and hence is a chain.</p>
+<p>Thus a map <span class="arithmatex">\(c:\mathbb N\to P\)</span> is a chain exactly when every term is
+below the next term.</p>
+</details>
+<div class="admonition note">
+<p class="admonition-title">数学要点</p>
+<p>相邻项之间的不等式通过数学归纳法、反身性和传递性，推出任意两项
+之间的不等式。</p>
+</div>
+<h2 id="lemma-63-construction-of-the-iteration-chain">Lemma 6.3: Construction of the iteration chain</h2>
+<h3 id="original-question_1">Original Question</h3>
+<div class="admonition note">
+<p class="admonition-title">Lemma 6.3</p>
+<p>Let <span class="arithmatex">\(f:P\to P\)</span> be a monotone map on a based poset <span class="arithmatex">\(P\)</span>. The map
+<span class="arithmatex">\(\hat f\)</span> defined inductively by <span class="arithmatex">\(\hat f_0=\bot_P\)</span> and
+<span class="arithmatex">\(\hat f_{n+1}=f(\hat f_n)\)</span> for all <span class="arithmatex">\(n\in\mathbb N\)</span> is an <span class="arithmatex">\(\omega\)</span>-chain.
+Moreover, it fulfils the following equation:</p>
+<div class="arithmatex">\[
+d\hat f=f_*\hat f.
+\]</div>
+</div>
+<h3 id="given-assumptions_1">Given / Assumptions</h3>
+<p>Let <span class="arithmatex">\((P,\leq_P,\bot_P)\)</span> be a based poset and let</p>
+<div class="arithmatex">\[
+f:P\to P
+\]</div>
+<p>be monotone. Define the iteration map</p>
+<div class="arithmatex">\[
+\hat f:\omega\to P
+\]</div>
+<p>recursively by</p>
+<div class="arithmatex">\[
+\hat f_0=\bot_P,
+\qquad
+\hat f_{n+1}=f(\hat f_n).
+\]</div>
+<p>The notation distinguishes the original function <span class="arithmatex">\(f:P\to P\)</span> from the map
+<span class="arithmatex">\(\hat f:\omega\to P\)</span>. In fact,</p>
+<div class="arithmatex">\[
+\hat f_n=f^n(\bot_P),
+\]</div>
+<p>where <span class="arithmatex">\(f^n\)</span> denotes the <span class="arithmatex">\(n\)</span>-fold iterate of <span class="arithmatex">\(f\)</span>.</p>
+<p>For a chain <span class="arithmatex">\(c\in[\omega,P]\)</span>, define the shift operator</p>
+<div class="arithmatex">\[
+d:[\omega,P]\to[\omega,P],
+\qquad
+(dc)_n=c_{n+1}.
+\]</div>
+<p>The shift removes the first element and reindexes the remaining chain. It is
+well-defined because, if <span class="arithmatex">\(n\leq m\)</span>, then <span class="arithmatex">\(n+1\leq m+1\)</span>, so
+<span class="arithmatex">\(c_{n+1}\leq_Pc_{m+1}\)</span>.</p>
+<p>If <span class="arithmatex">\(f:P\to Q\)</span> is monotone, pointwise application gives</p>
+<div class="arithmatex">\[
+f_*:[\omega,P]\to[\omega,Q],
+\qquad
+(f_*c)_n=f(c_n).
+\]</div>
+<p>Here <span class="arithmatex">\(f\)</span> acts on one element, <span class="arithmatex">\(f_*\)</span> acts on one entire chain, and (d)
+shifts one entire chain.</p>
+<h3 id="proof-sketch_1">Proof Sketch</h3>
+<p>By Exercise E6.3, it is enough to prove
+<span class="arithmatex">\(\hat f_n\leq_P\hat f_{n+1}\)</span> for every <span class="arithmatex">\(n\)</span>. The bottom element gives the
+base case, and monotonicity of <span class="arithmatex">\(f\)</span> gives the induction step. The equation
+<span class="arithmatex">\(d\hat f=f_*\hat f\)</span> follows by comparing their values at each index.</p>
+<h3 id="complete-proof_1">Complete Proof</h3>
+<details class="proof" open="open">
+<summary>The iteration sequence is a chain</summary>
+<p><strong>Chain property.</strong> By Exercise E6.3, it suffices to prove</p>
+<div class="arithmatex">\[
+\hat f_n\leq_P\hat f_{n+1}
+\qquad(n\in\mathbb N).
+\]</div>
+<p>We argue by induction on <span class="arithmatex">\(n\)</span>. In the base case,</p>
+<div class="arithmatex">\[
+\hat f_0=\bot_P
+\leq_P f(\bot_P)=\hat f_1,
+\]</div>
+<p>because <span class="arithmatex">\(\bot_P\)</span> is the least element of <span class="arithmatex">\(P\)</span>.</p>
+<p>For the induction step, assume
+<span class="arithmatex">\(\hat f_n\leq_P\hat f_{n+1}\)</span>. Since <span class="arithmatex">\(f\)</span> is monotone,</p>
+<div class="arithmatex">\[
+\begin{aligned}
+\hat f_{n+1}
+&amp;=f(\hat f_n)\\
+&amp;\leq_P f(\hat f_{n+1})\\
+&amp;=\hat f_{n+2}.
+\end{aligned}
+\]</div>
+<p>Therefore <span class="arithmatex">\(\hat f_n\leq_P\hat f_{n+1}\)</span> for every <span class="arithmatex">\(n\)</span>, and Exercise
+E6.3 implies that <span class="arithmatex">\(\hat f\in[\omega,P]\)</span>.</p>
+<p><strong>Equality of shifted and pointwise-applied chains.</strong> The two sides have
+the same type:</p>
+<div class="arithmatex">\[
+d\hat f\in[\omega,P],
+\qquad
+f_*\hat f\in[\omega,P].
+\]</div>
+<p>For every <span class="arithmatex">\(n\in\mathbb N\)</span>,</p>
+<div class="arithmatex">\[
+\begin{aligned}
+(d\hat f)_n
+&amp;=\hat f_{n+1}&amp;&amp;\text{by the definition of }d\\
+&amp;=f(\hat f_n)&amp;&amp;\text{by the recursive definition of }\hat f\\
+&amp;=(f_*\hat f)_n&amp;&amp;\text{by the definition of }f_*.
+\end{aligned}
+\]</div>
+<p>The two maps are equal pointwise. Hence</p>
+<div class="arithmatex">\[
+\boxed{d\hat f=f_*\hat f}.
+\]</div>
+</details>
+<div class="object-flow iteration-flow" role="img" aria-label="The iteration chain starts at the bottom element and applies f at each step">
+  <div class="flow-box"><strong>\(\hat f_0=\bot_P\)</strong><br><span>bottom element</span></div>
+  <div class="flow-arrow">\(\xrightarrow{\ f\ }\)</div>
+  <div class="flow-box"><strong>\(\hat f_1=f(\bot_P)\)</strong><br><span>first approximation</span></div>
+  <div class="flow-arrow">\(\xrightarrow{\ f\ }\)</div>
+  <div class="flow-box"><strong>\(\hat f_2=f(\hat f_1)\)</strong><br><span>second approximation</span></div>
+  <div class="flow-arrow">\(\xrightarrow{\ f\ }\)</div>
+  <div class="flow-box"><strong>\(\cdots\)</strong><br><span>the chain \(\hat f\)</span></div>
+</div>
+
+<h2 id="lemma-611-properties-of-supremum">Lemma 6.11: Properties of supremum</h2>
+<h3 id="original-question_2">Original Question</h3>
+<div class="admonition note">
+<p class="admonition-title">Lemma 6.11</p>
+<p>If <span class="arithmatex">\(P\)</span> is an <span class="arithmatex">\(\omega\)</span>CPO, then the supremum induces a monotone map
+<span class="arithmatex">\(\sup:[\omega,P]\to P\)</span>. For any other <span class="arithmatex">\(\omega\)</span>CPO <span class="arithmatex">\(Q\)</span> and a
+continuous map <span class="arithmatex">\(f:P\to Q\)</span>, the following two diagrams commute.</p>
+</div>
+<h3 id="given-assumptions_2">Given / Assumptions</h3>
+<p>Let <span class="arithmatex">\(P\)</span> and <span class="arithmatex">\(Q\)</span> be <span class="arithmatex">\(\omega\)</span>CPOs. The supremum maps are</p>
+<div class="arithmatex">\[
+\sup_P:[\omega,P]\to P,
+\qquad
+\sup_Q:[\omega,Q]\to Q.
+\]</div>
+<p>Let <span class="arithmatex">\(f:P\to Q\)</span> be continuous, and let</p>
+<div class="arithmatex">\[
+f_*:[\omega,P]\to[\omega,Q]
+\]</div>
+<p>be pointwise application. For readability, write both supremum maps as
+<span class="arithmatex">\(\sup\)</span> when their codomain is clear.</p>
+<h3 id="proof-sketch_2">Proof Sketch</h3>
+<p>Monotonicity of <span class="arithmatex">\(\sup\)</span> follows by showing that <span class="arithmatex">\(\sup c'\)</span> is an upper
+bound of <span class="arithmatex">\(c\)</span> whenever <span class="arithmatex">\(c\leq c'\)</span>. The left diagram is exactly the
+definition of continuity. For the right diagram, <span class="arithmatex">\(\sup(dc)\)</span> is an upper
+bound of <span class="arithmatex">\(c\)</span>, while <span class="arithmatex">\(\sup c\)</span> is an upper bound of <span class="arithmatex">\(dc\)</span>. Leastness and
+anti-symmetry then give equality.</p>
+<h3 id="complete-proof_2">Complete Proof</h3>
+<details class="proof" open="open">
+<summary>Supremum monotonicity and the two commuting diagrams</summary>
+<p><strong>Supremum is monotone.</strong> Suppose <span class="arithmatex">\(c,c'\in[\omega,P]\)</span> and
+<span class="arithmatex">\(c\leq c'\)</span> in the pointwise order. Then</p>
+<div class="arithmatex">\[
+c_n\leq_Pc'_n
+\qquad(n\in\mathbb N).
+\]</div>
+<p>Since <span class="arithmatex">\(\sup c'\)</span> is an upper bound of <span class="arithmatex">\(c'\)</span>,
+<span class="arithmatex">\(c'_n\leq_P\sup c'\)</span> for every <span class="arithmatex">\(n\)</span>. By transitivity,</p>
+<div class="arithmatex">\[
+c_n\leq_Pc'_n\leq_P\sup c'.
+\]</div>
+<p>Thus <span class="arithmatex">\(\sup c'\)</span> is an upper bound of <span class="arithmatex">\(c\)</span>. Since <span class="arithmatex">\(\sup c\)</span> is the
+least upper bound of <span class="arithmatex">\(c\)</span>,</p>
+<div class="arithmatex">\[
+\boxed{\sup c\leq_P\sup c'}.
+\]</div>
+<p>Hence <span class="arithmatex">\(\sup:[\omega,P]\to P\)</span> is monotone.</p>
+<p><strong>Left diagram: continuity.</strong> The two paths from <span class="arithmatex">\([\omega,P]\)</span> to <span class="arithmatex">\(Q\)</span>
+are</p>
+<div class="arithmatex">\[
+c\xrightarrow{f_*}f_*c\xrightarrow{\sup_Q}\sup_Q(f_*c)
+\]</div>
+<p>and</p>
+<div class="arithmatex">\[
+c\xrightarrow{\sup_P}\sup_Pc\xrightarrow{f}f(\sup_Pc).
+\]</div>
+<p>Because <span class="arithmatex">\(f\)</span> is continuous, its defining property is</p>
+<div class="arithmatex">\[
+f(\sup_Pc)=\sup_Q(f_*c).
+\]</div>
+<p>Therefore</p>
+<div class="arithmatex">\[
+\boxed{f\circ\sup_P=\sup_Q\circ f_*},
+\]</div>
+<p>so the left diagram commutes.</p>
+<p><div class="commutative-svg" role="img" aria-label="Left commutative diagram: supremum followed by f equals pointwise application f star followed by supremum">
+  <svg viewBox="0 0 640 250" xmlns="http://www.w3.org/2000/svg" role="presentation">
+    <defs>
+      <marker id="left-arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+        <path d="M 0 0 L 10 5 L 0 10 z" fill="currentColor" />
+      </marker>
+    </defs>
+    <rect class="diagram-node" x="48" y="42" width="205" height="56" rx="8" />
+    <rect class="diagram-node" x="387" y="42" width="205" height="56" rx="8" />
+    <rect class="diagram-node" x="48" y="176" width="205" height="56" rx="8" />
+    <rect class="diagram-node" x="387" y="176" width="205" height="56" rx="8" />
+    <line class="diagram-line" x1="253" y1="70" x2="387" y2="70" marker-end="url(#left-arrow)" />
+    <line class="diagram-line" x1="150" y1="98" x2="150" y2="176" marker-end="url(#left-arrow)" />
+    <line class="diagram-line" x1="490" y1="98" x2="490" y2="176" marker-end="url(#left-arrow)" />
+    <line class="diagram-line" x1="253" y1="204" x2="387" y2="204" marker-end="url(#left-arrow)" />
+    <text class="diagram-label" x="320" y="53" text-anchor="middle">f_*</text>
+    <text class="diagram-label" x="119" y="142" text-anchor="middle">sup</text>
+    <text class="diagram-label" x="459" y="142" text-anchor="middle">sup</text>
+    <text class="diagram-label" x="320" y="188" text-anchor="middle">f</text>
+    <text class="diagram-object" x="150" y="77" text-anchor="middle">[ω, P]</text>
+    <text class="diagram-object" x="490" y="77" text-anchor="middle">[ω, Q]</text>
+    <text class="diagram-object" x="150" y="211" text-anchor="middle">P</text>
+    <text class="diagram-object" x="490" y="211" text-anchor="middle">Q</text>
+  </svg>
+</div></p>
+<p><strong>Right diagram: shift invariance.</strong> Let <span class="arithmatex">\(c\in[\omega,P]\)</span>. Since
+<span class="arithmatex">\(c\)</span> is a chain, for every <span class="arithmatex">\(n\in\mathbb N\)</span>,</p>
+<div class="arithmatex">\[
+c_n\leq_Pc_{n+1}=(dc)_n\leq_P\sup(dc).
+\]</div>
+<p>The first inequality is chain monotonicity, the equality is the definition
+of <span class="arithmatex">\(d\)</span>, and the last inequality is the upper-bound property of
+<span class="arithmatex">\(\sup(dc)\)</span>. Thus <span class="arithmatex">\(\sup(dc)\)</span> is an upper bound of <span class="arithmatex">\(c\)</span>, and therefore</p>
+<div class="arithmatex">\[
+\sup c\leq_P\sup(dc).
+\]</div>
+<p>Conversely,</p>
+<div class="arithmatex">\[
+(dc)_n=c_{n+1}\leq_P\sup c
+\qquad(n\in\mathbb N),
+\]</div>
+<p>so <span class="arithmatex">\(\sup c\)</span> is an upper bound of <span class="arithmatex">\(dc\)</span>. By leastness of <span class="arithmatex">\(\sup(dc)\)</span>,</p>
+<div class="arithmatex">\[
+\sup(dc)\leq_P\sup c.
+\]</div>
+<p>Anti-symmetry gives</p>
+<div class="arithmatex">\[
+\boxed{\sup(dc)=\sup c}.
+\]</div>
+<p>Since this holds for every <span class="arithmatex">\(c\in[\omega,P]\)</span>,</p>
+<div class="arithmatex">\[
+\boxed{\sup\circ d=\sup}.
+\]</div>
+<p>Hence the right diagram commutes.</p>
+<p><div class="commutative-svg" role="img" aria-label="Right commutative diagram: shifting a chain and taking its supremum gives the same result as taking its supremum directly">
+  <svg viewBox="0 0 640 285" xmlns="http://www.w3.org/2000/svg" role="presentation">
+    <defs>
+      <marker id="right-arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+        <path d="M 0 0 L 10 5 L 0 10 z" fill="currentColor" />
+      </marker>
+    </defs>
+    <rect class="diagram-node" x="48" y="42" width="205" height="56" rx="8" />
+    <rect class="diagram-node" x="387" y="42" width="205" height="56" rx="8" />
+    <rect class="diagram-node" x="217" y="207" width="205" height="56" rx="8" />
+    <line class="diagram-line" x1="253" y1="70" x2="387" y2="70" marker-end="url(#right-arrow)" />
+    <line class="diagram-line" x1="150" y1="98" x2="281" y2="207" marker-end="url(#right-arrow)" />
+    <line class="diagram-line" x1="490" y1="98" x2="359" y2="207" marker-end="url(#right-arrow)" />
+    <text class="diagram-label" x="320" y="53" text-anchor="middle">d</text>
+    <text class="diagram-label" x="198" y="153" text-anchor="middle">sup</text>
+    <text class="diagram-label" x="442" y="153" text-anchor="middle">sup</text>
+    <text class="diagram-object" x="150" y="77" text-anchor="middle">[ω, P]</text>
+    <text class="diagram-object" x="490" y="77" text-anchor="middle">[ω, P]</text>
+    <text class="diagram-object" x="320" y="242" text-anchor="middle">P</text>
+  </svg>
+</div></p>
+</details>
+<div class="admonition note">
+<p class="admonition-title">数学要点</p>
+<p>左图表达连续性，右图表达删除递增链的第一项不会改变上确界。
+右图的证明必须分别使用两次最小上界性质，最后再使用反对称性。</p>
+</div>
+<h2 id="theorem-612-kleenes-fixed-point-theorem">Theorem 6.12: Kleene's Fixed-Point Theorem</h2>
+<h3 id="original-question_3">Original Question</h3>
+<div class="admonition note">
+<p class="admonition-title">Theorem 6.12: Kleene's Fixed Point Theorem</p>
+<p>Let <span class="arithmatex">\(P\)</span> be a based <span class="arithmatex">\(\omega\)</span>CPO and <span class="arithmatex">\(f:P\to P\)</span> a continuous map.
+Then <span class="arithmatex">\(f\)</span> has a least fixed point that is characterised by
+<span class="arithmatex">\(\mu f=\sup\hat f\)</span>, using the chain constructed in lemma 6.3.</p>
+</div>
+<h3 id="given-assumptions_3">Given / Assumptions</h3>
+<p>Let <span class="arithmatex">\((P,\leq_P,\bot_P)\)</span> be a based <span class="arithmatex">\(\omega\)</span>CPO and let</p>
+<div class="arithmatex">\[
+f:P\to P
+\]</div>
+<p>be continuous. Let <span class="arithmatex">\(\hat f\)</span> be the iteration chain from Lemma 6.3:</p>
+<div class="arithmatex">\[
+\hat f_0=\bot_P,
+\qquad
+\hat f_{n+1}=f(\hat f_n).
+\]</div>
+<p>Because <span class="arithmatex">\(P\)</span> is an <span class="arithmatex">\(\omega\)</span>CPO and <span class="arithmatex">\(\hat f\in[\omega,P]\)</span>, its supremum
+exists. Define</p>
+<div class="arithmatex">\[
+\mu f=\sup\hat f
+       =\sup_{n\in\mathbb N}f^n(\bot_P).
+\]</div>
+<p>A point <span class="arithmatex">\(x\in P\)</span> is <strong>pre-fixed</strong> when <span class="arithmatex">\(f(x)\leq_Px\)</span>. Every fixed point
+is pre-fixed, because <span class="arithmatex">\(f(x)=x\)</span> implies <span class="arithmatex">\(f(x)\leq_Px\)</span>.</p>
+<h3 id="proof-sketch_3">Proof Sketch</h3>
+<p>Lemma 6.3 provides the iteration chain. The left diagram of Lemma 6.11 moves
+<span class="arithmatex">\(f\)</span> through the supremum, Lemma 6.3 replaces pointwise application by the
+shift, and the right diagram removes the shift. This proves that <span class="arithmatex">\(\sup\hat f\)</span>
+is fixed. To prove leastness, show by induction that the iteration chain is
+below every pre-fixed point.</p>
+<h3 id="complete-proof_3">Complete Proof</h3>
+<details class="proof" open="open">
+<summary>Kleene's fixed-point construction</summary>
+<p><strong>Existence of the supremum.</strong> By Lemma 6.3,
+<span class="arithmatex">\(\hat f\in[\omega,P]\)</span>. Since <span class="arithmatex">\(P\)</span> is an <span class="arithmatex">\(\omega\)</span>CPO,
+<span class="arithmatex">\(\sup\hat f\)</span> exists. Thus</p>
+<div class="arithmatex">\[
+\mu f=\sup\hat f
+\]</div>
+<p>is well-defined.</p>
+<p><strong>Fixed-point property.</strong> Using the definition of <span class="arithmatex">\(\mu f\)</span>, continuity of
+<span class="arithmatex">\(f\)</span>, Lemma 6.3, and the shift invariance from Lemma 6.11, we obtain</p>
+<div class="arithmatex">\[
+\begin{aligned}
+f(\mu f)
+&amp;=f(\sup\hat f)
+  &amp;&amp;\text{by the definition of }\mu f\\
+&amp;=\sup(f_*\hat f)
+  &amp;&amp;\text{by continuity of }f\text{ and the left diagram of Lemma 6.11}\\
+&amp;=\sup(d\hat f)
+  &amp;&amp;\text{because }d\hat f=f_*\hat f\text{ by Lemma 6.3}\\
+&amp;=\sup\hat f
+  &amp;&amp;\text{by }\sup\circ d=\sup\text{ from Lemma 6.11}\\
+&amp;=\mu f
+  &amp;&amp;\text{by the definition of }\mu f.
+\end{aligned}
+\]</div>
+<p>Therefore</p>
+<div class="arithmatex">\[
+\boxed{f(\mu f)=\mu f},
+\]</div>
+<p>so <span class="arithmatex">\(\mu f\)</span> is a fixed point of <span class="arithmatex">\(f\)</span>.</p>
+<p><strong>Leastness.</strong> Let <span class="arithmatex">\(x\in P\)</span> be any pre-fixed point of <span class="arithmatex">\(f\)</span>. Thus</p>
+<div class="arithmatex">\[
+f(x)\leq_Px.
+\]</div>
+<p>We prove by induction on <span class="arithmatex">\(n\)</span> that</p>
+<div class="arithmatex">\[
+\hat f_n\leq_Px
+\qquad(n\in\mathbb N).
+\]</div>
+<p>In the base case, the bottom-element property gives</p>
+<div class="arithmatex">\[
+\hat f_0=\bot_P\leq_Px.
+\]</div>
+<p>For the induction step, assume <span class="arithmatex">\(\hat f_n\leq_Px\)</span>. By monotonicity of
+<span class="arithmatex">\(f\)</span>, the induction hypothesis, and the fact that <span class="arithmatex">\(x\)</span> is pre-fixed,</p>
+<div class="arithmatex">\[
+\begin{aligned}
+\hat f_{n+1}
+&amp;=f(\hat f_n)\\
+&amp;\leq_P f(x)\\
+&amp;\leq_P x.
+\end{aligned}
+\]</div>
+<p>Hence <span class="arithmatex">\(\hat f_n\leq_Px\)</span> for every <span class="arithmatex">\(n\)</span>, so <span class="arithmatex">\(x\)</span> is an upper bound of
+<span class="arithmatex">\(\hat f\)</span>. By the least-upper-bound property,</p>
+<div class="arithmatex">\[
+\mu f=\sup\hat f\leq_Px.
+\]</div>
+<p>This holds for every pre-fixed point <span class="arithmatex">\(x\)</span>. In particular, it holds for
+every fixed point. Since <span class="arithmatex">\(\mu f\)</span> is itself fixed, it is the least fixed
+point of <span class="arithmatex">\(f\)</span>, and in fact the least pre-fixed point:</p>
+<div class="arithmatex">\[
+\boxed{\mu f=\sup_{n\in\mathbb N}f^n(\bot_P)\text{ is the least fixed point of }f.}
+\]</div>
+</details>
+<div class="admonition note">
+<p class="admonition-title">数学要点</p>
+<p>Kleene 定理先把从底元素开始的迭代链取上确界，再证明这个上确界是
+不动点。对任意前不动点进行归纳，就能证明它是所有不动点中最小的。</p>
+</div>
+<h2 id="proof-dependencies">Proof dependencies</h2>
+<div class="object-flow dependency-flow" role="img" aria-label="Proof dependencies from Exercise E6.3 through Lemma 6.3 and Lemma 6.11 to Kleene's theorem">
+  <div class="flow-box"><strong>E6.3</strong><br><span>Adjacent inequalities<br>characterise chains</span></div>
+  <div class="flow-arrow">\(\Longrightarrow\)</div>
+  <div class="flow-box"><strong>Lemma 6.3</strong><br><span>Construct \(\hat f\)<br>and prove \(d\hat f=f_*\hat f\)</span></div>
+  <div class="flow-arrow">\(\Longrightarrow\)</div>
+  <div class="flow-box"><strong>Lemma 6.11</strong><br><span>Move \(f\) through \(\sup\)<br>and remove \(d\)</span></div>
+  <div class="flow-arrow">\(\Longrightarrow\)</div>
+  <div class="flow-box"><strong>Theorem 6.12</strong><br><span>\(\mu f=\sup\hat f\)</span></div>
+</div>
+
+<p>The dependencies are used in this order:</p>
+<ol>
+<li>Exercise E6.3 turns adjacent inequalities into the chain property.</li>
+<li>Lemma 6.3 constructs the iteration chain and identifies its shift with
+   pointwise application of <span class="arithmatex">\(f\)</span>.</li>
+<li>Lemma 6.11 moves continuous maps through suprema and proves shift
+   invariance.</li>
+<li>Theorem 6.12 combines these identities to obtain and minimise the fixed
+   point.</li>
+</ol>
+<h2 id="exam-revision-summary">Exam revision summary</h2>
+<table>
+<thead>
+<tr>
+<th>Technique</th>
+<th>Where It Is Used</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Monotonicity</td>
+<td>Construction of the iteration chain and leastness</td>
+</tr>
+<tr>
+<td>Reflexivity</td>
+<td>Base case of Exercise E6.3</td>
+</tr>
+<tr>
+<td>Transitivity</td>
+<td>Chain characterisation and supremum proofs</td>
+</tr>
+<tr>
+<td>Pointwise equality</td>
+<td>Proving (d\hat f=f_*\hat f)</td>
+</tr>
+<tr>
+<td>Continuity</td>
+<td>Left commutative diagram</td>
+</tr>
+<tr>
+<td>Least upper bound</td>
+<td>Supremum properties and leastness</td>
+</tr>
+<tr>
+<td>Anti-symmetry</td>
+<td>Shift invariance</td>
+</tr>
+<tr>
+<td>Mathematical induction</td>
+<td>Chain construction and leastness</td>
+</tr>
+<tr>
+<td>Bottom element</td>
+<td>Initial element of the iteration chain</td>
+</tr>
+</tbody>
+</table>
+<p>The four identities to remember are</p>
+<div class="arithmatex">\[
+\hat f_{n+1}=f(\hat f_n),
+\]</div>
+<div class="arithmatex">\[
+d\hat f=f_*\hat f,
+\]</div>
+<div class="arithmatex">\[
+f\circ\sup=\sup\circ f_* ,
+\]</div>
+<div class="arithmatex">\[
+\sup\circ d=\sup.
+\]</div>
+<p>Together they give the final construction</p>
+<div class="arithmatex">\[
+\boxed{\mu f=\sup_{n\in\mathbb N}f^n(\bot_P)}.
+\]</div>
+
+
+
+
+
+
+
+
+
+
+
+
+                
+              </article>
+            </div>
+          
+          
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+        </div>
+        
+          <button type="button" class="md-top md-icon" data-md-component="top" hidden>
+  
+  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13 20h-2V8l-5.5 5.5-1.42-1.42L12 4.16l7.92 7.92-1.42 1.42L13 8z"/></svg>
+  Back to top
+</button>
+        
+      </main>
+      
+        <footer class="md-footer">
+  
+  <div class="md-footer-meta md-typeset">
+    <div class="md-footer-meta__inner md-grid">
+      <div class="md-copyright">
+  
+  
+    Made with
+    <a href="https://squidfunk.github.io/mkdocs-material/" target="_blank" rel="noopener">
+      Material for MkDocs
+    </a>
+  
+</div>
+      
+    </div>
+  </div>
+</footer>
+      
+    </div>
+    <div class="md-dialog" data-md-component="dialog">
+      <div class="md-dialog__inner md-typeset"></div>
+    </div>
+    
+    
+    
+      
+      
+      <script id="__config" type="application/json">{"annotate": null, "base": "../..", "features": ["navigation.sections", "navigation.top", "search.suggest", "search.highlight", "content.code.copy"], "search": "../../assets/javascripts/workers/search.2c215733.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
+    
+    
+      <script src="../../assets/javascripts/bundle.d7400e89.min.js"></script>
+      
+        <script src="../../javascripts/proof-controls.js"></script>
+      
+        <script src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js"></script>
+      
+    
+  </body>
+</html>
