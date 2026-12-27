@@ -28,16 +28,16 @@ reflection of \(A\) along \(G\) is a pair \((R,i)\), with
 \(B\in|\mathcal D|\) and every \(f:A\to GB\), there is a unique morphism
 \(f^\sharp:R\to B\) in \(\mathcal D\) satisfying
 
-$$
+\[
 Gf^\sharp\circ i=f.
-$$
+\]
 
 A functor \(F:\mathcal C\to\mathcal D\) is left adjoint to \(G\) if there is a
 natural transformation
 
-$$
+\[
 \eta:\operatorname{Id}_{\mathcal C}\Rightarrow G\circ F
-$$
+\]
 
 such that \((FA,\eta_A)\) is a reflection of \(A\) along \(G\) for every
 \(A\in|\mathcal C|\). We write \(F\dashv G\), call \(F\) the left adjoint and
@@ -60,9 +60,9 @@ The types in the reflection equation are:
 
 Therefore \(Gf^\sharp\circ i\) is well typed:
 
-$$
+\[
 A\xrightarrow{i}GR\xrightarrow{Gf^\sharp}GB,
-$$
+\]
 
 so \(Gf^\sharp\circ i:A\to GB\), which can equal \(f\). The symbol
 \(f^\sharp\) is a universal lift, not an inverse function.
@@ -96,9 +96,9 @@ unit.
 
     Define the discrete-poset functor
 
-    $$
+    \[
     \operatorname{Disc}:\mathbf{Set}\to\mathbf{Pos}
-    $$
+    \]
 
     by letting \(\operatorname{Disc}(X)\) have carrier \(X\) and order
     \(x\le x'\) exactly when \(x=x'\). On a function \(u:X\to Y\), define
@@ -108,33 +108,33 @@ unit.
 
     Define the forgetful functor
 
-    $$
+    \[
     U:\mathbf{Pos}\to\mathbf{Set}
-    $$
+    \]
 
     by forgetting the order of a poset and taking the same underlying function on
     morphisms.
 
     Fix \(X\in|\mathbf{Set}|\) and \(P\in|\mathbf{Pos}|\). Set
 
-    $$
+    \[
     R=\operatorname{Disc}(X),\qquad
     i=\operatorname{id}_X:X\to U(\operatorname{Disc}(X))=X.
-    $$
+    \]
 
     Take any function \(f:X\to UP\). Regard the same function as
 
-    $$
+    \[
     f^\sharp:\operatorname{Disc}(X)\to P.
-    $$
+    \]
 
     This is monotone: if \(x\le_{\operatorname{Disc}(X)}x'\), then \(x=x'\), so
     \(f^\sharp(x)=f^\sharp(x')\), and therefore \(f^\sharp(x)\le_P f^\sharp(x')\) by
     reflexivity of \(\le_P\). The defining equation is
 
-    $$
+    \[
     Uf^\sharp\circ i=Uf^\sharp\circ\operatorname{id}_X=f.
-    $$
+    \]
 
     If \(g:\operatorname{Disc}(X)\to P\) also satisfies
     \(Ug\circ i=f\), then \(Ug=f\), because \(i=\operatorname{id}_X\). A monotone
@@ -144,16 +144,16 @@ unit.
 
     The same construction gives the hom-set correspondence
 
-    $$
+    \[
     \mathbf{Pos}(\operatorname{Disc}(X),P)\cong\mathbf{Set}(X,UP),
-    $$
+    \]
 
     which is the identity correspondence on underlying functions. It is natural
     in \(X\) and \(P\), so
 
-    $$
+    \[
     \operatorname{Disc}\dashv U.
-    $$
+    \]
 
     The v0.13.16 textbook states the corresponding formal corollary for
     \(\operatorname{Disc}:\mathbf{Set}\to\boldsymbol{\omega}\mathbf{CPO}\) on printed
@@ -189,40 +189,40 @@ state that these two canonical maps cancel in the two possible ways.
 Let \(F:\mathcal C\to\mathcal D\) and \(G:\mathcal D\to\mathcal C\) be
 functors. A pair of natural transformations
 
-$$
+\[
 \eta:\operatorname{Id}_{\mathcal C}\Rightarrow G\circ F,\qquad
 \varepsilon:F\circ G\Rightarrow\operatorname{Id}_{\mathcal D}
-$$
+\]
 
 is a unit-counit pair when the two triangle identities hold:
 
-$$
+\[
 \varepsilon_{FA}\circ F\eta_A=\operatorname{id}_{FA}\qquad(A\in|\mathcal C|),
-$$
+\]
 
-$$
+\[
 G\varepsilon_B\circ\eta_{GB}=\operatorname{id}_{GB}\qquad(B\in|\mathcal D|).
-$$
+\]
 
 ### Notation and Types
 
 For \(A\in|\mathcal C|\) and \(B\in|\mathcal D|\), the components have types
 
-$$
+\[
 \eta_A:A\to GFA,\qquad \varepsilon_B:FGB\to B.
-$$
+\]
 
 The first triangle is well typed because
 
-$$
+\[
 FA\xrightarrow{F\eta_A}FGFA\xrightarrow{\varepsilon_{FA}}FA.
-$$
+\]
 
 The second is well typed because
 
-$$
+\[
 GB\xrightarrow{\eta_{GB}}GFGB\xrightarrow{G\varepsilon_B}GB.
-$$
+\]
 
 Here \(\eta\) and \(\varepsilon\) are natural transformations, while
 \(\eta_A\) and \(\varepsilon_B\) are their individual components. In Chinese:
@@ -241,26 +241,26 @@ the two hom-set translations are inverse.
 Since \(\eta:\operatorname{Id}_{\mathcal C}\Rightarrow GF\), its component is
 \(\eta_A:A\to GFA\). Applying \(F\) gives
 
-$$
+\[
 F\eta_A:FA\to F(GFA)=FGFA.
-$$
+\]
 
 Since \(\varepsilon:FG\Rightarrow\operatorname{Id}_{\mathcal D}\), its
 component at \(FA\) is
 
-$$
+\[
 \varepsilon_{FA}:FGFA\to FA.
-$$
+\]
 
 Thus \(\varepsilon_{FA}\circ F\eta_A:FA\to FA\), and the first triangle
 requires this endomorphism to be \(\operatorname{id}_{FA}\).
 
 Similarly,
 
-$$
+\[
 \eta_{GB}:GB\to GFGB,\qquad
 G\varepsilon_B:GFGB\to GB,
-$$
+\]
 
 so \(G\varepsilon_B\circ\eta_{GB}:GB\to GB\), and the second triangle
 requires it to be \(\operatorname{id}_{GB}\).
@@ -295,23 +295,23 @@ following are equivalent:
    \(\rho:\mathcal D(F-,+)\Rightarrow\mathcal C(-,G+)\). Equivalently, there
    are bijections
 
-   $$
+   \[
    \rho_{A,B}:\mathcal D(FA,B)\xrightarrow{\cong}\mathcal C(A,GB)
-   $$
+   \]
 
    natural in \(A\) and \(B\), meaning that for all
 \(f:A'\to A\), \(g:B\to B'\), and \(h:FA\to B\),
 
-   $$
+   \[
    Gg\circ\rho_{A,B}(h)\circ f
    =\rho_{A',B'}(g\circ h\circ Ff).
-   $$
+   \]
 
 The proof is given in the textbook order
 
-$$
+\[
 1\Longrightarrow3\Longrightarrow2\Longrightarrow1.
-$$
+\]
 
 ### Notation and Types
 
@@ -343,9 +343,9 @@ uniqueness.
 
     For \(h:FA\to B\), define
 
-    $$
+    \[
     \rho_{A,B}(h)=Gh\circ\eta_A:A\to GB.
-    $$
+    \]
 
     This is well typed because \(\eta_A:A\to GFA\) and
     \(Gh:GFA\to GB\).
@@ -353,23 +353,23 @@ uniqueness.
     For \(k:A\to GB\), let \(k^\sharp:FA\to B\) be the unique reflection lift
     with \(Gk^\sharp\circ\eta_A=k\), and define
 
-    $$
+    \[
     \lambda_{A,B}(k)=k^\sharp.
-    $$
+    \]
 
     The reflection property gives
 
-    $$
+    \[
     \rho_{A,B}(\lambda_{A,B}(k))
     =Gk^\sharp\circ\eta_A=k,
-    $$
+    \]
 
     so \(\rho_{A,B}\circ\lambda_{A,B}=\operatorname{id}\). Conversely, for
     \(h:FA\to B\), the morphism \(h\) itself satisfies
 
-    $$
+    \[
     Gh\circ\eta_A=\rho_{A,B}(h).
-    $$
+    \]
 
     By uniqueness of the reflection lift,
     \(\lambda_{A,B}(\rho_{A,B}(h))=h\). Hence each \(\rho_{A,B}\) is a bijection
@@ -379,7 +379,7 @@ uniqueness.
     \(h:FA\to B\). Then, using functoriality, naturality of \(\eta\), and
     associativity,
 
-    $$
+    \[
     \begin{aligned}
     \rho_{A',B'}(g\circ h\circ Ff)
     &=G(g\circ h\circ Ff)\circ\eta_{A'}\\
@@ -387,7 +387,7 @@ uniqueness.
     &=Gg\circ Gh\circ\eta_A\circ f\\
     &=Gg\circ\rho_{A,B}(h)\circ f.
     \end{aligned}
-    $$
+    \]
 
     Thus \(\rho\) is a natural isomorphism.
 
@@ -397,10 +397,10 @@ uniqueness.
     \(\lambda_{A,B}=\rho_{A,B}^{-1}\). Since \(\rho\) is a natural isomorphism,
     its inverse is natural as well; explicitly,
 
-    $$
+    \[
     \lambda_{A',B'}(Gg\circ k\circ f)
     =g\circ\lambda_{A,B}(k)\circ Ff
-    $$
+    \]
 
     for \(f:A'\to A\), \(g:B\to B'\), and \(k:A\to GB\). This follows by
     applying \(\rho_{A',B'}\) to both sides and using naturality and injectivity of
@@ -408,20 +408,20 @@ uniqueness.
 
     Define
 
-    $$
+    \[
     \eta_A=\rho_{A,FA}(\operatorname{id}_{FA}):A\to GFA,
-    $$
+    \]
 
     and
 
-    $$
+    \[
     \varepsilon_B=\lambda_{GB,B}(\operatorname{id}_{GB}):FGB\to B.
-    $$
+    \]
 
     We first prove naturality of \(\eta\). For \(f:A\to A'\), naturality of
     \(\rho\) gives
 
-    $$
+    \[
     \begin{aligned}
     \eta_{A'}\circ f
     &=\rho_{A',FA'}(\operatorname{id}_{FA'})\circ f\\
@@ -429,7 +429,7 @@ uniqueness.
     &=GFf\circ\rho_{A,FA}(\operatorname{id}_{FA})\\
     &=GFf\circ\eta_A.
     \end{aligned}
-    $$
+    \]
 
     The first equality is the definition of \(\eta_{A'}\); the middle equalities
     are naturality with identity morphisms and the identity laws. Hence
@@ -438,7 +438,7 @@ uniqueness.
     To prove naturality of \(\varepsilon\), let \(g:B\to B'\). By naturality of
     \(\lambda\), applied in the two ways shown below,
 
-    $$
+    \[
     \begin{aligned}
     g\circ\varepsilon_B
     &=g\circ\lambda_{GB,B}(\operatorname{id}_{GB})\\
@@ -446,35 +446,35 @@ uniqueness.
     &=\lambda_{GB',B'}(\operatorname{id}_{GB'})\circ FGg\\
     &=\varepsilon_{B'}\circ FGg.
     \end{aligned}
-    $$
+    \]
 
     Thus \(\varepsilon:FG\Rightarrow\operatorname{Id}_{\mathcal D}\) is natural.
 
     Now prove the first triangle. By naturality of \(\lambda\),
 
-    $$
+    \[
     \lambda_{A,FA}(\eta_A)
     =\lambda_{GFA,FA}(\operatorname{id}_{GFA})\circ F\eta_A
     =\varepsilon_{FA}\circ F\eta_A.
-    $$
+    \]
 
     On the other hand, \(\eta_A=\rho_{A,FA}(\operatorname{id}_{FA})\), so
     \(\lambda_{A,FA}(\eta_A)=\operatorname{id}_{FA}\). Therefore
 
-    $$
+    \[
     \varepsilon_{FA}\circ F\eta_A=\operatorname{id}_{FA}.
-    $$
+    \]
 
     For the second triangle, naturality of \(\rho\) gives
 
-    $$
+    \[
     \begin{aligned}
     G\varepsilon_B\circ\eta_{GB}
     &=G\varepsilon_B\circ\rho_{GB,FGB}(\operatorname{id}_{FGB})\\
     &=\rho_{GB,B}(\varepsilon_B)\\
     &=\operatorname{id}_{GB},
     \end{aligned}
-    $$
+    \]
 
     because \(\varepsilon_B=\lambda_{GB,B}(\operatorname{id}_{GB})\). Hence
     \((\eta,\varepsilon)\) is a unit-counit pair.
@@ -483,22 +483,22 @@ uniqueness.
 
     Assume a unit-counit pair
 
-    $$
+    \[
     \eta:\operatorname{Id}_{\mathcal C}\Rightarrow GF,\qquad
     \varepsilon:FG\Rightarrow\operatorname{Id}_{\mathcal D}
-    $$
+    \]
 
     satisfying both triangle identities. Fix \(A\in|\mathcal C|\). Given
     \(f:A\to GB\), define
 
-    $$
+    \[
     f^\sharp=\varepsilon_B\circ Ff:FA\to FGB\to B.
-    $$
+    \]
 
     This is a lift because naturality of \(\eta\) gives
     \(GFf\circ\eta_A=\eta_{GB}\circ f\). Hence
 
-    $$
+    \[
     \begin{aligned}
     Gf^\sharp\circ\eta_A
     &=G\varepsilon_B\circ GFf\circ\eta_A\\
@@ -506,13 +506,13 @@ uniqueness.
     &=\operatorname{id}_{GB}\circ f\\
     &=f.
     \end{aligned}
-    $$
+    \]
 
     For uniqueness, suppose \(g:FA\to B\) also satisfies
     \(Gg\circ\eta_A=f\). Using the first triangle, naturality of \(\varepsilon\),
     functoriality of \(F\), and the assumption on \(g\),
 
-    $$
+    \[
     \begin{aligned}
     g
     &=g\circ\operatorname{id}_{FA}\\
@@ -522,7 +522,7 @@ uniqueness.
     &=\varepsilon_B\circ Ff\\
     &=f^\sharp.
     \end{aligned}
-    $$
+    \]
 
     Thus \(f^\sharp\) exists and is unique. Therefore
     \((FA,\eta_A)\) is a reflection of \(A\) along \(G\) for every \(A\), so
