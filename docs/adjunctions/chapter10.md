@@ -22,10 +22,10 @@ family of such reflections, one for every object of a category.
 
 ### Definition / Theorem Statement: Definition 10.1
 
-Let \(G:\mathcal D\to\mathcal C\) be a functor and \(A\in|\mathcal C|\). A
+Let \(G:\mathcal D\to\mathcal C\) be a functor and \(A\in\lvert\mathcal C\rvert\). A
 reflection of \(A\) along \(G\) is a pair \((R,i)\), with
-\(R\in|\mathcal D|\) and \(i:A\to GR\), such that for every
-\(B\in|\mathcal D|\) and every \(f:A\to GB\), there is a unique morphism
+\(R\in\lvert\mathcal D\rvert\) and \(i:A\to GR\), such that for every
+\(B\in\lvert\mathcal D\rvert\) and every \(f:A\to GB\), there is a unique morphism
 \(f^\sharp:R\to B\) in \(\mathcal D\) satisfying
 
 \[
@@ -40,7 +40,7 @@ natural transformation
 \]
 
 such that \((FA,\eta_A)\) is a reflection of \(A\) along \(G\) for every
-\(A\in|\mathcal C|\). We write \(F\dashv G\), call \(F\) the left adjoint and
+\(A\in\lvert\mathcal C\rvert\). We write \(F\dashv G\), call \(F\) the left adjoint and
 \(G\) the right adjoint.
 
 ### Notation and Types
@@ -50,10 +50,10 @@ The types in the reflection equation are:
 | Symbol | Type | Meaning |
 |---|---|---|
 | \(G\) | \(G:\mathcal D\to\mathcal C\) | A functor sending objects and morphisms of \(\mathcal D\) to \(\mathcal C\). |
-| \(A\) | \(A\in|\mathcal C|\) | The object being reflected. |
-| \(R\) | \(R\in|\mathcal D|\) | The reflecting object. |
+| \(A\) | \(A\in\lvert\mathcal C\rvert\) | The object being reflected. |
+| \(R\) | \(R\in\lvert\mathcal D\rvert\) | The reflecting object. |
 | \(i\) | \(i:A\to GR\) | The canonical morphism into the image of \(R\). |
-| \(B\) | \(B\in|\mathcal D|\) | An arbitrary target object. |
+| \(B\) | \(B\in\lvert\mathcal D\rvert\) | An arbitrary target object. |
 | \(f\) | \(f:A\to GB\) | An arbitrary morphism to the image of \(B\). |
 | \(f^\sharp\) | \(f^\sharp:R\to B\) | The unique lifted morphism in \(\mathcal D\). |
 | \(Gf^\sharp\) | \(Gf^\sharp:GR\to GB\) | The image of \(f^\sharp\) under \(G\). |
@@ -115,7 +115,7 @@ unit.
     by forgetting the order of a poset and taking the same underlying function on
     morphisms.
 
-    Fix \(X\in|\mathbf{Set}|\) and \(P\in|\mathbf{Pos}|\). Set
+    Fix \(X\in\lvert\mathbf{Set}\rvert\) and \(P\in\lvert\mathbf{Pos}\rvert\). Set
 
     \[
     R=\operatorname{Disc}(X),\qquad
@@ -197,16 +197,16 @@ functors. A pair of natural transformations
 is a unit-counit pair when the two triangle identities hold:
 
 \[
-\varepsilon_{FA}\circ F\eta_A=\operatorname{id}_{FA}\qquad(A\in|\mathcal C|),
+\varepsilon_{FA}\circ F\eta_A=\operatorname{id}_{FA}\qquad(A\in\lvert\mathcal C\rvert),
 \]
 
 \[
-G\varepsilon_B\circ\eta_{GB}=\operatorname{id}_{GB}\qquad(B\in|\mathcal D|).
+G\varepsilon_B\circ\eta_{GB}=\operatorname{id}_{GB}\qquad(B\in\lvert\mathcal D\rvert).
 \]
 
 ### Notation and Types
 
-For \(A\in|\mathcal C|\) and \(B\in|\mathcal D|\), the components have types
+For \(A\in\lvert\mathcal C\rvert\) and \(B\in\lvert\mathcal D\rvert\), the components have types
 
 \[
 \eta_A:A\to GFA,\qquad \varepsilon_B:FGB\to B.
@@ -488,7 +488,7 @@ uniqueness.
     \varepsilon:FG\Rightarrow\operatorname{Id}_{\mathcal D}
     \]
 
-    satisfying both triangle identities. Fix \(A\in|\mathcal C|\). Given
+satisfying both triangle identities. Fix \(A\in\lvert\mathcal C\rvert\). Given
     \(f:A\to GB\), define
 
     \[
