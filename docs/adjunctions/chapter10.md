@@ -488,7 +488,7 @@ uniqueness.
     \varepsilon:FG\Rightarrow\operatorname{Id}_{\mathcal D}
     \]
 
-satisfying both triangle identities. Fix \(A\in\lvert\mathcal C\rvert\). Given
+    satisfying both triangle identities. Fix \(A\in\lvert\mathcal C\rvert\). Given
     \(f:A\to GB\), define
 
     \[
