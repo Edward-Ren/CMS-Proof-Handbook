@@ -15,6 +15,7 @@ formal proof, and the main difficulty.
 - [Problem 6.1: Subdistributions as an \(\omega\)CPO](domain-theory/omega-cpo-subdistributions.md)
 - [Kleene Fixed-Point Theorem](domain-theory/kleene-fixed-point.md)
 - [Chapter 10: Adjunctions](adjunctions/chapter10.md)
+- [Chapter 10 Exam Revision: Adjunctions](adjunctions/exam-adjunctions.md)
 
 The local textbook PDF is used to verify exercise wording and printed pages.
 It is excluded from Git and from the generated site.
