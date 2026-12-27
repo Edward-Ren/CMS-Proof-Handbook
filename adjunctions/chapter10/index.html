@@ -1615,10 +1615,10 @@ property.</p>
 the universal property for one object <span class="arithmatex">\(A\)</span>. An adjunction is a compatible
 family of such reflections, one for every object of a category.</p>
 <h3 id="definition-theorem-statement-definition-101">Definition / Theorem Statement: Definition 10.1</h3>
-<p>Let <span class="arithmatex">\(G:\mathcal D\to\mathcal C\)</span> be a functor and <span class="arithmatex">\(A\in|\mathcal C|\)</span>. A
+<p>Let <span class="arithmatex">\(G:\mathcal D\to\mathcal C\)</span> be a functor and <span class="arithmatex">\(A\in\lvert\mathcal C\rvert\)</span>. A
 reflection of <span class="arithmatex">\(A\)</span> along <span class="arithmatex">\(G\)</span> is a pair <span class="arithmatex">\((R,i)\)</span>, with
-<span class="arithmatex">\(R\in|\mathcal D|\)</span> and <span class="arithmatex">\(i:A\to GR\)</span>, such that for every
-<span class="arithmatex">\(B\in|\mathcal D|\)</span> and every <span class="arithmatex">\(f:A\to GB\)</span>, there is a unique morphism
+<span class="arithmatex">\(R\in\lvert\mathcal D\rvert\)</span> and <span class="arithmatex">\(i:A\to GR\)</span>, such that for every
+<span class="arithmatex">\(B\in\lvert\mathcal D\rvert\)</span> and every <span class="arithmatex">\(f:A\to GB\)</span>, there is a unique morphism
 <span class="arithmatex">\(f^\sharp:R\to B\)</span> in <span class="arithmatex">\(\mathcal D\)</span> satisfying</p>
 <div class="arithmatex">\[
 Gf^\sharp\circ i=f.
@@ -1629,7 +1629,7 @@ natural transformation</p>
 \eta:\operatorname{Id}_{\mathcal C}\Rightarrow G\circ F
 \]</div>
 <p>such that <span class="arithmatex">\((FA,\eta_A)\)</span> is a reflection of <span class="arithmatex">\(A\)</span> along <span class="arithmatex">\(G\)</span> for every
-<span class="arithmatex">\(A\in|\mathcal C|\)</span>. We write <span class="arithmatex">\(F\dashv G\)</span>, call <span class="arithmatex">\(F\)</span> the left adjoint and
+<span class="arithmatex">\(A\in\lvert\mathcal C\rvert\)</span>. We write <span class="arithmatex">\(F\dashv G\)</span>, call <span class="arithmatex">\(F\)</span> the left adjoint and
 <span class="arithmatex">\(G\)</span> the right adjoint.</p>
 <h3 id="notation-and-types">Notation and Types</h3>
 <p>The types in the reflection equation are:</p>
@@ -1649,13 +1649,13 @@ natural transformation</p>
 </tr>
 <tr>
 <td><span class="arithmatex">\(A\)</span></td>
-<td>(A\in</td>
-<td>\mathcal C</td>
+<td><span class="arithmatex">\(A\in\lvert\mathcal C\rvert\)</span></td>
+<td>The object being reflected.</td>
 </tr>
 <tr>
 <td><span class="arithmatex">\(R\)</span></td>
-<td>(R\in</td>
-<td>\mathcal D</td>
+<td><span class="arithmatex">\(R\in\lvert\mathcal D\rvert\)</span></td>
+<td>The reflecting object.</td>
 </tr>
 <tr>
 <td><span class="arithmatex">\(i\)</span></td>
@@ -1664,8 +1664,8 @@ natural transformation</p>
 </tr>
 <tr>
 <td><span class="arithmatex">\(B\)</span></td>
-<td>(B\in</td>
-<td>\mathcal D</td>
+<td><span class="arithmatex">\(B\in\lvert\mathcal D\rvert\)</span></td>
+<td>An arbitrary target object.</td>
 </tr>
 <tr>
 <td><span class="arithmatex">\(f\)</span></td>
@@ -1728,7 +1728,7 @@ U:\mathbf{Pos}\to\mathbf{Set}
 \]</div>
 <p>by forgetting the order of a poset and taking the same underlying function on
 morphisms.</p>
-<p>Fix <span class="arithmatex">\(X\in|\mathbf{Set}|\)</span> and <span class="arithmatex">\(P\in|\mathbf{Pos}|\)</span>. Set</p>
+<p>Fix <span class="arithmatex">\(X\in\lvert\mathbf{Set}\rvert\)</span> and <span class="arithmatex">\(P\in\lvert\mathbf{Pos}\rvert\)</span>. Set</p>
 <div class="arithmatex">\[
 R=\operatorname{Disc}(X),\qquad
 i=\operatorname{id}_X:X\to U(\operatorname{Disc}(X))=X.
@@ -1792,13 +1792,13 @@ functors. A pair of natural transformations</p>
 \]</div>
 <p>is a unit-counit pair when the two triangle identities hold:</p>
 <div class="arithmatex">\[
-\varepsilon_{FA}\circ F\eta_A=\operatorname{id}_{FA}\qquad(A\in|\mathcal C|),
+\varepsilon_{FA}\circ F\eta_A=\operatorname{id}_{FA}\qquad(A\in\lvert\mathcal C\rvert),
 \]</div>
 <div class="arithmatex">\[
-G\varepsilon_B\circ\eta_{GB}=\operatorname{id}_{GB}\qquad(B\in|\mathcal D|).
+G\varepsilon_B\circ\eta_{GB}=\operatorname{id}_{GB}\qquad(B\in\lvert\mathcal D\rvert).
 \]</div>
 <h3 id="notation-and-types_1">Notation and Types</h3>
-<p>For <span class="arithmatex">\(A\in|\mathcal C|\)</span> and <span class="arithmatex">\(B\in|\mathcal D|\)</span>, the components have types</p>
+<p>For <span class="arithmatex">\(A\in\lvert\mathcal C\rvert\)</span> and <span class="arithmatex">\(B\in\lvert\mathcal D\rvert\)</span>, the components have types</p>
 <div class="arithmatex">\[
 \eta_A:A\to GFA,\qquad \varepsilon_B:FGB\to B.
 \]</div>
@@ -2011,14 +2011,17 @@ G\varepsilon_B\circ\eta_{GB}
 \eta:\operatorname{Id}_{\mathcal C}\Rightarrow GF,\qquad
 \varepsilon:FG\Rightarrow\operatorname{Id}_{\mathcal D}
 \]</div>
-<p>satisfying both triangle identities. Fix <span class="arithmatex">\(A\in|\mathcal C|\)</span>. Given
-<span class="arithmatex">\(f:A\to GB\)</span>, define</p>
-<div class="arithmatex">\[
+</details>
+<p>satisfying both triangle identities. Fix <span class="arithmatex">\(A\in\lvert\mathcal C\rvert\)</span>. Given
+    <span class="arithmatex">\(f:A\to GB\)</span>, define</p>
+<pre><code>\[
 f^\sharp=\varepsilon_B\circ Ff:FA\to FGB\to B.
-\]</div>
-<p>This is a lift because naturality of <span class="arithmatex">\(\eta\)</span> gives
-<span class="arithmatex">\(GFf\circ\eta_A=\eta_{GB}\circ f\)</span>. Hence</p>
-<div class="arithmatex">\[
+\]
+
+This is a lift because naturality of \(\eta\) gives
+\(GFf\circ\eta_A=\eta_{GB}\circ f\). Hence
+
+\[
 \begin{aligned}
 Gf^\sharp\circ\eta_A
 &amp;=G\varepsilon_B\circ GFf\circ\eta_A\\
@@ -2026,11 +2029,13 @@ Gf^\sharp\circ\eta_A
 &amp;=\operatorname{id}_{GB}\circ f\\
 &amp;=f.
 \end{aligned}
-\]</div>
-<p>For uniqueness, suppose <span class="arithmatex">\(g:FA\to B\)</span> also satisfies
-<span class="arithmatex">\(Gg\circ\eta_A=f\)</span>. Using the first triangle, naturality of <span class="arithmatex">\(\varepsilon\)</span>,
-functoriality of <span class="arithmatex">\(F\)</span>, and the assumption on <span class="arithmatex">\(g\)</span>,</p>
-<div class="arithmatex">\[
+\]
+
+For uniqueness, suppose \(g:FA\to B\) also satisfies
+\(Gg\circ\eta_A=f\). Using the first triangle, naturality of \(\varepsilon\),
+functoriality of \(F\), and the assumption on \(g\),
+
+\[
 \begin{aligned}
 g
 &amp;=g\circ\operatorname{id}_{FA}\\
@@ -2040,11 +2045,12 @@ g
 &amp;=\varepsilon_B\circ Ff\\
 &amp;=f^\sharp.
 \end{aligned}
-\]</div>
-<p>Thus <span class="arithmatex">\(f^\sharp\)</span> exists and is unique. Therefore
-<span class="arithmatex">\((FA,\eta_A)\)</span> is a reflection of <span class="arithmatex">\(A\)</span> along <span class="arithmatex">\(G\)</span> for every <span class="arithmatex">\(A\)</span>, so
-<span class="arithmatex">\(F\dashv G\)</span>.</p>
-</details>
+\]
+
+Thus \(f^\sharp\) exists and is unique. Therefore
+\((FA,\eta_A)\) is a reflection of \(A\) along \(G\) for every \(A\), so
+\(F\dashv G\).
+</code></pre>
 <h3 id="key-takeaways_2">Key Takeaways</h3>
 <ul>
 <li>The three equivalent descriptions are universal lifts, unit-counit
