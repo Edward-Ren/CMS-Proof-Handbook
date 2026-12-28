@@ -2,54 +2,94 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
     <url>
          <loc>https://edward-ren.github.io/CMS-Proof-Handbook/</loc>
-         <lastmod>2026-12-27</lastmod>
+         <lastmod>2026-12-28</lastmod>
     </url>
     <url>
          <loc>https://edward-ren.github.io/CMS-Proof-Handbook/adjunctions/chapter10/</loc>
-         <lastmod>2026-12-27</lastmod>
+         <lastmod>2026-12-28</lastmod>
     </url>
     <url>
          <loc>https://edward-ren.github.io/CMS-Proof-Handbook/adjunctions/exam-adjunctions/</loc>
-         <lastmod>2026-12-27</lastmod>
+         <lastmod>2026-12-28</lastmod>
     </url>
     <url>
          <loc>https://edward-ren.github.io/CMS-Proof-Handbook/categories/</loc>
-         <lastmod>2026-12-27</lastmod>
+         <lastmod>2026-12-28</lastmod>
     </url>
     <url>
          <loc>https://edward-ren.github.io/CMS-Proof-Handbook/domain-theory/kleene-fixed-point/</loc>
-         <lastmod>2026-12-27</lastmod>
+         <lastmod>2026-12-28</lastmod>
     </url>
     <url>
          <loc>https://edward-ren.github.io/CMS-Proof-Handbook/domain-theory/omega-cpo-subdistributions/</loc>
-         <lastmod>2026-12-27</lastmod>
+         <lastmod>2026-12-28</lastmod>
     </url>
     <url>
          <loc>https://edward-ren.github.io/CMS-Proof-Handbook/domain-theory/subdistributions/</loc>
-         <lastmod>2026-12-27</lastmod>
+         <lastmod>2026-12-28</lastmod>
     </url>
     <url>
          <loc>https://edward-ren.github.io/CMS-Proof-Handbook/functors/</loc>
-         <lastmod>2026-12-27</lastmod>
+         <lastmod>2026-12-28</lastmod>
     </url>
     <url>
          <loc>https://edward-ren.github.io/CMS-Proof-Handbook/functors/distribution/</loc>
-         <lastmod>2026-12-27</lastmod>
+         <lastmod>2026-12-28</lastmod>
     </url>
     <url>
          <loc>https://edward-ren.github.io/CMS-Proof-Handbook/functors/opposite-category/</loc>
-         <lastmod>2026-12-27</lastmod>
+         <lastmod>2026-12-28</lastmod>
+    </url>
+    <url>
+         <loc>https://edward-ren.github.io/CMS-Proof-Handbook/monadic-semantics/</loc>
+         <lastmod>2026-12-28</lastmod>
+    </url>
+    <url>
+         <loc>https://edward-ren.github.io/CMS-Proof-Handbook/monadic-semantics/adjunctions/</loc>
+         <lastmod>2026-12-28</lastmod>
+    </url>
+    <url>
+         <loc>https://edward-ren.github.io/CMS-Proof-Handbook/monadic-semantics/cartesian-closed/</loc>
+         <lastmod>2026-12-28</lastmod>
+    </url>
+    <url>
+         <loc>https://edward-ren.github.io/CMS-Proof-Handbook/monadic-semantics/effect-monads/</loc>
+         <lastmod>2026-12-28</lastmod>
+    </url>
+    <url>
+         <loc>https://edward-ren.github.io/CMS-Proof-Handbook/monadic-semantics/exam-inhabited-powerset/</loc>
+         <lastmod>2026-12-28</lastmod>
+    </url>
+    <url>
+         <loc>https://edward-ren.github.io/CMS-Proof-Handbook/monadic-semantics/extension-systems/</loc>
+         <lastmod>2026-12-28</lastmod>
+    </url>
+    <url>
+         <loc>https://edward-ren.github.io/CMS-Proof-Handbook/monadic-semantics/higher-order/</loc>
+         <lastmod>2026-12-28</lastmod>
+    </url>
+    <url>
+         <loc>https://edward-ren.github.io/CMS-Proof-Handbook/monadic-semantics/kleisli/</loc>
+         <lastmod>2026-12-28</lastmod>
+    </url>
+    <url>
+         <loc>https://edward-ren.github.io/CMS-Proof-Handbook/monadic-semantics/monads/</loc>
+         <lastmod>2026-12-28</lastmod>
+    </url>
+    <url>
+         <loc>https://edward-ren.github.io/CMS-Proof-Handbook/monadic-semantics/strong-extension/</loc>
+         <lastmod>2026-12-28</lastmod>
     </url>
     <url>
          <loc>https://edward-ren.github.io/CMS-Proof-Handbook/natural-transformations/</loc>
-         <lastmod>2026-12-27</lastmod>
+         <lastmod>2026-12-28</lastmod>
     </url>
     <url>
          <loc>https://edward-ren.github.io/CMS-Proof-Handbook/natural-transformations/dirac/</loc>
-         <lastmod>2026-12-27</lastmod>
+         <lastmod>2026-12-28</lastmod>
     </url>
     <url>
          <loc>https://edward-ren.github.io/CMS-Proof-Handbook/natural-transformations/inclusion/</loc>
-         <lastmod>2026-12-27</lastmod>
+         <lastmod>2026-12-28</lastmod>
     </url>
 </urlset>
