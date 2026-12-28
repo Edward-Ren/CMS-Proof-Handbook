@@ -42,6 +42,7 @@ extra_css:
 
 extra_javascript:
   - javascripts/proof-controls.js
+  - javascripts/mathjax-config.js
   - https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js
 
 nav:
@@ -63,3 +64,14 @@ nav:
   - Chapter 10 - Adjunctions:
       - Exam Revision - Adjunctions: adjunctions/exam-adjunctions.md
       - Reflection, Unit-Counit and Characterisations: adjunctions/chapter10.md
+  - Lecture 12 - Monadic Semantics for Effects:
+      - Lecture 12 Overview: monadic-semantics/index.md
+      - Extension Systems: monadic-semantics/extension-systems.md
+      - Official Exam Question - Inhabited Powerset: monadic-semantics/exam-inhabited-powerset.md
+      - Monads and Extension Systems: monadic-semantics/monads.md
+      - Adjunctions Induce Extension Systems: monadic-semantics/adjunctions.md
+      - Kleisli Categories: monadic-semantics/kleisli.md
+      - Cartesian Closed Categories and Representation: monadic-semantics/cartesian-closed.md
+      - Strong Extension Systems: monadic-semantics/strong-extension.md
+      - Effect Monads: monadic-semantics/effect-monads.md
+      - Monadic Semantics of Higher-Order Languages: monadic-semantics/higher-order.md
