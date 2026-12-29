@@ -6,7 +6,7 @@
       <meta charset="utf-8">
       <meta name="viewport" content="width=device-width,initial-scale=1">
       
-        <meta name="description" content="A personal proof handbook for Computational Models and Semantics">
+        <meta name="description" content="Compact definitions, examples and proof sketches for Computational Models and Semantics">
       
       
       
@@ -14,7 +14,7 @@
       
       
       
-        <link rel="next" href="categories/">
+        <link rel="next" href="foundations/functions/">
       
       
         
@@ -25,7 +25,7 @@
     
     
       
-        <title>CMS Proof Handbook</title>
+        <title>CMS Revision Handbook</title>
       
     
     
@@ -42,12 +42,6 @@
       
     
     
-      
-        
-        
-        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-        <link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Inter:300,300i,400,400i,700,700i%7CRoboto+Mono:400,400i,700,700i&display=fallback">
-        <style>:root{--md-text-font:"Inter";--md-code-font:"Roboto Mono"}</style>
       
     
     
@@ -78,7 +72,7 @@
     <div data-md-component="skip">
       
         
-        <a href="#cms-proof-handbook" class="md-skip">
+        <a href="#cms-revision-handbook" class="md-skip">
           Skip to content
         </a>
       
@@ -94,7 +88,7 @@
 
 <header class="md-header md-header--shadow" data-md-component="header">
   <nav class="md-header__inner md-grid" aria-label="Header">
-    <a href="." title="CMS Proof Handbook" class="md-header__button md-logo" aria-label="CMS Proof Handbook" data-md-component="logo">
+    <a href="." title="CMS Revision Handbook" class="md-header__button md-logo" aria-label="CMS Revision Handbook" data-md-component="logo">
       
   
   <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 8a3 3 0 0 0 3-3 3 3 0 0 0-3-3 3 3 0 0 0-3 3 3 3 0 0 0 3 3m0 3.54C9.64 9.35 6.5 8 3 8v11c3.5 0 6.64 1.35 9 3.54 2.36-2.19 5.5-3.54 9-3.54V8c-3.5 0-6.64 1.35-9 3.54"/></svg>
@@ -108,7 +102,7 @@
       <div class="md-header__ellipsis">
         <div class="md-header__topic">
           <span class="md-ellipsis">
-            CMS Proof Handbook
+            CMS Revision Handbook
           </span>
         </div>
         <div class="md-header__topic" data-md-component="header-topic">
@@ -232,13 +226,13 @@
 
 <nav class="md-nav md-nav--primary" aria-label="Navigation" data-md-level="0">
   <label class="md-nav__title" for="__drawer">
-    <a href="." title="CMS Proof Handbook" class="md-nav__button md-logo" aria-label="CMS Proof Handbook" data-md-component="logo">
+    <a href="." title="CMS Revision Handbook" class="md-nav__button md-logo" aria-label="CMS Revision Handbook" data-md-component="logo">
       
   
   <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 8a3 3 0 0 0 3-3 3 3 0 0 0-3-3 3 3 0 0 0-3 3 3 3 0 0 0 3 3m0 3.54C9.64 9.35 6.5 8 3 8v11c3.5 0 6.64 1.35 9 3.54 2.36-2.19 5.5-3.54 9-3.54V8c-3.5 0-6.64 1.35-9 3.54"/></svg>
 
     </a>
-    CMS Proof Handbook
+    CMS Revision Handbook
   </label>
   
     <div class="md-nav__source">
@@ -322,10 +316,21 @@
     <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
       
         <li class="md-nav__item">
-  <a href="#contents" class="md-nav__link">
+  <a href="#source-scope" class="md-nav__link">
     <span class="md-ellipsis">
       
-        Contents
+        Source scope
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#reading-a-card" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Reading a card
       
     </span>
   </a>
@@ -346,15 +351,67 @@
   
   
   
+    
+    
+    
+    
+      
+        
+        
+      
+    
+    
+    <li class="md-nav__item md-nav__item--section md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_2" >
+        
+          
+          <label class="md-nav__link" for="__nav_2" id="__nav_2_label" tabindex="">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Foundations
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_2_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_2">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    Foundations
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
     <li class="md-nav__item">
-      <a href="categories/" class="md-nav__link">
+      <a href="foundations/functions/" class="md-nav__link">
         
   
   
   <span class="md-ellipsis">
     
   
-    Categories
+    Functions and fibres
   
 
     
@@ -363,6 +420,70 @@
   
 
       </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="foundations/relations/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Relations and orders
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="foundations/probability/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Distributions and support
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
     </li>
   
 
@@ -397,7 +518,7 @@
   <span class="md-ellipsis">
     
   
-    Functors
+    Core Concepts
   
 
     
@@ -413,7 +534,7 @@
             <span class="md-nav__icon md-icon"></span>
             
   
-    Functors
+    Core Concepts
   
 
           </label>
@@ -426,14 +547,14 @@
   
   
     <li class="md-nav__item">
-      <a href="functors/" class="md-nav__link">
+      <a href="concepts/categories/" class="md-nav__link">
         
   
   
   <span class="md-ellipsis">
     
   
-    Overview
+    Categories and Hom-sets
   
 
     
@@ -454,14 +575,14 @@
   
   
     <li class="md-nav__item">
-      <a href="functors/distribution/" class="md-nav__link">
+      <a href="concepts/functors/" class="md-nav__link">
         
   
   
   <span class="md-ellipsis">
     
   
-    Problem 2.3(b) and (c) - Probability Distributions
+    Functors and natural transformations
   
 
     
@@ -482,14 +603,238 @@
   
   
     <li class="md-nav__item">
-      <a href="functors/opposite-category/" class="md-nav__link">
+      <a href="concepts/domains/" class="md-nav__link">
         
   
   
   <span class="md-ellipsis">
     
   
-    Exercise E3.10(a) - Opposite Category Functor
+    Orders, chains and continuity
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="concepts/products/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Products and function spaces
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="concepts/adjunctions/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Adjunctions
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="concepts/arith/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Arithmetic semantics
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="concepts/imp/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    IMP
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="concepts/lambda/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Higher-order language
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="concepts/recursion/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Recursion and encodings
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="concepts/equivalence/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Contextual equivalence
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="concepts/lambda-model/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Denotation and logical relations
   
 
     
@@ -540,7 +885,7 @@
   <span class="md-ellipsis">
     
   
-    Natural Transformations
+    Mathematical Examples
   
 
     
@@ -556,7 +901,7 @@
             <span class="md-nav__icon md-icon"></span>
             
   
-    Natural Transformations
+    Mathematical Examples
   
 
           </label>
@@ -569,14 +914,14 @@
   
   
     <li class="md-nav__item">
-      <a href="natural-transformations/" class="md-nav__link">
+      <a href="examples/categories/" class="md-nav__link">
         
   
   
   <span class="md-ellipsis">
     
   
-    Overview
+    Concrete categories
   
 
     
@@ -597,14 +942,14 @@
   
   
     <li class="md-nav__item">
-      <a href="natural-transformations/inclusion/" class="md-nav__link">
+      <a href="examples/distributions/" class="md-nav__link">
         
   
   
   <span class="md-ellipsis">
     
   
-    Exercise E3.8 - Inclusion as a Natural Transformation
+    Pushforwards and subdistribution chains
   
 
     
@@ -625,14 +970,98 @@
   
   
     <li class="md-nav__item">
-      <a href="natural-transformations/dirac/" class="md-nav__link">
+      <a href="examples/naturality/" class="md-nav__link">
         
   
   
   <span class="md-ellipsis">
     
   
-    Problem 3.4(a) - Dirac Natural Transformation
+    Naturality and contravariance
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="examples/adjoints/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Concrete adjunctions
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="examples/iteration/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Fixed-point calculations
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="examples/stochastic/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Stochastic IMP and partial maps
   
 
     
@@ -683,7 +1112,7 @@
   <span class="md-ellipsis">
     
   
-    Domain Theory
+    Key Theorems
   
 
     
@@ -699,7 +1128,7 @@
             <span class="md-nav__icon md-icon"></span>
             
   
-    Domain Theory
+    Key Theorems
   
 
           </label>
@@ -712,14 +1141,14 @@
   
   
     <li class="md-nav__item">
-      <a href="domain-theory/subdistributions/" class="md-nav__link">
+      <a href="theorems/fixed-points/" class="md-nav__link">
         
   
   
   <span class="md-ellipsis">
     
   
-    Problem 5.2(a-e) - Subdistributions, Functors and Based Posets
+    Fixed points and domains
   
 
     
@@ -740,14 +1169,42 @@
   
   
     <li class="md-nav__item">
-      <a href="domain-theory/omega-cpo-subdistributions/" class="md-nav__link">
+      <a href="theorems/category-theory/" class="md-nav__link">
         
   
   
   <span class="md-ellipsis">
     
   
-    Problem 6.1 - Subdistributions as an \(\omega\)CPO
+    Category theory
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="theorems/semantics/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Semantic correspondence
   
 
     
@@ -774,67 +1231,15 @@
   
   
   
-    
-    
-    
-    
-      
-        
-        
-      
-    
-    
-    <li class="md-nav__item md-nav__item--section md-nav__item--nested">
-      
-        
-        
-        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_6" >
-        
-          
-          <label class="md-nav__link" for="__nav_6" id="__nav_6_label" tabindex="">
-            
-  
-  
-  <span class="md-ellipsis">
-    
-  
-    Fixed-Point Theory
-  
-
-    
-  </span>
-  
-  
-
-            <span class="md-nav__icon md-icon"></span>
-          </label>
-        
-        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_6_label" aria-expanded="false">
-          <label class="md-nav__title" for="__nav_6">
-            <span class="md-nav__icon md-icon"></span>
-            
-  
-    Fixed-Point Theory
-  
-
-          </label>
-          <ul class="md-nav__list" data-md-scrollfix>
-            
-              
-                
-  
-  
-  
-  
     <li class="md-nav__item">
-      <a href="domain-theory/kleene-fixed-point/" class="md-nav__link">
+      <a href="sketches/" class="md-nav__link">
         
   
   
   <span class="md-ellipsis">
     
   
-    Kleene Fixed-Point Theorem
+    Proof Sketches
   
 
     
@@ -843,14 +1248,6 @@
   
 
       </a>
-    </li>
-  
-
-              
-            
-          </ul>
-        </nav>
-      
     </li>
   
 
@@ -885,7 +1282,7 @@
   <span class="md-ellipsis">
     
   
-    Chapter 10 - Adjunctions
+    Lecture 12
   
 
     
@@ -901,7 +1298,7 @@
             <span class="md-nav__icon md-icon"></span>
             
   
-    Chapter 10 - Adjunctions
+    Lecture 12
   
 
           </label>
@@ -914,14 +1311,14 @@
   
   
     <li class="md-nav__item">
-      <a href="adjunctions/exam-adjunctions/" class="md-nav__link">
+      <a href="lecture12/extensions/" class="md-nav__link">
         
   
   
   <span class="md-ellipsis">
     
   
-    Exam Revision - Adjunctions
+    Extension systems
   
 
     
@@ -942,14 +1339,98 @@
   
   
     <li class="md-nav__item">
-      <a href="adjunctions/chapter10/" class="md-nav__link">
+      <a href="lecture12/monads/" class="md-nav__link">
         
   
   
   <span class="md-ellipsis">
     
   
-    Reflection, Unit-Counit and Characterisations
+    Monads and adjunctions
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="lecture12/kleisli/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Kleisli categories
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="lecture12/strength/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Strong extension
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="lecture12/effects/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Effects and higher-order functions
   
 
     
@@ -1000,7 +1481,7 @@
   <span class="md-ellipsis">
     
   
-    Lecture 12 - Monadic Semantics for Effects
+    Quick Revision
   
 
     
@@ -1016,7 +1497,7 @@
             <span class="md-nav__icon md-icon"></span>
             
   
-    Lecture 12 - Monadic Semantics for Effects
+    Quick Revision
   
 
           </label>
@@ -1029,14 +1510,14 @@
   
   
     <li class="md-nav__item">
-      <a href="monadic-semantics/" class="md-nav__link">
+      <a href="quick/checklist/" class="md-nav__link">
         
   
   
   <span class="md-ellipsis">
     
   
-    Lecture 12 Overview
+    Checklist and formulas
   
 
     
@@ -1057,14 +1538,14 @@
   
   
     <li class="md-nav__item">
-      <a href="monadic-semantics/extension-systems/" class="md-nav__link">
+      <a href="quick/exam/" class="md-nav__link">
         
   
   
   <span class="md-ellipsis">
     
   
-    Extension Systems
+    Official exam topics
   
 
     
@@ -1085,14 +1566,14 @@
   
   
     <li class="md-nav__item">
-      <a href="monadic-semantics/exam-inhabited-powerset/" class="md-nav__link">
+      <a href="quick/coverage/" class="md-nav__link">
         
   
   
   <span class="md-ellipsis">
     
   
-    Official Exam Question - Inhabited Powerset
+    Coverage inventory
   
 
     
@@ -1113,182 +1594,14 @@
   
   
     <li class="md-nav__item">
-      <a href="monadic-semantics/monads/" class="md-nav__link">
+      <a href="quick/source-notes/" class="md-nav__link">
         
   
   
   <span class="md-ellipsis">
     
   
-    Monads and Extension Systems
-  
-
-    
-  </span>
-  
-  
-
-      </a>
-    </li>
-  
-
-              
-            
-              
-                
-  
-  
-  
-  
-    <li class="md-nav__item">
-      <a href="monadic-semantics/adjunctions/" class="md-nav__link">
-        
-  
-  
-  <span class="md-ellipsis">
-    
-  
-    Adjunctions Induce Extension Systems
-  
-
-    
-  </span>
-  
-  
-
-      </a>
-    </li>
-  
-
-              
-            
-              
-                
-  
-  
-  
-  
-    <li class="md-nav__item">
-      <a href="monadic-semantics/kleisli/" class="md-nav__link">
-        
-  
-  
-  <span class="md-ellipsis">
-    
-  
-    Kleisli Categories
-  
-
-    
-  </span>
-  
-  
-
-      </a>
-    </li>
-  
-
-              
-            
-              
-                
-  
-  
-  
-  
-    <li class="md-nav__item">
-      <a href="monadic-semantics/cartesian-closed/" class="md-nav__link">
-        
-  
-  
-  <span class="md-ellipsis">
-    
-  
-    Cartesian Closed Categories and Representation
-  
-
-    
-  </span>
-  
-  
-
-      </a>
-    </li>
-  
-
-              
-            
-              
-                
-  
-  
-  
-  
-    <li class="md-nav__item">
-      <a href="monadic-semantics/strong-extension/" class="md-nav__link">
-        
-  
-  
-  <span class="md-ellipsis">
-    
-  
-    Strong Extension Systems
-  
-
-    
-  </span>
-  
-  
-
-      </a>
-    </li>
-  
-
-              
-            
-              
-                
-  
-  
-  
-  
-    <li class="md-nav__item">
-      <a href="monadic-semantics/effect-monads/" class="md-nav__link">
-        
-  
-  
-  <span class="md-ellipsis">
-    
-  
-    Effect Monads
-  
-
-    
-  </span>
-  
-  
-
-      </a>
-    </li>
-  
-
-              
-            
-              
-                
-  
-  
-  
-  
-    <li class="md-nav__item">
-      <a href="monadic-semantics/higher-order/" class="md-nav__link">
-        
-  
-  
-  <span class="md-ellipsis">
-    
-  
-    Monadic Semantics of Higher-Order Languages
+    Source notes and limitations
   
 
     
@@ -1336,10 +1649,21 @@
     <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
       
         <li class="md-nav__item">
-  <a href="#contents" class="md-nav__link">
+  <a href="#source-scope" class="md-nav__link">
     <span class="md-ellipsis">
       
-        Contents
+        Source scope
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#reading-a-card" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Reading a card
       
     </span>
   </a>
@@ -1366,25 +1690,20 @@
   
 
 
-<h1 id="cms-proof-handbook">CMS Proof Handbook</h1>
-<p>An exam revision handbook for Computational Models and Semantics. Each page
-states the question, the necessary definitions, the proof goal, a concise
-formal proof, and the main difficulty.</p>
-<h2 id="contents">Contents</h2>
+<h1 id="cms-revision-handbook">CMS Revision Handbook</h1>
+<p>Compact definitions, typed formulas and short proof sketches for CMS exam revision.</p>
 <ul>
-<li><a href="categories/">Categories and Proof Methods</a></li>
-<li><a href="functors/distribution/">Probability Distributions</a></li>
-<li><a href="functors/opposite-category/">Opposite Category Functor</a></li>
-<li><a href="natural-transformations/inclusion/">Inclusion Natural Transformation</a></li>
-<li><a href="natural-transformations/dirac/">Dirac Natural Transformation</a></li>
-<li><a href="domain-theory/subdistributions/">Problem 5.2(a-e): Subdistributions, Functors and Based Posets</a></li>
-<li><a href="domain-theory/omega-cpo-subdistributions/">Problem 6.1: Subdistributions as an <span class="arithmatex">\(\omega\)</span>CPO</a></li>
-<li><a href="domain-theory/kleene-fixed-point/">Kleene Fixed-Point Theorem</a></li>
-<li><a href="adjunctions/chapter10/">Chapter 10: Adjunctions</a></li>
-<li><a href="adjunctions/exam-adjunctions/">Chapter 10 Exam Revision: Adjunctions</a></li>
+<li><a href="quick/checklist/">Quick revision</a>: definitions and formulas to reproduce.</li>
+<li><a href="quick/exam/">Official exam topics</a>: adjunctions, fixed points, extension systems and operational semantics.</li>
+<li><a href="examples/categories/">Mathematical examples</a>: constructions with their essential checks.</li>
+<li><a href="theorems/fixed-points/">Key theorems</a>: assumptions before conclusions.</li>
+<li><a href="lecture12/extensions/">Lecture 12</a>: monadic semantics for effects.</li>
 </ul>
-<p>The local textbook PDF is used to verify exercise wording and printed pages.
-It is excluded from Git and from the generated site.</p>
+<h2 id="source-scope">Source scope</h2>
+<p>These cards summarise Henning Basold's <em>Two-Voice Semantics</em> <strong>v0.13.16</strong>, Chapters 1–14 and Appendices A–B, plus the four-page handwritten Lecture 12 scan and the teacher's example examination. <strong>Requested v0.16 was not available locally and has not been verified.</strong> Numbers and printed pages refer to the available edition.</p>
+<p>Lecture 12 numbering is independent of textbook Chapter 12. The <a href="quick/coverage/">coverage inventory</a> maps both sources to the cards. <a href="quick/source-notes/">Source notes</a> identify draft inconsistencies that affect revision.</p>
+<h2 id="reading-a-card">Reading a card</h2>
+<p>The <strong>Exam Answer</strong> is the short English statement to memorise. Definitions and types remain visible; selected proof sketches expand on demand. This is a revision guide, not a collection of complete exercise solutions.</p>
 
 
 
@@ -1440,16 +1759,14 @@ It is excluded from Git and from the generated site.</p>
     
       
       
-      <script id="__config" type="application/json">{"annotate": null, "base": ".", "features": ["navigation.sections", "navigation.top", "search.suggest", "search.highlight", "content.code.copy"], "search": "assets/javascripts/workers/search.2c215733.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
+      <script id="__config" type="application/json">{"annotate": null, "base": ".", "features": ["navigation.sections", "navigation.top", "search.suggest", "search.highlight"], "search": "assets/javascripts/workers/search.2c215733.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
     
     
       <script src="assets/javascripts/bundle.d7400e89.min.js"></script>
       
-        <script src="javascripts/proof-controls.js"></script>
-      
         <script src="javascripts/mathjax-config.js"></script>
       
-        <script src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js"></script>
+        <script src="https://cdn.jsdelivr.net/npm/mathjax@3.2.2/es5/tex-mml-chtml.js"></script>
       
     
   </body>
