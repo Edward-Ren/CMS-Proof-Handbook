@@ -1,8 +1,13 @@
-site_name: CMS Proof Handbook
-site_description: A personal proof handbook for Computational Models and Semantics
+site_name: CMS Revision Handbook
+site_description: Compact definitions, examples and proof sketches for Computational Models and Semantics
 site_url: https://edward-ren.github.io/CMS-Proof-Handbook/
 repo_url: https://github.com/Edward-Ren/CMS-Proof-Handbook
 repo_name: Edward-Ren/CMS-Proof-Handbook
+exclude_docs: |
+  **/*.pdf
+  **/*.PDF
+  sources/
+  scans/
 
 theme:
   name: material
@@ -12,7 +17,6 @@ theme:
     - navigation.top
     - search.suggest
     - search.highlight
-    - content.code.copy
   palette:
     - media: "(prefers-color-scheme: light)"
       scheme: default
@@ -24,54 +28,75 @@ theme:
       toggle:
         icon: material/brightness-4
         name: Switch to light mode
-  font:
-    text: Inter
-    code: Roboto Mono
+  font: false
+
+plugins:
+  - search
 
 markdown_extensions:
   - admonition
   - attr_list
   - md_in_html
+  - tables
   - pymdownx.details
   - pymdownx.superfences
   - pymdownx.arithmatex:
       generic: true
 
+validation:
+  nav:
+    omitted_files: warn
+    not_found: warn
+  links:
+    not_found: warn
+    anchors: warn
+    unrecognized_links: warn
+
 extra_css:
   - stylesheets/extra.css
 
 extra_javascript:
-  - javascripts/proof-controls.js
   - javascripts/mathjax-config.js
-  - https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js
+  - https://cdn.jsdelivr.net/npm/mathjax@3.2.2/es5/tex-mml-chtml.js
 
 nav:
   - Home: index.md
-  - Categories: categories/index.md
-  - Functors:
-      - Overview: functors/index.md
-      - Problem 2.3(b) and (c) - Probability Distributions: functors/distribution.md
-      - Exercise E3.10(a) - Opposite Category Functor: functors/opposite-category.md
-  - Natural Transformations:
-      - Overview: natural-transformations/index.md
-      - Exercise E3.8 - Inclusion as a Natural Transformation: natural-transformations/inclusion.md
-      - Problem 3.4(a) - Dirac Natural Transformation: natural-transformations/dirac.md
-  - Domain Theory:
-      - Problem 5.2(a-e) - Subdistributions, Functors and Based Posets: domain-theory/subdistributions.md
-      - Problem 6.1 - Subdistributions as an \(\omega\)CPO: domain-theory/omega-cpo-subdistributions.md
-  - Fixed-Point Theory:
-      - Kleene Fixed-Point Theorem: domain-theory/kleene-fixed-point.md
-  - Chapter 10 - Adjunctions:
-      - Exam Revision - Adjunctions: adjunctions/exam-adjunctions.md
-      - Reflection, Unit-Counit and Characterisations: adjunctions/chapter10.md
-  - Lecture 12 - Monadic Semantics for Effects:
-      - Lecture 12 Overview: monadic-semantics/index.md
-      - Extension Systems: monadic-semantics/extension-systems.md
-      - Official Exam Question - Inhabited Powerset: monadic-semantics/exam-inhabited-powerset.md
-      - Monads and Extension Systems: monadic-semantics/monads.md
-      - Adjunctions Induce Extension Systems: monadic-semantics/adjunctions.md
-      - Kleisli Categories: monadic-semantics/kleisli.md
-      - Cartesian Closed Categories and Representation: monadic-semantics/cartesian-closed.md
-      - Strong Extension Systems: monadic-semantics/strong-extension.md
-      - Effect Monads: monadic-semantics/effect-monads.md
-      - Monadic Semantics of Higher-Order Languages: monadic-semantics/higher-order.md
+  - Foundations:
+      - Functions and fibres: foundations/functions.md
+      - Relations and orders: foundations/relations.md
+      - Distributions and support: foundations/probability.md
+  - Core Concepts:
+      - Categories and Hom-sets: concepts/categories.md
+      - Functors and natural transformations: concepts/functors.md
+      - Orders, chains and continuity: concepts/domains.md
+      - Products and function spaces: concepts/products.md
+      - Adjunctions: concepts/adjunctions.md
+      - Arithmetic semantics: concepts/arith.md
+      - IMP: concepts/imp.md
+      - Higher-order language: concepts/lambda.md
+      - Recursion and encodings: concepts/recursion.md
+      - Contextual equivalence: concepts/equivalence.md
+      - Denotation and logical relations: concepts/lambda-model.md
+  - Mathematical Examples:
+      - Concrete categories: examples/categories.md
+      - Pushforwards and subdistribution chains: examples/distributions.md
+      - Naturality and contravariance: examples/naturality.md
+      - Concrete adjunctions: examples/adjoints.md
+      - Fixed-point calculations: examples/iteration.md
+      - Stochastic IMP and partial maps: examples/stochastic.md
+  - Key Theorems:
+      - Fixed points and domains: theorems/fixed-points.md
+      - Category theory: theorems/category-theory.md
+      - Semantic correspondence: theorems/semantics.md
+  - Proof Sketches: sketches/index.md
+  - Lecture 12:
+      - Extension systems: lecture12/extensions.md
+      - Monads and adjunctions: lecture12/monads.md
+      - Kleisli categories: lecture12/kleisli.md
+      - Strong extension: lecture12/strength.md
+      - Effects and higher-order functions: lecture12/effects.md
+  - Quick Revision:
+      - Checklist and formulas: quick/checklist.md
+      - Official exam topics: quick/exam.md
+      - Coverage inventory: quick/coverage.md
+      - Source notes and limitations: quick/source-notes.md

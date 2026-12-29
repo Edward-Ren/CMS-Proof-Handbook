@@ -1,234 +1,66 @@
+/* Compact, mobile-first cards; use the existing Material colour palettes. */
 :root {
-  --md-text-font: "Inter", "Segoe UI", sans-serif;
+  --md-text-font: "Segoe UI", system-ui, sans-serif;
   --md-code-font: "Cascadia Code", Consolas, monospace;
 }
-
-.md-grid {
-  max-width: 72rem;
-}
-
-.md-content {
-  max-width: 54rem;
-}
-
-.md-typeset > small:first-of-type {
-  color: var(--md-default-fg-color--light);
-  display: block;
-  font-size: 0.78rem;
-  letter-spacing: 0.02em;
-  margin: -0.75rem 0 1.75rem;
-}
-
-.md-typeset h1 {
-  font-weight: 650;
-  letter-spacing: -0.02em;
-}
-
+.md-grid { max-width: 76rem; }
+.md-content { min-width: 0; }
+.md-typeset { font-size: .82rem; line-height: 1.65; }
+.md-typeset h1 { font-weight: 650; letter-spacing: -.025em; margin-bottom: .75rem; }
 .md-typeset h2 {
-  margin-top: 2rem;
+  font-size: 1.2rem;
+  font-weight: 650;
+  border-top: 1px solid var(--md-default-fg-color--lightest);
+  padding-top: 1rem;
+  margin-top: 1.6rem;
 }
-
-.md-typeset .admonition,
-.md-typeset details {
-  border-radius: 0.35rem;
+.md-typeset h1 + p:has(> em:only-child) {
+  color: var(--md-default-fg-color--light);
+  font-size: .7rem;
+  margin-top: -.25rem;
+}
+.md-typeset p { margin-block: .65em; }
+.md-typeset li { margin-bottom: .35em; }
+.md-typeset details, .md-typeset .admonition {
   box-shadow: none;
-  margin: 1.25rem 0;
+  border-radius: .25rem;
+  font-size: inherit;
+  margin: 1rem 0;
 }
-
-.md-typeset .admonition.note {
-  border-left-width: 0.2rem;
-}
-
-.md-typeset table:not(.commutative-diagram) {
-  display: block;
+.md-typeset details > summary { min-height: 2.2rem; }
+.md-typeset .arithmatex {
   max-width: 100%;
-  overflow-x: auto;
 }
-
-.md-typeset table:not(.commutative-diagram) th {
-  white-space: nowrap;
-}
-
-.md-typeset table:not(.commutative-diagram) td,
-.md-typeset table:not(.commutative-diagram) th {
-  vertical-align: top;
-}
-
-.proof-controls {
-  display: flex;
-  flex-wrap: wrap;
-  gap: 0.5rem;
-  margin: 0.75rem 0 1.25rem;
-}
-
-.proof-control {
-  border: 1px solid var(--md-default-fg-color--lightest);
-  border-radius: 0.25rem;
-  background: var(--md-default-bg-color);
-  color: var(--md-default-fg-color);
-  cursor: pointer;
-  font: inherit;
-  padding: 0.45rem 0.75rem;
-}
-
-.proof-control:hover,
-.proof-control:focus-visible {
-  border-color: var(--md-primary-fg-color);
-  color: var(--md-primary-fg-color);
-}
-
-.source-text {
-  border-left-color: #607d8b;
-}
-
-.reference-table {
-  width: 100%;
-}
-
-.arithmatex {
-  max-width: 100%;
+.md-typeset div.arithmatex {
   overflow-x: auto;
   overflow-y: hidden;
-  padding-bottom: 0.15rem;
+  padding: .2rem .15rem;
+  scrollbar-width: thin;
 }
-
-.reference-table th {
-  width: 11rem;
-}
-
-.object-flow {
-  align-items: center;
-  display: flex;
-  flex-wrap: wrap;
-  gap: 0.6rem;
-  justify-content: center;
-  margin: 1.25rem 0;
-  text-align: center;
-}
-
-.flow-box {
-  border: 1px solid var(--md-default-fg-color--lightest);
-  border-radius: 0.35rem;
-  min-width: 10rem;
-  padding: 0.75rem;
-}
-
-.flow-box span {
-  color: var(--md-default-fg-color--light);
-  font-size: 0.85em;
-}
-
-.flow-arrow {
-  white-space: nowrap;
-}
-
-.commutative-diagram {
-  border-collapse: separate;
-  border-spacing: 0.5rem;
-  margin: 1.5rem auto;
-  max-width: 38rem;
-  text-align: center;
-  width: 100%;
-}
-
-.commutative-diagram td {
-  border: 0;
-  padding: 0.45rem;
-}
-
-.commutative-diagram .diagram-object {
-  border: 1px solid var(--md-default-fg-color--lightest);
-  border-radius: 0.3rem;
-  font-weight: 600;
-  min-width: 6rem;
-}
-
-.commutative-diagram .diagram-horizontal {
-  white-space: nowrap;
-}
-
-.commutative-diagram .diagram-vertical {
-  font-size: 0.95em;
-  height: 3.2rem;
-  vertical-align: middle;
-}
-
-.commutative-svg {
-  color: var(--md-default-fg-color);
-  margin: 1.5rem auto;
-  max-width: 42rem;
-  overflow-x: auto;
-  text-align: center;
-}
-
-.commutative-svg svg {
+.md-typeset mjx-container[display="true"] { margin: .5em 0 !important; }
+.md-typeset .md-typeset__table {
   display: block;
-  height: auto;
-  margin: 0 auto;
   max-width: 100%;
-  min-width: 30rem;
-  width: 100%;
 }
-
-.commutative-svg .diagram-node {
-  fill: var(--md-default-bg-color);
-  stroke: currentColor;
-  stroke-width: 1.5;
+.md-typeset .md-typeset__scrollwrap {
+  overflow-x: auto;
+  margin-block: .6rem;
 }
-
-.commutative-svg .diagram-line {
-  fill: none;
-  stroke: currentColor;
-  stroke-width: 1.8;
+.md-typeset table:not([class]) {
+  font-size: .73rem;
+  min-width: 0;
 }
-
-.commutative-svg .diagram-object,
-.commutative-svg .diagram-label {
-  fill: currentColor;
-  font-family: var(--md-text-font-family, sans-serif);
+.md-typeset table:not([class]) th,
+.md-typeset table:not([class]) td { padding: .55em .75em; }
+.md-typeset a { text-underline-offset: .15em; }
+@media (max-width: 600px) {
+  .md-typeset { font-size: .8rem; }
+  .md-typeset h1 { font-size: 1.55rem; }
+  .md-typeset h2 { font-size: 1.08rem; }
+  .md-content__inner { margin-inline: .8rem; }
+  .md-typeset div.arithmatex { font-size: .9em; }
 }
-
-.commutative-svg .diagram-object {
-  font-size: 24px;
-  font-weight: 600;
-}
-
-.commutative-svg .diagram-label {
-  font-size: 20px;
-}
-
-@media screen and (max-width: 600px) {
-  .md-content {
-    max-width: 100%;
-  }
-
-  .md-typeset > small:first-of-type {
-    margin-bottom: 1.25rem;
-  }
-
-  .object-flow {
-    align-items: stretch;
-    flex-direction: column;
-  }
-
-  .flow-arrow {
-    transform: rotate(90deg);
-  }
-
-  .commutative-diagram {
-    border-spacing: 0.1rem;
-    font-size: 0.88em;
-  }
-
-  .commutative-diagram .diagram-object {
-    min-width: 4.5rem;
-  }
-
-  .commutative-svg svg {
-    min-width: 25rem;
-  }
-
-  .arithmatex {
-    font-size: 0.95em;
-  }
+@media print {
+  .md-header, .md-sidebar, .md-footer, .md-top { display: none; }
+  .md-content { max-width: none; }
 }

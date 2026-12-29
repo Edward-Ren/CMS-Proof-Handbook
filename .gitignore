@@ -1,5 +1,9 @@
 # The authoritative textbook is local source material and must never be published.
 *.pdf
+*.PDF
+sources/
+scans/
+*.tmp
 
 # Generated documentation output and local inspection artefacts.
 site/

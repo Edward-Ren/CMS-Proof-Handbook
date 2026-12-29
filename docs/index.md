@@ -1,21 +1,19 @@
-# CMS Proof Handbook
+# CMS Revision Handbook
 
-An exam revision handbook for Computational Models and Semantics. Each page
-states the question, the necessary definitions, the proof goal, a concise
-formal proof, and the main difficulty.
+Compact definitions, typed formulas and short proof sketches for CMS exam revision.
 
-## Contents
+- [Quick revision](quick/checklist.md): definitions and formulas to reproduce.
+- [Official exam topics](quick/exam.md): adjunctions, fixed points, extension systems and operational semantics.
+- [Mathematical examples](examples/categories.md): constructions with their essential checks.
+- [Key theorems](theorems/fixed-points.md): assumptions before conclusions.
+- [Lecture 12](lecture12/extensions.md): monadic semantics for effects.
 
-- [Categories and Proof Methods](categories/index.md)
-- [Probability Distributions](functors/distribution.md)
-- [Opposite Category Functor](functors/opposite-category.md)
-- [Inclusion Natural Transformation](natural-transformations/inclusion.md)
-- [Dirac Natural Transformation](natural-transformations/dirac.md)
-- [Problem 5.2(a-e): Subdistributions, Functors and Based Posets](domain-theory/subdistributions.md)
-- [Problem 6.1: Subdistributions as an \(\omega\)CPO](domain-theory/omega-cpo-subdistributions.md)
-- [Kleene Fixed-Point Theorem](domain-theory/kleene-fixed-point.md)
-- [Chapter 10: Adjunctions](adjunctions/chapter10.md)
-- [Chapter 10 Exam Revision: Adjunctions](adjunctions/exam-adjunctions.md)
+## Source scope
 
-The local textbook PDF is used to verify exercise wording and printed pages.
-It is excluded from Git and from the generated site.
+These cards summarise Henning Basold's *Two-Voice Semantics* **v0.13.16**, Chapters 1–14 and Appendices A–B, plus the four-page handwritten Lecture 12 scan and the teacher's example examination. **Requested v0.16 was not available locally and has not been verified.** Numbers and printed pages refer to the available edition.
+
+Lecture 12 numbering is independent of textbook Chapter 12. The [coverage inventory](quick/coverage.md) maps both sources to the cards. [Source notes](quick/source-notes.md) identify draft inconsistencies that affect revision.
+
+## Reading a card
+
+The **Exam Answer** is the short English statement to memorise. Definitions and types remain visible; selected proof sketches expand on demand. This is a revision guide, not a collection of complete exercise solutions.

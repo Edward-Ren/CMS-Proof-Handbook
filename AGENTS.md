@@ -1,32 +1,29 @@
-# CMS Proof Handbook maintenance rules
+# CMS Revision Handbook maintenance rules
 
-- Always consult the local textbook PDF before adding an exercise.
-- Preserve every original question exactly, including its wording and mathematical notation.
-- Verify exercise numbers and printed page numbers against the PDF; distinguish printed pages from PDF viewer pages.
-- Write complete proofs with explicit mathematical types, domains, codomains, and justifications.
-- Add only exercises explicitly requested by the owner.
-- Do not modify completed exercises unnecessarily.
-- Keep the existing visual style and navigation structure.
-- Never publish or copy the textbook PDF into the generated website.
-- Keep exercise pages concise and use this order when each section is useful:
-  Original Question, Prerequisites, Proof goal, Complete proof, and Key
-  Difficulties.
-- Put the exercise number and verified printed page in a small subtitle below
-  the page title. Do not repeat textbook references, bibliographies, or generic
-  study advice.
-- Use one expandable section for a complete formal proof where appropriate.
-  Keep prerequisites and proof goals visible by default.
-- Preserve explanations of the owner's actual learning difficulties, especially
-  type distinctions, fibre sums, pointwise equality, and the two levels of
-  naturality proofs.
-- Keep straightforward type checks to one or two sentences. Retain
-  substantive well-definedness arguments, such as finite support and total
-  probability.
-- Use restrained callouts, compact tables, and responsive diagrams. Do not add
-  decorative controls or visual elements that compete with the mathematics.
-- Use clear English and proper LaTeX delimiters for all mathematical notation.
+The owner requested a complete revision-handbook refactor. The previous long-proof
+page structure is superseded; do not restore duplicate legacy exercise pages.
 
-The authoritative textbook source is
-\(D:\CMS_proof\two-voice-semantics-0.13.16.pdf\), version v0.13.16. If a
-suspected textbook error is found, retain the original text and add a separate,
-clearly labelled note.
+- Read TASKS.md before resuming work. Preserve completed changes and record results.
+- Consult actual local sources before adding mathematics. Never invent references.
+- The available textbook is D:\CMS_proof\two-voice-semantics-0.13.16.pdf,
+  version v0.13.16. Requested v0.16 is unavailable; never relabel this PDF.
+- Lecture 12 is a separate four-page handwritten scan, with independent numbering.
+- Distinguish printed textbook pages from PDF viewer pages (offset +10 here).
+- Use compact cards: Definition, Notation and Types, Laws or Conditions, Concrete
+  Example, Exam Answer, and optional expandable 3–6-step Proof Sketch.
+- Omit unnecessary labels; keep long formal derivations out of default reading.
+- Preserve substantive learning points: types, fibres, support, mass, pointwise
+  equality and both levels of naturality.
+- Definitions, conditions and examples must trace to reviewed course material.
+  Label source inconsistencies separately; do not silently repair original questions.
+- When quoting an original question, preserve it exactly. Clearly label summaries.
+- Keep the seven-section revision navigation, search, dark mode and compact mobile
+  layout. Use the existing GitHub repository and Pages URL.
+- Use MathJax delimiters with blank lines around display blocks. In Markdown
+  tables use \lvert, \rvert or \mid, never raw vertical bars inside formulas.
+- Never put PDFs, scans, source extractions, environments or temporary files in docs
+  or Git. Build output must contain only website material.
+- Run mkdocs build --strict, static checks and browser QA for all changed pages.
+  A successful build alone does not prove that MathJax rendered.
+- Update docs/quick/coverage.md and docs/quick/source-notes.md as sources change.
+- Deploy only when requested, using the existing MkDocs gh-deploy workflow.
