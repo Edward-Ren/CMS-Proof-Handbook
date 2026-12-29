@@ -38,10 +38,10 @@
 - [x] Browser QA: all 34 pages' math, tables, links and expandable sketches.
 - [x] Mobile widths 360/390px and dark mode/search/navigation interaction.
 - [x] Final mkdocs build --strict and static audit.
-- [ ] Review exact Git staging; commit and push source to main.
-- [ ] Deploy with py -3.9 -m mkdocs gh-deploy --force --strict.
-- [ ] Confirm GitHub Pages build and live browser verification.
-- [ ] Report source limitation, completed work, checks and public URL.
+- [x] Review exact Git staging; commit and push source to main.
+- [x] Deploy with py -3.9 -m mkdocs gh-deploy --force --strict.
+- [x] Confirm GitHub Pages build and live browser verification.
+- [x] Report source limitation, completed work, checks and public URL.
 
 ## Legacy replacements
 
@@ -92,3 +92,7 @@ maps additional Chapters 1–14 and Appendices A–B to the new pages.
   navigation passed.
 - Final static audit: 34 pages, 1,818 local links/assets, 34 search pages and no
   textbook or source assets.
+- Deployment: source commit a24f320; gh-pages commit a347980; Pages API status
+  built; live URL https://edward-ren.github.io/CMS-Proof-Handbook/.
+- Live browser QA passed with the same 34-page, 866-formula, 8-expandable,
+  mobile and interaction checks.
