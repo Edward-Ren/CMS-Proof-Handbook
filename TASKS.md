@@ -96,9 +96,11 @@ maps additional Chapters 1–14 and Appendices A–B to the new pages.
   textbook or source assets.
 - Final static audit after Problem 2.3: 35 pages, 1,925 local links/assets,
   35 search pages and no textbook or source assets.
-- Deployment: source commit a24f320; gh-pages commit a347980; Pages API status
-  built; live URL https://edward-ren.github.io/CMS-Proof-Handbook/.
-- Live browser QA passed with the same 34-page, 866-formula, 8-expandable,
-  mobile and interaction checks.
+- Previous deployment: source commit a24f320; gh-pages commit a347980; Pages
+  API status built.
+- Current deployment: source commit f3e314d; gh-pages commit 21f3ac9; Pages API
+  status built; live URL https://edward-ren.github.io/CMS-Proof-Handbook/.
+- Current live browser QA: 35 pages, 982 formulas, 8 expandable proof sections,
+  no mobile overflow at 360/390px; dark mode, search and drawer navigation pass.
 - Essential Problem 2.3(b–e) browser QA: 113 formulas rendered on the new page;
   final handbook total is 35 pages and 982 formulas.
