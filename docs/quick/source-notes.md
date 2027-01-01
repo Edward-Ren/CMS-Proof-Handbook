@@ -10,6 +10,14 @@ Requested **v0.16 was not found** and has not been checked. The whole available 
 
 Cards are condensed restatements and calculations, not quotations of original exercise questions. The PDF and scan remain private local inputs. The textbook credits Henning Basold and carries a CC BY-SA 4.0 notice; adapted mathematical summaries are identified here as such.
 
+## Problem 2.3 scope
+
+The original Problem 2.3 is on printed pp. 21–22. The Essential Exercises page
+reproduces parts (b)–(e). Part (d) asks about four value sets, but this revision
+proves only \(\mathbb R_{\geq0}\) and \(\mathbb R_{>0}\), the two cases in the
+owner's stated assignment scope. The omitted \(\mathbb R\) and new-base-point
+cases are not presented as proved here.
+
 ## Subdistribution order
 
 Problem 5.2(d), pp. 54–55, orders subdistributions by support inclusion and unchanged positive values. That is the order used in this handbook.

@@ -19,9 +19,10 @@
 - [x] Inventory actual textbook chapters and lecture concepts.
 - [x] Replace 22 legacy chapter/exercise pages, rewrite the homepage, remove the
   global proof controls and obsolete exercise template.
-- [x] Create 34 revision pages: foundations, core concepts, mathematical examples,
+- [x] Create 35 revision pages: foundations, core concepts, mathematical examples,
   theorem cards, proof patterns, Lecture 12 and quick revision.
-- [x] Retain requested exercise concepts: E3.8, E3.10, Problems 2.3, 3.4, 5.2(a–e),
+- [x] Retain requested exercise concepts: Essential Problem 2.3(b–e), E3.8,
+  E3.10, Problems 2.3, 3.4, 5.2(a–e),
   6.1, Kleene, adjunction characterisations and the supplied exam topics.
 - [x] Record source inconsistencies separately; do not silently change questions.
 - [x] Replace navigation, rename the site and preserve existing repository/URL.
@@ -90,9 +91,14 @@ maps additional Chapters 1–14 and Appendices A–B to the new pages.
 - Final local browser QA: 34 pages, 866 MathJax formula containers, 8 expandable
   proof sections, no mobile overflow at 360/390px; dark mode, search and drawer
   navigation passed.
-- Final static audit: 34 pages, 1,818 local links/assets, 34 search pages and no
+- Final static audit before this addition: 34 pages, 1,818 local links/assets,
+  34 search pages and no
   textbook or source assets.
+- Final static audit after Problem 2.3: 35 pages, 1,925 local links/assets,
+  35 search pages and no textbook or source assets.
 - Deployment: source commit a24f320; gh-pages commit a347980; Pages API status
   built; live URL https://edward-ren.github.io/CMS-Proof-Handbook/.
 - Live browser QA passed with the same 34-page, 866-formula, 8-expandable,
   mobile and interaction checks.
+- Essential Problem 2.3(b–e) browser QA: 113 formulas rendered on the new page;
+  final handbook total is 35 pages and 982 formulas.

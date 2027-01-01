@@ -9,7 +9,7 @@ Coverage means definitions, principal constructions, representative source examp
 | Source and printed pages | Concepts covered | Revision pages |
 |---|---|---|
 | Ch. 1, 1–10 | Syntax, typing, reduction, big-step semantics, denotation, safety, environments | [Arithmetic](../concepts/arith.md), [Semantic theorems](../theorems/semantics.md) |
-| Ch. 2, 11–22 | Extension properties, categories, generalised elements, isomorphisms, functors, graphs, monoids, powersets, distributions | [Categories](../concepts/categories.md), [Examples](../examples/categories.md), [Probability](../foundations/probability.md) |
+| Ch. 2, 11–22 | Extension properties, categories, generalised elements, isomorphisms, functors, graphs, monoids, powersets, distributions, Problem 2.3(b–e) | [Categories](../concepts/categories.md), [Examples](../examples/categories.md), [Probability](../foundations/probability.md), [Essential Problem 2.3](essential-problem-2-3.md) |
 | Ch. 3, 23–32 | Context substitution, classifying category, functorial models, natural transformations, opposite category, Dirac, flattening | [Functors](../concepts/functors.md), [Naturality](../examples/naturality.md), [Pushforwards](../examples/distributions.md) |
 | Ch. 4, 33–44 | IMP, states, operational rules, factorial, small-step closure, stochastic sampling | [IMP](../concepts/imp.md), [Iteration](../examples/iteration.md), [Stochastic examples](../examples/stochastic.md) |
 | Ch. 5, 45–56 | Divergence, determinism, orders, monotonicity, discrete/flat/pointwise order, bottom, subdistributions | [Domains](../concepts/domains.md), [Relations](../foundations/relations.md), [Subdistributions](../examples/distributions.md) |
