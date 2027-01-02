@@ -2,142 +2,146 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
     <url>
          <loc>https://edward-ren.github.io/CMS-Proof-Handbook/</loc>
-         <lastmod>2027-01-01</lastmod>
+         <lastmod>2027-01-02</lastmod>
     </url>
     <url>
          <loc>https://edward-ren.github.io/CMS-Proof-Handbook/concepts/adjunctions/</loc>
-         <lastmod>2027-01-01</lastmod>
+         <lastmod>2027-01-02</lastmod>
     </url>
     <url>
          <loc>https://edward-ren.github.io/CMS-Proof-Handbook/concepts/arith/</loc>
-         <lastmod>2027-01-01</lastmod>
+         <lastmod>2027-01-02</lastmod>
     </url>
     <url>
          <loc>https://edward-ren.github.io/CMS-Proof-Handbook/concepts/categories/</loc>
-         <lastmod>2027-01-01</lastmod>
+         <lastmod>2027-01-02</lastmod>
     </url>
     <url>
          <loc>https://edward-ren.github.io/CMS-Proof-Handbook/concepts/domains/</loc>
-         <lastmod>2027-01-01</lastmod>
+         <lastmod>2027-01-02</lastmod>
     </url>
     <url>
          <loc>https://edward-ren.github.io/CMS-Proof-Handbook/concepts/equivalence/</loc>
-         <lastmod>2027-01-01</lastmod>
+         <lastmod>2027-01-02</lastmod>
     </url>
     <url>
          <loc>https://edward-ren.github.io/CMS-Proof-Handbook/concepts/functors/</loc>
-         <lastmod>2027-01-01</lastmod>
+         <lastmod>2027-01-02</lastmod>
     </url>
     <url>
          <loc>https://edward-ren.github.io/CMS-Proof-Handbook/concepts/imp/</loc>
-         <lastmod>2027-01-01</lastmod>
+         <lastmod>2027-01-02</lastmod>
     </url>
     <url>
          <loc>https://edward-ren.github.io/CMS-Proof-Handbook/concepts/lambda-model/</loc>
-         <lastmod>2027-01-01</lastmod>
+         <lastmod>2027-01-02</lastmod>
     </url>
     <url>
          <loc>https://edward-ren.github.io/CMS-Proof-Handbook/concepts/lambda/</loc>
-         <lastmod>2027-01-01</lastmod>
+         <lastmod>2027-01-02</lastmod>
     </url>
     <url>
          <loc>https://edward-ren.github.io/CMS-Proof-Handbook/concepts/products/</loc>
-         <lastmod>2027-01-01</lastmod>
+         <lastmod>2027-01-02</lastmod>
     </url>
     <url>
          <loc>https://edward-ren.github.io/CMS-Proof-Handbook/concepts/recursion/</loc>
-         <lastmod>2027-01-01</lastmod>
+         <lastmod>2027-01-02</lastmod>
     </url>
     <url>
          <loc>https://edward-ren.github.io/CMS-Proof-Handbook/examples/adjoints/</loc>
-         <lastmod>2027-01-01</lastmod>
+         <lastmod>2027-01-02</lastmod>
     </url>
     <url>
          <loc>https://edward-ren.github.io/CMS-Proof-Handbook/examples/categories/</loc>
-         <lastmod>2027-01-01</lastmod>
+         <lastmod>2027-01-02</lastmod>
     </url>
     <url>
          <loc>https://edward-ren.github.io/CMS-Proof-Handbook/examples/distributions/</loc>
-         <lastmod>2027-01-01</lastmod>
+         <lastmod>2027-01-02</lastmod>
     </url>
     <url>
          <loc>https://edward-ren.github.io/CMS-Proof-Handbook/examples/iteration/</loc>
-         <lastmod>2027-01-01</lastmod>
+         <lastmod>2027-01-02</lastmod>
     </url>
     <url>
          <loc>https://edward-ren.github.io/CMS-Proof-Handbook/examples/naturality/</loc>
-         <lastmod>2027-01-01</lastmod>
+         <lastmod>2027-01-02</lastmod>
     </url>
     <url>
          <loc>https://edward-ren.github.io/CMS-Proof-Handbook/examples/stochastic/</loc>
-         <lastmod>2027-01-01</lastmod>
+         <lastmod>2027-01-02</lastmod>
     </url>
     <url>
          <loc>https://edward-ren.github.io/CMS-Proof-Handbook/foundations/functions/</loc>
-         <lastmod>2027-01-01</lastmod>
+         <lastmod>2027-01-02</lastmod>
     </url>
     <url>
          <loc>https://edward-ren.github.io/CMS-Proof-Handbook/foundations/probability/</loc>
-         <lastmod>2027-01-01</lastmod>
+         <lastmod>2027-01-02</lastmod>
     </url>
     <url>
          <loc>https://edward-ren.github.io/CMS-Proof-Handbook/foundations/relations/</loc>
-         <lastmod>2027-01-01</lastmod>
+         <lastmod>2027-01-02</lastmod>
     </url>
     <url>
          <loc>https://edward-ren.github.io/CMS-Proof-Handbook/lecture12/effects/</loc>
-         <lastmod>2027-01-01</lastmod>
+         <lastmod>2027-01-02</lastmod>
     </url>
     <url>
          <loc>https://edward-ren.github.io/CMS-Proof-Handbook/lecture12/extensions/</loc>
-         <lastmod>2027-01-01</lastmod>
+         <lastmod>2027-01-02</lastmod>
     </url>
     <url>
          <loc>https://edward-ren.github.io/CMS-Proof-Handbook/lecture12/kleisli/</loc>
-         <lastmod>2027-01-01</lastmod>
+         <lastmod>2027-01-02</lastmod>
     </url>
     <url>
          <loc>https://edward-ren.github.io/CMS-Proof-Handbook/lecture12/monads/</loc>
-         <lastmod>2027-01-01</lastmod>
+         <lastmod>2027-01-02</lastmod>
     </url>
     <url>
          <loc>https://edward-ren.github.io/CMS-Proof-Handbook/lecture12/strength/</loc>
-         <lastmod>2027-01-01</lastmod>
+         <lastmod>2027-01-02</lastmod>
     </url>
     <url>
          <loc>https://edward-ren.github.io/CMS-Proof-Handbook/quick/checklist/</loc>
-         <lastmod>2027-01-01</lastmod>
+         <lastmod>2027-01-02</lastmod>
     </url>
     <url>
          <loc>https://edward-ren.github.io/CMS-Proof-Handbook/quick/coverage/</loc>
-         <lastmod>2027-01-01</lastmod>
+         <lastmod>2027-01-02</lastmod>
     </url>
     <url>
          <loc>https://edward-ren.github.io/CMS-Proof-Handbook/quick/essential-problem-2-3/</loc>
-         <lastmod>2027-01-01</lastmod>
+         <lastmod>2027-01-02</lastmod>
+    </url>
+    <url>
+         <loc>https://edward-ren.github.io/CMS-Proof-Handbook/quick/essential-problem-3-4/</loc>
+         <lastmod>2027-01-02</lastmod>
     </url>
     <url>
          <loc>https://edward-ren.github.io/CMS-Proof-Handbook/quick/exam/</loc>
-         <lastmod>2027-01-01</lastmod>
+         <lastmod>2027-01-02</lastmod>
     </url>
     <url>
          <loc>https://edward-ren.github.io/CMS-Proof-Handbook/quick/source-notes/</loc>
-         <lastmod>2027-01-01</lastmod>
+         <lastmod>2027-01-02</lastmod>
     </url>
     <url>
          <loc>https://edward-ren.github.io/CMS-Proof-Handbook/sketches/</loc>
-         <lastmod>2027-01-01</lastmod>
+         <lastmod>2027-01-02</lastmod>
     </url>
     <url>
          <loc>https://edward-ren.github.io/CMS-Proof-Handbook/theorems/category-theory/</loc>
-         <lastmod>2027-01-01</lastmod>
+         <lastmod>2027-01-02</lastmod>
     </url>
     <url>
          <loc>https://edward-ren.github.io/CMS-Proof-Handbook/theorems/fixed-points/</loc>
-         <lastmod>2027-01-01</lastmod>
+         <lastmod>2027-01-02</lastmod>
     </url>
     <url>
          <loc>https://edward-ren.github.io/CMS-Proof-Handbook/theorems/semantics/</loc>
-         <lastmod>2027-01-01</lastmod>
+         <lastmod>2027-01-02</lastmod>
     </url>
 </urlset>
