@@ -1583,6 +1583,17 @@
   
 </li>
         
+          <li class="md-nav__item">
+  <a href="#question-2-right-adjoint-to-integer-inclusion" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Question 2: Right adjoint to integer inclusion
+      
+    </span>
+  </a>
+  
+</li>
+        
       </ul>
     </nav>
   
@@ -1622,6 +1633,17 @@
   
 </li>
         
+          <li class="md-nav__item">
+  <a href="#question-2-partial-integer-functions" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Question 2: Partial integer functions
+      
+    </span>
+  </a>
+  
+</li>
+        
       </ul>
     </nav>
   
@@ -1644,6 +1666,17 @@
     <span class="md-ellipsis">
       
         Definition 12.1
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#question-2-inhabited-powerset" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Question 2: Inhabited powerset
       
     </span>
   </a>
@@ -1860,6 +1893,17 @@
   
 </li>
         
+          <li class="md-nav__item">
+  <a href="#question-2-right-adjoint-to-integer-inclusion" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Question 2: Right adjoint to integer inclusion
+      
+    </span>
+  </a>
+  
+</li>
+        
       </ul>
     </nav>
   
@@ -1899,6 +1943,17 @@
   
 </li>
         
+          <li class="md-nav__item">
+  <a href="#question-2-partial-integer-functions" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Question 2: Partial integer functions
+      
+    </span>
+  </a>
+  
+</li>
+        
       </ul>
     </nav>
   
@@ -1921,6 +1976,17 @@
     <span class="md-ellipsis">
       
         Definition 12.1
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#question-2-inhabited-powerset" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Question 2: Inhabited powerset
       
     </span>
   </a>
@@ -1981,7 +2047,7 @@
 
 
 <h1 id="essential-exam-questions">Essential Exam Questions</h1>
-<p><em>Must Know; first question from each official exam group. Exam wording was checked against the teacher's local question file. Mathematical notation was checked against Two-Voice Semantics v0.13.16 and Lecture 12, whose scan has independent page numbering.</em></p>
+<p><em>Must Know; first two questions from the official Adjunctions, Fixed Points and Extension Systems groups, plus the first question from Operational Semantics. Exam wording was checked against the teacher's local question file. Mathematical notation was checked against Two-Voice Semantics v0.13.16 and Lecture 12, whose scan has independent page numbering.</em></p>
 <h2 id="1-adjunctions">1. Adjunctions</h2>
 <div class="admonition important">
 <p class="admonition-title">Must Know</p>
@@ -2017,6 +2083,37 @@ composition in the source and target variables.</p>
 <p><strong>Exam answer.</strong> An adjunction <span class="arithmatex">\(F\dashv G\)</span> is a natural family of
 bijections <span class="arithmatex">\(\mathcal D(FA,B)\cong\mathcal C(A,GB)\)</span>, natural in both
 <span class="arithmatex">\(A\)</span> and <span class="arithmatex">\(B\)</span>.</p>
+<h3 id="question-2-right-adjoint-to-integer-inclusion">Question 2: Right adjoint to integer inclusion</h3>
+<div class="admonition important">
+<p class="admonition-title">Must Know</p>
+<p><strong>Original Question.</strong> Let <span class="arithmatex">\(\mathbb Z\)</span> and <span class="arithmatex">\(\mathbb R\)</span> be the integers and real numbers, respectively, and view them as posets ordered by their usual arithmetic order. Let <span class="arithmatex">\(i:\mathbb Z\to\mathbb R\)</span> be the inclusion. Provide a right adjoint <span class="arithmatex">\(r:\mathbb R\to\mathbb Z\)</span> to <span class="arithmatex">\(i\)</span> and argue why it is one.</p>
+</div>
+<p>Define</p>
+<div class="arithmatex">\[
+r:\mathbb R\to\mathbb Z,
+\qquad
+r(x)=\lfloor x\rfloor,
+\]</div>
+<p>where <span class="arithmatex">\(\lfloor x\rfloor\)</span> is the greatest integer less than or equal to
+<span class="arithmatex">\(x\)</span>. The inclusion is <span class="arithmatex">\(i(n)=n\)</span>, and it is monotone because
+<span class="arithmatex">\(n\leq m\)</span> in <span class="arithmatex">\(\mathbb Z\)</span> implies <span class="arithmatex">\(i(n)=n\leq m=i(m)\)</span> in <span class="arithmatex">\(\mathbb R\)</span>.</p>
+<p>The floor function is monotone. If <span class="arithmatex">\(x\leq y\)</span>, then
+<span class="arithmatex">\(\lfloor x\rfloor\leq x\leq y\)</span>, so the greatest-integer property of
+<span class="arithmatex">\(\lfloor y\rfloor\)</span> gives <span class="arithmatex">\(\lfloor x\rfloor\leq\lfloor y\rfloor\)</span>.</p>
+<p>For every <span class="arithmatex">\(n\in\mathbb Z\)</span> and <span class="arithmatex">\(x\in\mathbb R\)</span>,</p>
+<div class="arithmatex">\[
+i(n)\leq x
+\iff n\leq x
+\iff n\leq\lfloor x\rfloor
+\iff n\leq r(x).
+\]</div>
+<p>The middle equivalence holds because <span class="arithmatex">\(\lfloor x\rfloor\)</span> is the greatest
+integer at most <span class="arithmatex">\(x\)</span>: the forward direction gives <span class="arithmatex">\(n\leq\lfloor x\rfloor\)</span>,
+and the reverse direction uses <span class="arithmatex">\(\lfloor x\rfloor\leq x\)</span>. Thus the
+characterisation of adjunctions between posets gives</p>
+<div class="arithmatex">\[
+\boxed{i\dashv r.}
+\]</div>
 <h2 id="2-fixed-points">2. Fixed Points</h2>
 <div class="admonition important">
 <p class="admonition-title">Must Know</p>
@@ -2062,6 +2159,130 @@ f(u)=f\left(\bigvee_nx_n\right)
 <p><strong>Exam answer.</strong> Iterate a continuous endomap from bottom. The iterates form
 an ascending chain, its supremum exists and is fixed by continuity, and
 induction below every pre-fixed point proves that this fixed point is least.</p>
+<h3 id="question-2-partial-integer-functions">Question 2: Partial integer functions</h3>
+<div class="admonition important">
+<p class="admonition-title">Must Know</p>
+<p><strong>Original Question.</strong> Let <span class="arithmatex">\(P=[\mathbb Z,\mathbb Z_\bot]\)</span> be the set of maps from integers to the flat poset on integers ordered point-wise. Define <span class="arithmatex">\(f:P\to P\)</span> by</p>
+<div class="arithmatex">\[
+f(h)(a)=
+\begin{cases}
+h(a-1)+a,&amp;a&gt;0,\\
+0,&amp;a\leq0.
+\end{cases}
+\]</div>
+<p>Apply Kleene's fixed point theorem to obtain a fixed point of <span class="arithmatex">\(f\)</span>.</p>
+</div>
+<p>The flat poset <span class="arithmatex">\(\mathbb Z_\bot\)</span> has <span class="arithmatex">\(\bot\sqsubseteq z\)</span> for every
+integer <span class="arithmatex">\(z\)</span>, while distinct integers are incomparable. The order on <span class="arithmatex">\(P\)</span>
+is pointwise:</p>
+<div class="arithmatex">\[
+h\sqsubseteq k
+\quad\Longleftrightarrow\quad
+\forall a\in\mathbb Z,\ h(a)\sqsubseteq k(a).
+\]</div>
+<p>Its bottom function is <span class="arithmatex">\(\bot_P(a)=\bot\)</span> for every <span class="arithmatex">\(a\)</span>. Addition is
+strict, so <span class="arithmatex">\(\bot+a=\bot\)</span>; if the first input is an integer, ordinary
+integer addition is used.</p>
+<p>The pointwise function space <span class="arithmatex">\(P=[\mathbb Z,\mathbb Z_\bot]\)</span> is a based
+<span class="arithmatex">\(\omega\)</span>-CPO: the bottom is <span class="arithmatex">\(\bot_P\)</span>, and the supremum of an ascending
+chain is computed at each integer coordinate. The map <span class="arithmatex">\(f\)</span> is
+<span class="arithmatex">\(\omega\)</span>-continuous because at <span class="arithmatex">\(a\leq0\)</span> it is constant, while at
+<span class="arithmatex">\(a&gt;0\)</span> it is the composite of the coordinate projection
+<span class="arithmatex">\(h\mapsto h(a-1)\)</span> with the strict continuous map <span class="arithmatex">\(z\mapsto z+a\)</span>.</p>
+<p>Put <span class="arithmatex">\(h_k=f^k(\bot_P)\)</span>. The first approximants are</p>
+<table>
+<thead>
+<tr>
+<th><span class="arithmatex">\(k\)</span></th>
+<th><span class="arithmatex">\(a\leq0\)</span></th>
+<th><span class="arithmatex">\(a=1\)</span></th>
+<th><span class="arithmatex">\(a=2\)</span></th>
+<th><span class="arithmatex">\(a=3\)</span></th>
+<th><span class="arithmatex">\(a\geq4\)</span></th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><span class="arithmatex">\(0\)</span></td>
+<td><span class="arithmatex">\(\bot\)</span></td>
+<td><span class="arithmatex">\(\bot\)</span></td>
+<td><span class="arithmatex">\(\bot\)</span></td>
+<td><span class="arithmatex">\(\bot\)</span></td>
+<td><span class="arithmatex">\(\bot\)</span></td>
+</tr>
+<tr>
+<td><span class="arithmatex">\(1\)</span></td>
+<td><span class="arithmatex">\(0\)</span></td>
+<td><span class="arithmatex">\(\bot\)</span></td>
+<td><span class="arithmatex">\(\bot\)</span></td>
+<td><span class="arithmatex">\(\bot\)</span></td>
+<td><span class="arithmatex">\(\bot\)</span></td>
+</tr>
+<tr>
+<td><span class="arithmatex">\(2\)</span></td>
+<td><span class="arithmatex">\(0\)</span></td>
+<td><span class="arithmatex">\(1\)</span></td>
+<td><span class="arithmatex">\(\bot\)</span></td>
+<td><span class="arithmatex">\(\bot\)</span></td>
+<td><span class="arithmatex">\(\bot\)</span></td>
+</tr>
+<tr>
+<td><span class="arithmatex">\(3\)</span></td>
+<td><span class="arithmatex">\(0\)</span></td>
+<td><span class="arithmatex">\(1\)</span></td>
+<td><span class="arithmatex">\(3\)</span></td>
+<td><span class="arithmatex">\(\bot\)</span></td>
+<td><span class="arithmatex">\(\bot\)</span></td>
+</tr>
+<tr>
+<td><span class="arithmatex">\(4\)</span></td>
+<td><span class="arithmatex">\(0\)</span></td>
+<td><span class="arithmatex">\(1\)</span></td>
+<td><span class="arithmatex">\(3\)</span></td>
+<td><span class="arithmatex">\(6\)</span></td>
+<td><span class="arithmatex">\(\bot\)</span></td>
+</tr>
+</tbody>
+</table>
+<p>For every <span class="arithmatex">\(k\geq1\)</span>, the pattern is</p>
+<div class="arithmatex">\[
+h_k(a)=
+\begin{cases}
+0,&amp;a\leq0,\\
+\dfrac{a(a+1)}2,&amp;0&lt;a&lt;k,\\
+\bot,&amp;a\geq k.
+\end{cases}
+\]</div>
+<p>This is true for <span class="arithmatex">\(k=1\)</span>. If it holds for <span class="arithmatex">\(k\)</span>, then for <span class="arithmatex">\(a\leq0\)</span> the
+next value is <span class="arithmatex">\(0\)</span>. For <span class="arithmatex">\(a=1\)</span>, <span class="arithmatex">\(h_k(0)=0\)</span>, so
+<span class="arithmatex">\(h_{k+1}(1)=1\)</span>. For <span class="arithmatex">\(1&lt;a&lt;k+1\)</span>, the induction hypothesis gives</p>
+<div class="arithmatex">\[
+h_{k+1}(a)=h_k(a-1)+a
+=\frac{(a-1)a}{2}+a
+=\frac{a(a+1)}2.
+\]</div>
+<p>For <span class="arithmatex">\(a\geq k+1\)</span>, <span class="arithmatex">\(h_k(a-1)=\bot\)</span>, and strictness gives
+<span class="arithmatex">\(h_{k+1}(a)=\bot\)</span>. This proves the pattern by induction.</p>
+<p>Kleene's theorem now gives</p>
+<div class="arithmatex">\[
+\mu f=\bigvee_{k\geq0}h_k,
+\qquad
+\boxed{
+\mu f(a)=
+\begin{cases}
+0,&amp;a\leq0,\\
+\dfrac{a(a+1)}2,&amp;a&gt;0.
+\end{cases}}
+\]</div>
+<p>Indeed, for <span class="arithmatex">\(a&gt;0\)</span> the coordinate becomes defined at stage <span class="arithmatex">\(k=a+1\)</span> and
+then remains equal to <span class="arithmatex">\(a(a+1)/2\)</span>. Finally, if <span class="arithmatex">\(a\leq0\)</span>, then
+<span class="arithmatex">\(f(\mu f)(a)=0=\mu f(a)\)</span>. If <span class="arithmatex">\(a&gt;0\)</span>, then
+<span class="arithmatex">\(\mu f(a-1)=0\)</span> when <span class="arithmatex">\(a=1\)</span>, and otherwise
+<span class="arithmatex">\(\mu f(a-1)=(a-1)a/2\)</span>; in both cases</p>
+<div class="arithmatex">\[
+f(\mu f)(a)=\mu f(a-1)+a=\frac{a(a+1)}2=\mu f(a).
+\]</div>
+<p>Thus <span class="arithmatex">\(\mu f\)</span> is the least fixed point.</p>
 <h2 id="3-extension-systems">3. Extension Systems</h2>
 <div class="admonition important">
 <p class="admonition-title">Must Know</p>
@@ -2119,6 +2340,73 @@ Fh\circ\eta_A=\eta_B\circ h
 natural unit <span class="arithmatex">\(\eta:\operatorname{Id}\Rightarrow F\)</span>, and a natural extension
 operation <span class="arithmatex">\(f\mapsto f^F\)</span> satisfying the two unit laws and the associativity
 law above.</p>
+<h3 id="question-2-inhabited-powerset">Question 2: Inhabited powerset</h3>
+<div class="admonition important">
+<p class="admonition-title">Must Know</p>
+<p><strong>Original Question.</strong> Let <span class="arithmatex">\(P^+:\mathbf{Set}\to\mathbf{Set}\)</span> be the inhabited powerset functor, where</p>
+<div class="arithmatex">\[
+P^+(X)=\{U\subseteq X\mid U\neq\varnothing\}.
+\]</div>
+<p>Provide the structure for an extension system on <span class="arithmatex">\(P^+\)</span>.</p>
+</div>
+<p>For a function <span class="arithmatex">\(h:X\to Y\)</span>, define the functor action by direct image:</p>
+<div class="arithmatex">\[
+P^+h:P^+(X)\to P^+(Y),
+\qquad
+P^+h(U)=h[U].
+\]</div>
+<p>This is well-defined because <span class="arithmatex">\(U\neq\varnothing\)</span> implies <span class="arithmatex">\(h[U]\neq\varnothing\)</span>.
+Direct images preserve identities and composition, so these maps define the
+functor <span class="arithmatex">\(P^+\)</span>.</p>
+<p>The unit is</p>
+<div class="arithmatex">\[
+\eta_X:X\to P^+(X),
+\qquad
+\eta_X(x)=\{x\}.
+\]</div>
+<p>It is natural because, for <span class="arithmatex">\(h:X\to Y\)</span>,</p>
+<div class="arithmatex">\[
+P^+h(\eta_X(x))=h[\{x\}]=\{h(x)\}=\eta_Y(h(x)).
+\]</div>
+<p>For every <span class="arithmatex">\(f:X\to P^+(Y)\)</span>, define the Lecture 12 extension</p>
+<div class="arithmatex">\[
+f^*=f^{P^+}:P^+(X)\to P^+(Y),
+\qquad
+f^*(U)=\bigcup_{x\in U}f(x).
+\]</div>
+<p>This is well-defined. If <span class="arithmatex">\(U\neq\varnothing\)</span>, choose <span class="arithmatex">\(x_0\in U\)</span>. Since
+<span class="arithmatex">\(f(x_0)\neq\varnothing\)</span>, an element of <span class="arithmatex">\(f(x_0)\)</span> belongs to the union;
+therefore <span class="arithmatex">\(f^*(U)\neq\varnothing\)</span>, and clearly <span class="arithmatex">\(f^*(U)\subseteq Y\)</span>.</p>
+<p>Let <span class="arithmatex">\(f:X\to P^+(Y)\)</span> and <span class="arithmatex">\(g:Y\to P^+(Z)\)</span>. The three extension laws
+hold pointwise on every <span class="arithmatex">\(U\in P^+(X)\)</span>:</p>
+<div class="arithmatex">\[
+\begin{aligned}
+(\eta_X)^*(U)
+&amp;=\bigcup_{x\in U}\{x\}=U,
+\\[2pt]
+(f^*\circ\eta_X)(x)
+&amp;=f^*(\{x\})=f(x),
+\\[2pt]
+(g^*\circ f^*)(U)
+&amp;=\bigcup_{y\in\bigcup_{x\in U}f(x)}g(y)
+=\bigcup_{x\in U}\bigcup_{y\in f(x)}g(y)
+=((g^*\circ f)^*)(U).
+\end{aligned}
+\]</div>
+<p>Hence</p>
+<div class="arithmatex">\[
+\boxed{
+(\eta_X)^*=\operatorname{id}_{P^+(X)},
+\qquad
+f^*\circ\eta_X=f,
+\qquad
+g^*\circ f^*=(g^*\circ f)^*.
+}
+\]</div>
+<p>The types are <span class="arithmatex">\(f^*:P^+(X)\to P^+(Y)\)</span>, <span class="arithmatex">\(g^*:P^+(Y)\to P^+(Z)\)</span>,
+and <span class="arithmatex">\(g^*\circ f:X\to P^+(Z)\)</span>, so both sides of the third law have type
+<span class="arithmatex">\(P^+(X)\to P^+(Z)\)</span>. Therefore these data form an extension system on
+the inhabited powerset functor.</p>
 <h2 id="4-operational-semantics">4. Operational Semantics</h2>
 <div class="admonition important">
 <p class="admonition-title">Must Know</p>
