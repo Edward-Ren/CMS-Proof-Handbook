@@ -36,6 +36,9 @@ Coverage means definitions, principal constructions, representative source examp
 
 ## Example exam map
 
+- The first question from each official group is reproduced in [Essential Exam
+  Questions](essential-exam-questions.md): adjunction Hom-set bijections,
+  Kleene's theorem, extension systems and the call-by-value rule.
 - Adjunction definition and integer inclusion: [adjoints](../examples/adjoints.md).
 - Kleene theorem and the integer recurrence: [iteration](../examples/iteration.md).
 - Extension-system definition and inhabited powerset: [extensions](../lecture12/extensions.md).

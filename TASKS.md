@@ -19,7 +19,7 @@
 - [x] Inventory actual textbook chapters and lecture concepts.
 - [x] Replace 22 legacy chapter/exercise pages, rewrite the homepage, remove the
   global proof controls and obsolete exercise template.
-- [x] Create 36 revision pages: foundations, core concepts, mathematical examples,
+- [x] Create 37 revision pages: foundations, core concepts, mathematical examples,
   theorem cards, proof patterns, Lecture 12 and quick revision.
 - [x] Retain requested exercise concepts: Essential Problems 2.3(b–e) and
   3.4(a–c), E3.8,
@@ -114,3 +114,11 @@ maps additional Chapters 1–14 and Appendices A–B to the new pages.
 - Latest local static audit: 36 pages, 2,030 local links/assets, 36 search pages
   and no textbook or source assets.
 - Latest local and live browser QA passed after deployment.
+- Essential Exam Questions added: the exact first question from each official
+  group (Adjunctions, Fixed Points, Extension Systems and Operational Semantics)
+  is now in `quick/essential-exam-questions.md`; no second questions were added.
+- Post-addition strict build: passed; static audit: 37 pages, 2,132 local
+  links/assets, 37 search pages and no source assets.
+- Post-addition browser QA: 37 pages, 1,188 rendered MathJax formulas, 8
+  expandable proof sections, no mobile overflow at 360/390px; dark mode,
+  search and drawer navigation passed.

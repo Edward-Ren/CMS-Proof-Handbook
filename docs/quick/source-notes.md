@@ -6,6 +6,12 @@
 - Handwritten scan_lecture_12.pdf, four pages. Scan pages are numbered 1–4 here for reference; they are not textbook printed pages.
 - Teacher's Example Exam Question.html, containing adjunction, fixed-point, extension-system and operational-semantics examples.
 
+The first question in each of those four groups is reproduced verbatim on the
+[Essential Exam Questions](essential-exam-questions.md) page. The adjunction,
+Kleene and operational-semantics notation was checked against the textbook;
+the extension-system definition and laws were checked against Lecture 12,
+Definition 12.1, scan p. 1.
+
 Requested **v0.16 was not found** and has not been checked. The whole available textbook was read, including its appendices. For this PDF, main-text printed page \(p\) is PDF viewer page \(p+10\). Printed references were checked in the text, not copied from the stale symbol index.
 
 Cards are condensed restatements and calculations, not quotations of original exercise questions. The PDF and scan remain private local inputs. The textbook credits Henning Basold and carries a CC BY-SA 4.0 notice; adapted mathematical summaries are identified here as such.
