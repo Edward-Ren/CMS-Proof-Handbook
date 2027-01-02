@@ -19,9 +19,10 @@
 - [x] Inventory actual textbook chapters and lecture concepts.
 - [x] Replace 22 legacy chapter/exercise pages, rewrite the homepage, remove the
   global proof controls and obsolete exercise template.
-- [x] Create 35 revision pages: foundations, core concepts, mathematical examples,
+- [x] Create 36 revision pages: foundations, core concepts, mathematical examples,
   theorem cards, proof patterns, Lecture 12 and quick revision.
-- [x] Retain requested exercise concepts: Essential Problem 2.3(b–e), E3.8,
+- [x] Retain requested exercise concepts: Essential Problems 2.3(b–e) and
+  3.4(a–c), E3.8,
   E3.10, Problems 2.3, 3.4, 5.2(a–e),
   6.1, Kleene, adjunction characterisations and the supplied exam topics.
 - [x] Record source inconsistencies separately; do not silently change questions.
@@ -36,7 +37,7 @@
   every internal target and anchor valid, source assets excluded.
 - [x] Source-to-card coverage comparison and legacy replacement audit.
 - [x] Academic prose audit and final mathematical review.
-- [x] Browser QA: all 34 pages' math, tables, links and expandable sketches.
+- [x] Browser QA: all 36 pages' math, tables, links and expandable sketches.
 - [x] Mobile widths 360/390px and dark mode/search/navigation interaction.
 - [x] Final mkdocs build --strict and static audit.
 - [x] Review exact Git staging; commit and push source to main.
@@ -104,3 +105,11 @@ maps additional Chapters 1–14 and Appendices A–B to the new pages.
   no mobile overflow at 360/390px; dark mode, search and drawer navigation pass.
 - Essential Problem 2.3(b–e) browser QA: 113 formulas rendered on the new page;
   final handbook total is 35 pages and 982 formulas.
+- Earlier Essential Problem 3.4(a–c) browser QA: 117 formulas rendered before
+  restoring the repeated original-question stem.
+- Final Problem 3.4 original-question correction browser QA: 119 formulas
+  rendered on the new page; final handbook total is 36 pages and 1,101 formulas.
+- Latest local static audit: 36 pages, 2,030 local links/assets, 36 search pages
+  and no textbook or source assets.
+- Latest local browser QA passed. Deployment was requested in the resumed task
+  and is pending completion below.

@@ -59,3 +59,10 @@ Corollary 10.2 uses Flat for adding bottom to an existing domain, while Theorem 
 - Pages 95 and 138 assign different implication directions to “soundness” and “adequacy”. Cards state the direction rather than relying on the label alone.
 - The recursion-free language symbol changes between p. 113 and Problem 13.1; cards specify the fragment explicitly.
 - The exam's exponential constant lacks a specified numeric interpretation. Its exact typing and evaluation rule require clarification.
+
+## Problem 3.4 scope
+
+Problem 3.4 is printed on p. 31. The Essential Exercises page reproduces and
+proves parts (a)–(c): Dirac naturality, distribution multiplication, and the
+product distribution. The calculations use the finite-support definition from
+Problem 2.3 and the preimage fibre notation used throughout the handbook.
